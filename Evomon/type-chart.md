@@ -76,6 +76,13 @@
 - **Offensively strong against:** Grass, Ground, Flying, Dragon
 - **Offensively weak against:** Fire, Ice, Steel
 
+## Flying
+
+- **Defensively resists:** Grass, Fighting, Ground, Bug
+- **Defensively weak to:** Electric, Ice, Psychic, Poison
+- **Offensively strong against:** Grass, Fighting, Ground, Bug
+- **Offensively weak against:** Electric, Rock, Dragon, Steel
+
 ---
 
 ## Notes and confidence
