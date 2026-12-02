@@ -48,6 +48,13 @@
 - **Offensively strong against:** Dragon
 - **Offensively weak against:** Steel
 
+## Psychic
+
+- **Defensively resists:** Fighting
+- **Defensively weak to:** Bug, Light, Ghost/Dark mystery type
+- **Offensively strong against:** Fighting, Flying, Poison
+- **Offensively weak against:** Normal, Light, Steel
+
 ## Normal
 
 - **Defensively resists:** Psychic; possibly Ghost or Dark (the observed matchup has not been confidently identified)
@@ -60,6 +67,7 @@
 ## Notes and confidence
 
 - This is a working chart, not a complete type system. Many Evomon types have not yet been encountered or tested.
+- Psychic's Ghost/Dark mystery type interaction is unresolved; preserve it as the user's combined mystery label rather than assuming separate Ghost and Dark types or choosing one.
 - Normal's possible Ghost/Dark interactions are especially uncertain; keep them explicitly marked as unconfirmed until tested.
 - Rock has so far appeared comparatively poor defensively: four observed weaknesses and only two observed resistances.
 - Record new matchups as observations first. Only promote them to confirmed entries after an in-game test supports them.
