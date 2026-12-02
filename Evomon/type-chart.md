@@ -62,6 +62,13 @@
 - **Offensively strong against:** Nothing observed so far
 - **Offensively weak against:** Possibly Ghost/Dark and Steel; unconfirmed
 
+## Fighting
+
+- **Defensively resists:** Rock
+- **Defensively weak to:** Flying, Psychic
+- **Offensively strong against:** Normal, Ice, Rock, Steel
+- **Offensively weak against:** Flying, Bug, Psychic, Poison
+
 ---
 
 ## Notes and confidence
