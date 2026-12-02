@@ -7,6 +7,7 @@ A small, persistent knowledge base for notes and data that should survive across
 ### Evomon
 
 - [Type chart](Evomon/type-chart.md) — observed offensive and defensive type matchups. The chart is incomplete; uncertain interactions are marked rather than guessed.
+- [Encounter and usable-roster tracker](Evomon/roster.md) — Evomon encountered or obtained, plus the user's current Shimatic/starter eligibility list.
 
 #### Recent field notes
 
