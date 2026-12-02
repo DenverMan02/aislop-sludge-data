@@ -69,6 +69,13 @@
 - **Offensively strong against:** Normal, Ice, Rock, Steel
 - **Offensively weak against:** Flying, Bug, Psychic, Poison
 
+## Ice
+
+- **Defensively resists:** Water, Ice, Light
+- **Defensively weak to:** Fire, Fighting, Rock, Steel
+- **Offensively strong against:** Grass, Ground, Flying, Dragon
+- **Offensively weak against:** Fire, Ice, Steel
+
 ---
 
 ## Notes and confidence
