@@ -31,6 +31,13 @@ Regular Pokémon available in Pokémon Legends: Z-A Wild Zones are expected to b
 - Checkboxes represent catches **after** the initial 141-entry snapshot. Lower the baseline when backfilling any Pokémon already included in that starting count to avoid double-counting.
 - The tracker includes **Download adjusted HTML**, which creates a standalone copy with current checkmarks and baseline embedded in the file.
 
+## Counting rules and server mechanics
+
+- Only Pokémon that have been **caught or hatched** count toward the server Pokédex.
+- A starter Pokémon does not count automatically. **Snivy** was the starter and is absent from the counted Pokédex for that reason.
+- The player's reported Pokédex is currently **100% accurate** to the in-game Dex; use it as the source of truth for current completion.
+- **Link Cords are craftable** on PokeClash, so trade evolutions may be obtainable without trading. The challenge's trade-evolution exclusion is a convenience rule, not a server-imposed impossibility; revisit whether to keep it excluded.
+
 ## Collection method
 
 Use **BRTP (biome random teleport)** to visit Minecraft biomes in alphabetical order and catch everything encountered, primarily with Quick Balls.
