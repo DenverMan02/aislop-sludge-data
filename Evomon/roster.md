@@ -18,12 +18,18 @@ The user's current usable-roster list includes Evomon they have acquired as eith
 | Glaclide | Shiny, SSS | Captured with a King Ball. Intended evolution: Glacitadel. |
 | Stardrift | Shiny; SSS status not specified | User reported a Shiny Stardrift. Intended evolution: Frostelle. |
 
+## Next hunting target
+
+| Evomon | Goal | Notes |
+|---|---|---|
+| Budling | Obtain as Shiny or Shimatic | User declared Budling as the next hunt on 2026-12-02. Already encountered and caught before; no Shiny or Shimatic version confirmed yet. |
+
 ## Encountered / obtained, but not currently eligible
 
 | Evomon | Known history | Current status |
 |---|---|---|
 | Pebble | Also caught more than 150 during the 2026-12-02 overnight hunt; two additional Prismatic Pebbles were released. | Eligible via separate Shimatic catch above. |
-| Budling | Encountered and caught. | No Shiny or Shimatic acquisition confirmed; release status unclear. |
+| Budling | Encountered and caught. | No Shiny or Shimatic acquisition confirmed; release status unclear. Now the next hunting target. |
 | Datubud | Obtained alongside Mudbud; user later noticed a Shiny Datubud egg and considered trading it if egg trading is possible. | Original Datubud and Mudbud catches were released. Shiny egg is not counted as a usable Evomon. |
 | Mudbud | Obtained alongside Datubud. | Released. |
 | Chirrpy | Caught after the user travelled to Raven Ridge early. | No Shiny or Shimatic status reported. |
