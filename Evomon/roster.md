@@ -4,27 +4,31 @@ Last updated: 2026-12-02
 
 ## Eligibility rule
 
-An Evomon is currently eligible for the user's roster if it is a Shimatic (Shiny + Prismatic) they have acquired, or if it is their starter. A Prismatic-only or Shiny-only catch does not qualify.
+The user's current usable-roster list includes Evomon they have acquired as either **Shiny or Shimatic** (Shiny + Prismatic), plus their original starter by exception. Record SSS status separately; do not assume every Shiny or Shimatic has a confirmed SSS grade unless stated.
 
 ## Currently willing to use
 
 | Evomon | Qualification | Notes |
 |---|---|---|
-| Leafbun | Starter exception | Original starter; user has kept it eligible despite not being a Shimatic. |
-| Pebble | Shimatic | Obtained by reaching Shiny pity and using a Prismatic Ball. |
+| Leafbun | Starter exception | Original starter. User plans to replace it with Datunymph when they obtain an eligible one. |
+| Pebble | Shimatic | Obtained by reaching Shiny pity and using a Prismatic Ball. User is gradually phasing it out of the main team now that Lavarock has Stone Edge; retained as a reserve/postgame Rock bruiser. |
 | Sparkit | Shimatic | Pink Shimatic. |
-| Lavite | Shimatic | Yellow Prismatic shell with purple Shiny lava. |
+| Lavarock | Shimatic (evolved from Lavite) | User's yellow-shell/purple-lava Shimatic Lavite evolved into Lavarock. Current build: Adamant nature; talents +Attack, +Defense, +Sp. Defense; Awe trait, with Emberbirth as the desired replacement. User focuses on offense, with a counter move only as an emergency backup. Interested in Cremate for a Burn-focused setup. |
+| Bluebird | Shimatic, SSS | Captured from a Shiny Bluebird egg using a Prismatic Ball. Intended evolution: Volcrest. Current build: Rash nature (+Sp. Atk / -Sp. Def); talents +Attack, +Sp. Atk, +Speed; Foresight trait. User wants to retain physical Attack investment because Volcrest's ultimate is physical, while also boosting Special Attack. |
+| Glaclide | Shiny, SSS | Captured with a King Ball. Intended evolution: Glacitadel. |
+| Stardrift | Shiny; SSS status not specified | User reported a Shiny Stardrift. Intended evolution: Frostelle. |
 
 ## Encountered / obtained, but not currently eligible
 
 | Evomon | Known history | Current status |
 |---|---|---|
 | Pebble | Also caught more than 150 during the 2026-12-02 overnight hunt; two additional Prismatic Pebbles were released. | Eligible via separate Shimatic catch above. |
-| Budling | Encountered and caught. | No Shimatic acquisition confirmed; release status unclear. |
-| Datubud | Obtained alongside Mudbud. | Released. |
+| Budling | Encountered and caught. | No Shiny or Shimatic acquisition confirmed; release status unclear. |
+| Datubud | Obtained alongside Mudbud; user later noticed a Shiny Datubud egg and considered trading it if egg trading is possible. | Original Datubud and Mudbud catches were released. Shiny egg is not counted as a usable Evomon. |
 | Mudbud | Obtained alongside Datubud. | Released. |
-| Clampip | Encountered. | No Shimatic acquisition confirmed. |
-| Mopebun | Encountered. | No Shimatic acquisition confirmed. |
+| Chirrpy | Caught after the user travelled to Raven Ridge early. | No Shiny or Shimatic status reported. |
+| Clampip | Encountered. | No Shiny or Shimatic acquisition confirmed. |
+| Mopebun | Encountered. | No Shiny or Shimatic acquisition confirmed. |
 
 ## Other discussed, not confirmed as an encounter
 
@@ -35,6 +39,8 @@ An Evomon is currently eligible for the user's roster if it is a Shimatic (Shiny
 ## Tracking notes
 
 - Keep encounter history separate from current roster eligibility; releasing a creature does not erase that it was encountered.
-- Do not treat a Prismatic-only or Shiny-only catch as eligible under the current rule.
-- Mark uncertain encounter/catch/release details explicitly rather than guessing.
+- A Shiny-only or Shimatic catch qualifies for the current usable-roster list. Prismatic-only catches do not qualify unless the user changes this rule.
+- Record SSS grade separately; do not infer it from Shiny status alone.
 - “Shimatic” means Shiny + Prismatic.
+- The user evaluates team candidates by their final evolution and values role diversity, not merely raw stats.
+- Mark uncertain encounter/catch/release details explicitly rather than guessing.
