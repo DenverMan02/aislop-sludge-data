@@ -195,13 +195,18 @@ $("export").addEventListener("click",()=>{
 $("downloadHtml").addEventListener("click",()=>{
   const data = {baseline:baseline,checkedIds:Array.from(checked).sort((a,b)=>a-b)};
   let standalone = "<!doctype html>\\n" + document.documentElement.outerHTML;
-  standalone = standalone.replace(
-    /const EMBEDDED_STATE = \/\\*STATE_START\\*\/.*?\/\\*STATE_END\\*\//,
-    "const EMBEDDED_STATE = /*STATE_START*/" + JSON.stringify(data) + "/*STATE_END*/"
-  );
+  const stateStart = standalone.indexOf("const EMBEDDED_STATE = ");
+  const stateEnd = standalone.indexOf(";\\nconst KEY", stateStart);
+  if(stateStart < 0 || stateEnd < 0){
+    alert("Couldn't prepare the adjusted HTML file. Please try the JSON backup instead.");
+    return;
+  }
+  standalone = standalone.slice(0,stateStart)
+    + "const EMBEDDED_STATE = /*STATE_START*/" + JSON.stringify(data) + "/*STATE_END*/;"
+    + standalone.slice(stateEnd+1);
   const uniqueKey = "pokeclash-dex-tracker-export-" + new Date().toISOString().replace(/[^0-9]/g,"").slice(0,14);
   standalone = standalone.replace(
-    /const KEY = "pokeclash-dex-tracker-v1";/,
+    'const KEY = "pokeclash-dex-tracker-v1";',
     'const KEY = "' + uniqueKey + '";'
   );
   const blob = new Blob([standalone],{type:"text/html;charset=utf-8"});
