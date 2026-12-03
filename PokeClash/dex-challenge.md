@@ -25,6 +25,11 @@ Pseudo-legendary Pokémon are **normally skipped because they tend to be rare**,
 
 Regular Pokémon available in Pokémon Legends: Z-A Wild Zones are expected to be relatively accessible. Do **not** assume Hyperspace-exclusive encounters are available on PokeClash; Hyperspace is not believed to be included.
 
+## Interactive tracker
+
+- [Open the interactive Pokédex checklist](dex-checklist.html) — searchable 1,025-species checklist with generation filters, a 141-entry starting baseline, live progress toward 769, and browser-local saves plus JSON export/import.
+- Checkboxes represent catches **after** the initial 141-entry snapshot. Lower the baseline when backfilling any Pokémon already included in that starting count to avoid double-counting.
+
 ## Collection method
 
 Use **BRTP (biome random teleport)** to visit Minecraft biomes in alphabetical order and catch everything encountered, primarily with Quick Balls.
