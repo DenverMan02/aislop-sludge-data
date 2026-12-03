@@ -29,6 +29,7 @@ Regular Pokémon available in Pokémon Legends: Z-A Wild Zones are expected to b
 
 - [Open the interactive Pokédex checklist](dex-checklist.html) — searchable 1,025-species checklist with generation filters, a 141-entry starting baseline, live progress toward 769, and browser-local saves plus JSON export/import.
 - Checkboxes represent catches **after** the initial 141-entry snapshot. Lower the baseline when backfilling any Pokémon already included in that starting count to avoid double-counting.
+- The tracker includes **Download adjusted HTML**, which creates a standalone copy with current checkmarks and baseline embedded in the file.
 
 ## Collection method
 
