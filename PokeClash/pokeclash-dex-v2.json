@@ -1,9 +1,9 @@
 {
   "format": "pokeclash-dex-tracker",
   "version": 2,
-  "exportedAt": "2026-12-09T04:20:05.946Z",
+  "exportedAt": "2026-12-09T04:28:33.560Z",
   "nationalDexSize": 1025,
-  "ownedCount": 672,
+  "ownedCount": 680,
   "unlistedOwnedCount": 0,
   "ownedPokemon": [
     {
@@ -21,6 +21,10 @@
     {
       "id": 4,
       "name": "Charmander"
+    },
+    {
+      "id": 7,
+      "name": "Squirtle"
     },
     {
       "id": 8,
@@ -375,6 +379,10 @@
       "name": "Drowzee"
     },
     {
+      "id": 97,
+      "name": "Hypno"
+    },
+    {
       "id": 98,
       "name": "Krabby"
     },
@@ -467,6 +475,10 @@
       "name": "Scyther"
     },
     {
+      "id": 124,
+      "name": "Jynx"
+    },
+    {
       "id": 125,
       "name": "Electabuzz"
     },
@@ -505,6 +517,10 @@
     {
       "id": 135,
       "name": "Jolteon"
+    },
+    {
+      "id": 136,
+      "name": "Flareon"
     },
     {
       "id": 147,
@@ -1719,6 +1735,14 @@
       "name": "Gothita"
     },
     {
+      "id": 575,
+      "name": "Gothorita"
+    },
+    {
+      "id": 576,
+      "name": "Gothitelle"
+    },
+    {
       "id": 577,
       "name": "Solosis"
     },
@@ -2603,6 +2627,10 @@
       "name": "Toedscool"
     },
     {
+      "id": 949,
+      "name": "Toedscruel"
+    },
+    {
       "id": 950,
       "name": "Klawf"
     },
@@ -2677,6 +2705,10 @@
     {
       "id": 980,
       "name": "Clodsire"
+    },
+    {
+      "id": 982,
+      "name": "Dudunsparce"
     },
     {
       "id": 999,
