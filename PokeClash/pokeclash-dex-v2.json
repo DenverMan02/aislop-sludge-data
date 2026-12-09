@@ -1,9 +1,9 @@
 {
   "format": "pokeclash-dex-tracker",
   "version": 2,
-  "exportedAt": "2026-12-09T04:28:33.560Z",
+  "exportedAt": "2026-12-09T05:03:23.126Z",
   "nationalDexSize": 1025,
-  "ownedCount": 680,
+  "ownedCount": 700,
   "unlistedOwnedCount": 0,
   "ownedPokemon": [
     {
@@ -21,6 +21,10 @@
     {
       "id": 4,
       "name": "Charmander"
+    },
+    {
+      "id": 5,
+      "name": "Charmeleon"
     },
     {
       "id": 7,
@@ -675,6 +679,14 @@
       "name": "Quagsire"
     },
     {
+      "id": 196,
+      "name": "Espeon"
+    },
+    {
+      "id": 197,
+      "name": "Umbreon"
+    },
+    {
       "id": 198,
       "name": "Murkrow"
     },
@@ -725,6 +737,10 @@
     {
       "id": 211,
       "name": "Qwilfish"
+    },
+    {
+      "id": 212,
+      "name": "Scizor"
     },
     {
       "id": 214,
@@ -1131,6 +1147,10 @@
       "name": "Anorith"
     },
     {
+      "id": 348,
+      "name": "Armaldo"
+    },
+    {
       "id": 349,
       "name": "Feebas"
     },
@@ -1177,6 +1197,10 @@
     {
       "id": 364,
       "name": "Sealeo"
+    },
+    {
+      "id": 365,
+      "name": "Walrein"
     },
     {
       "id": 366,
@@ -1283,6 +1307,10 @@
       "name": "Roserade"
     },
     {
+      "id": 410,
+      "name": "Shieldon"
+    },
+    {
       "id": 412,
       "name": "Burmy"
     },
@@ -1311,6 +1339,10 @@
       "name": "Cherubi"
     },
     {
+      "id": 421,
+      "name": "Cherrim"
+    },
+    {
       "id": 422,
       "name": "Shellos"
     },
@@ -1337,6 +1369,10 @@
     {
       "id": 428,
       "name": "Lopunny"
+    },
+    {
+      "id": 429,
+      "name": "Mismagius"
     },
     {
       "id": 430,
@@ -1483,6 +1519,10 @@
       "name": "Gallade"
     },
     {
+      "id": 476,
+      "name": "Probopass"
+    },
+    {
       "id": 479,
       "name": "Rotom"
     },
@@ -1509,6 +1549,18 @@
     {
       "id": 501,
       "name": "Oshawott"
+    },
+    {
+      "id": 502,
+      "name": "Dewott"
+    },
+    {
+      "id": 503,
+      "name": "Samurott"
+    },
+    {
+      "id": 504,
+      "name": "Patrat"
     },
     {
       "id": 505,
@@ -1827,6 +1879,14 @@
       "name": "Tynamo"
     },
     {
+      "id": 603,
+      "name": "Eelektrik"
+    },
+    {
+      "id": 604,
+      "name": "Eelektross"
+    },
+    {
       "id": 605,
       "name": "Elgyem"
     },
@@ -2121,6 +2181,10 @@
     {
       "id": 737,
       "name": "Charjabug"
+    },
+    {
+      "id": 738,
+      "name": "Vikavolt"
     },
     {
       "id": 739,
@@ -2591,6 +2655,10 @@
       "name": "Tadbulb"
     },
     {
+      "id": 939,
+      "name": "Bellibolt"
+    },
+    {
       "id": 940,
       "name": "Wattrel"
     },
@@ -2655,6 +2723,10 @@
       "name": "Tinkatuff"
     },
     {
+      "id": 959,
+      "name": "Tinkaton"
+    },
+    {
       "id": 960,
       "name": "Wiglett"
     },
@@ -2689,6 +2761,14 @@
     {
       "id": 970,
       "name": "Glimmora"
+    },
+    {
+      "id": 971,
+      "name": "Greavard"
+    },
+    {
+      "id": 972,
+      "name": "Houndstone"
     },
     {
       "id": 973,
