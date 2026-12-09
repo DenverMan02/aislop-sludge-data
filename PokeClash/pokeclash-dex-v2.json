@@ -1,9 +1,9 @@
 {
   "format": "pokeclash-dex-tracker",
   "version": 2,
-  "exportedAt": "2026-12-09T05:03:23.126Z",
+  "exportedAt": "2026-12-09T05:19:29.560Z",
   "nationalDexSize": 1025,
-  "ownedCount": 700,
+  "ownedCount": 705,
   "unlistedOwnedCount": 0,
   "ownedPokemon": [
     {
@@ -485,6 +485,10 @@
     {
       "id": 125,
       "name": "Electabuzz"
+    },
+    {
+      "id": 126,
+      "name": "Magmar"
     },
     {
       "id": 127,
@@ -985,6 +989,10 @@
     {
       "id": 301,
       "name": "Delcatty"
+    },
+    {
+      "id": 302,
+      "name": "Sableye"
     },
     {
       "id": 304,
@@ -1495,6 +1503,10 @@
       "name": "Electivire"
     },
     {
+      "id": 467,
+      "name": "Magmortar"
+    },
+    {
       "id": 468,
       "name": "Togekiss"
     },
@@ -1953,6 +1965,10 @@
     {
       "id": 632,
       "name": "Durant"
+    },
+    {
+      "id": 636,
+      "name": "Larvesta"
     },
     {
       "id": 650,
@@ -2649,6 +2665,10 @@
     {
       "id": 936,
       "name": "Armarouge"
+    },
+    {
+      "id": 937,
+      "name": "Ceruledge"
     },
     {
       "id": 938,
