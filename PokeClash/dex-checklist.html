@@ -177,12 +177,13 @@ function exportData(){
   };
 }
 function readSaved(){
+  applyData(EMBEDDED_STATE);
   try{
     const raw = localStorage.getItem(KEY);
-    applyData(raw ? JSON.parse(raw) : EMBEDDED_STATE);
+    if(raw) applyData(JSON.parse(raw));
     $("saveStatus").textContent = "Ready — progress saves in this browser";
   }catch(e){
-    $("saveStatus").textContent = "Browser storage unavailable — use Export readable JSON";
+    $("saveStatus").textContent = "Browser storage unavailable — current list can still be exported";
   }
 }
 function save(){
