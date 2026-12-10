@@ -15,6 +15,27 @@ The goal is to identify games where Lunala is obtainable now, as well as promisi
 - **Game viability:** Whether the game is enjoyable and worth playing beyond just having Lunala.
 - **Evidence and confidence:** Separate confirmed information from rumors, speculation, and player reports. Record sources and dates.
 
+## Watchlist
+
+These games are not confirmed Lunala sources. Keep an eye on them for updates, announcements, and changes that could make them worthwhile.
+
+### Aurelia Legends
+
+- **Wiki:** [Aurelia Legends Wiki](https://aurelialegends.xyz/wiki)
+- **Current Lunala status:** Not available / not currently listed as obtainable.
+- **Why it's interesting:** Has four regions and a large selection of legendary Pokémon. It already includes Pokémon from later generations, so a future Lunala addition is entirely plausible.
+- **Current lead:** The user has asked whether the developers intend to add Lunala.
+- **What to watch for:** A direct developer response, roadmap entry, update announcement, or evidence of Alola-generation legendary additions.
+- **Assessment:** Strong potential candidate; awaiting developer response.
+
+### PokeWorld MMO
+
+- **Current Lunala status:** Not confirmed.
+- **Why it's interesting:** Legendary Pokémon exist in the game.
+- **Current problems:** Legendaries are extremely rare, and severe lag currently makes the game nearly unplayable.
+- **What to watch for:** Performance improvements and confirmation of whether Lunala exists or is planned. If Lunala is obtainable, investigate its encounter method and realistic odds.
+- **Assessment:** Low current playability; keep on watchlist in case performance improves or useful Lunala information emerges.
+
 ## Rejected games
 
 Do not recommend or spend further time investigating these as candidates:
