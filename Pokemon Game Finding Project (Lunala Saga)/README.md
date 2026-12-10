@@ -31,6 +31,15 @@ The goal is not to find every title that happens to display Lunala in a Pokédex
 - Record the exact acquisition method, prerequisites, odds, event timing, and whether a player market or another player is required.
 - Note gameplay problems the user has already identified. Do not keep resurfacing games that have already been played and rejected.
 
+## Confirmed games to try
+
+The user has chosen these two games for hands-on testing:
+
+1. **PokéSurvivor** ([pokesurvivor.com](https://pokesurvivor.com/)) — currently being tested. The user spent the 20 free tickets on the Alola banner and pulled Stakataka; the first run ended in a loss. The user named **Meteor Mash** and **Rock Slide** as current moves. Lunala is a 5-star Alola-banner target, so obtaining her requires the species-specific gacha result rather than merely reaching 5-star rarity.
+2. **PMD Online** ([pmd-online.com](https://pmd-online.com/)) — confirmed as a game the user intends to try. Its Lunala recruitment route is documented below.
+
+These are confirmed trial choices, not endorsements that either game is already a keeper.
+
 ## Strong candidates
 
 These fit the requested formats. “Strong” means there is a documented Lunala route or an unusually direct lead; it does not mean the user has chosen to play them.
@@ -73,7 +82,7 @@ These fit the requested formats. “Strong” means there is a documented Lunala
 - **Website:** [pmd-online.com](https://pmd-online.com/)
 - **Format:** Free browser-based Pokémon Mystery Dungeon roguelike dungeon crawler; solo or co-op with up to eight players. More than 100 main-quest dungeons, a story campaign, more than 900 Pokémon, recruitment, levels, IQ skills, and evolution.
 - **Lunala route:** Lunala is the boss of Moonlit Courtyard, dungeon 63 of 104. The dungeon has 35 floors plus the boss floor and recommends level 62. After clearing it once, defeating Lunala again can recruit her at 20% base chance, up to 40% with team rank and a Friend Bow.
-- **User interest:** Maybe; the user has not decided whether Mystery Dungeon gameplay appeals.
+- **User interest:** **Confirmed trial.** The user has decided to try PMD Online.
 - **Assessment:** A real recruitable Lunala and substantial dungeon gameplay, but a very different genre from a conventional online RPG.
 - **Sources:** [Official game](https://pmd-online.com/), [Moonlit Courtyard](https://pmd-online.com/wiki/dungeons/moonlit-courtyard/), [Lunala recruitment page](https://pmd-online.com/wiki/pokemon/lunala/).
 
@@ -153,11 +162,16 @@ Do not keep recommending these under the current search criteria.
 
 ## Current shortlist
 
-1. **Pokémon Aura** — best overall fit so far: custom overworld, multi-region story and confirmed Alola Lunala hunt.
-2. **PokeIsrael** — user is interested; Lunala is in the Pokédex, exact route needs in-game checking.
-3. **Pokémon Survivors** — deterministic 24-run Cosmog → Lunala unlock, if the action-roguelite format appeals.
-4. **PMD Online** — a proper dungeon crawler with a repeatable Lunala recruitment boss.
-5. **PokéSurvivor** — possible, but Lunala is behind a species-specific gacha roll.
+### Confirmed trials
+
+1. **PokéSurvivor** — currently being tested; Lunala is an Alola-banner 5-star target, with species-specific gacha RNG.
+2. **PMD Online** — confirmed next trial; Lunala is a repeatable boss recruitment target.
+
+### Other candidates
+
+3. **Pokémon Aura** — best overall fit on paper: custom overworld, multi-region story and confirmed Alola Lunala hunt.
+4. **PokeIsrael** — user is interested; Lunala is in the Pokédex, exact route needs in-game checking.
+5. **Pokémon Survivors** — separate plural-name game with a deterministic 24-run Cosmog → Lunala unlock; not the same game as PokéSurvivor.
 6. **PokéRogue** — technically obtainable through a rare boss roll, but very RNG-heavy.
 
 The **Lunala Saga** is about finding a game worth playing and a realistic path to obtaining Lunala—not collecting a list of games that merely display her in a Pokédex.
