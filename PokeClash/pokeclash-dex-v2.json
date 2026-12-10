@@ -1,9 +1,9 @@
 {
   "format": "pokeclash-dex-tracker",
   "version": 2,
-  "exportedAt": "2026-12-09T05:19:29.560Z",
+  "exportedAt": "2026-12-10T01:24:38.899Z",
   "nationalDexSize": 1025,
-  "ownedCount": 705,
+  "ownedCount": 726,
   "unlistedOwnedCount": 0,
   "ownedPokemon": [
     {
@@ -25,6 +25,10 @@
     {
       "id": 5,
       "name": "Charmeleon"
+    },
+    {
+      "id": 6,
+      "name": "Charizard"
     },
     {
       "id": 7,
@@ -531,6 +535,10 @@
       "name": "Flareon"
     },
     {
+      "id": 143,
+      "name": "Snorlax"
+    },
+    {
       "id": 147,
       "name": "Dratini"
     },
@@ -795,6 +803,10 @@
       "name": "Delibird"
     },
     {
+      "id": 226,
+      "name": "Mantine"
+    },
+    {
       "id": 227,
       "name": "Skarmory"
     },
@@ -827,6 +839,10 @@
       "name": "Smeargle"
     },
     {
+      "id": 237,
+      "name": "Hitmontop"
+    },
+    {
       "id": 238,
       "name": "Smoochum"
     },
@@ -845,6 +861,10 @@
     {
       "id": 246,
       "name": "Larvitar"
+    },
+    {
+      "id": 247,
+      "name": "Pupitar"
     },
     {
       "id": 258,
@@ -967,6 +987,10 @@
       "name": "Ninjask"
     },
     {
+      "id": 292,
+      "name": "Shedinja"
+    },
+    {
       "id": 296,
       "name": "Makuhita"
     },
@@ -993,6 +1017,10 @@
     {
       "id": 302,
       "name": "Sableye"
+    },
+    {
+      "id": 303,
+      "name": "Mawile"
     },
     {
       "id": 304,
@@ -1267,6 +1295,10 @@
       "name": "Piplup"
     },
     {
+      "id": 394,
+      "name": "Prinplup"
+    },
+    {
       "id": 396,
       "name": "Starly"
     },
@@ -1329,6 +1361,10 @@
     {
       "id": 414,
       "name": "Mothim"
+    },
+    {
+      "id": 415,
+      "name": "Combee"
     },
     {
       "id": 417,
@@ -1519,6 +1555,10 @@
       "name": "Leafeon"
     },
     {
+      "id": 471,
+      "name": "Glaceon"
+    },
+    {
       "id": 472,
       "name": "Gliscor"
     },
@@ -1683,6 +1723,10 @@
       "name": "Conkeldurr"
     },
     {
+      "id": 535,
+      "name": "Tympole"
+    },
+    {
       "id": 536,
       "name": "Palpitoad"
     },
@@ -1769,6 +1813,10 @@
     {
       "id": 562,
       "name": "Yamask"
+    },
+    {
+      "id": 564,
+      "name": "Tirtouga"
     },
     {
       "id": 568,
@@ -1859,6 +1907,10 @@
       "name": "Foongus"
     },
     {
+      "id": 591,
+      "name": "Amoonguss"
+    },
+    {
       "id": 592,
       "name": "Frillish"
     },
@@ -1885,6 +1937,10 @@
     {
       "id": 598,
       "name": "Ferrothorn"
+    },
+    {
+      "id": 599,
+      "name": "Klink"
     },
     {
       "id": 602,
@@ -1955,8 +2011,16 @@
       "name": "Bouffalant"
     },
     {
+      "id": 627,
+      "name": "Rufflet"
+    },
+    {
       "id": 629,
       "name": "Vullaby"
+    },
+    {
+      "id": 630,
+      "name": "Mandibuzz"
     },
     {
       "id": 631,
@@ -2265,6 +2329,14 @@
     {
       "id": 756,
       "name": "Shiinotic"
+    },
+    {
+      "id": 757,
+      "name": "Salandit"
+    },
+    {
+      "id": 758,
+      "name": "Salazzle"
     },
     {
       "id": 759,
@@ -2579,6 +2651,10 @@
       "name": "Quaxwell"
     },
     {
+      "id": 914,
+      "name": "Quaquaval"
+    },
+    {
       "id": 915,
       "name": "Lechonk"
     },
@@ -2793,6 +2869,14 @@
     {
       "id": 973,
       "name": "Flamigo"
+    },
+    {
+      "id": 974,
+      "name": "Cetoddle"
+    },
+    {
+      "id": 975,
+      "name": "Cetitan"
     },
     {
       "id": 976,
