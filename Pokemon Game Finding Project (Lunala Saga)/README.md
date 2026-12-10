@@ -61,7 +61,7 @@ These games have a documented Lunala route. Priority is an assessment of how pro
 
 - **Type / platform:** Free browser-based Pokémon Mystery Dungeon fan game; can be played solo or in co-op with up to eight players.
 - **Why it stands out:** Turn-based, grid-based dungeon crawling; original story; more than 100 main-quest dungeons and more than 900 Pokémon.
-- **Lunala route:** Lunala is the boss of Moonlit Courtyard, dungeon 63 of 104. The dungeon has 35 regular floors plus the boss floor and recommends level 62. Clear it once, then defeat Lunala again for a 20% chance to recruit it; the listed maximum is 35% with team-rank / Friend Bow bonuses.
+- **Lunala route:** Lunala is the boss of Moonlit Courtyard, dungeon 63 of 104. The dungeon has 35 regular floors plus the boss floor and recommends level 62. Clear it once, then defeat Lunala again for a 20% chance to recruit it; the listed maximum is 40% with team-rank / Friend Bow bonuses.
 - **Assessment:** A genuine Lunala route with a clear repeatable recruitment mechanic, but a very different genre from a normal Pokémon RPG.
 - **Sources:** [Play PMD Online](https://pmd-online.com/), [Moonlit Courtyard guide](https://pmd-online.com/wiki/dungeons/moonlit-courtyard/), [Lunala recruitment details](https://pmd-online.com/wiki/pokemon/lunala/).
 
@@ -112,6 +112,68 @@ These have a documented Cosmog / Lunala presence, but their route details or ove
 - **Pokemon Resolute Edition:** A completed fan game with a large Pokédex and postgame. A player reported finding Lunala on Victory Road after evolving Cosmog into Solgaleo; the creator confirmed it should appear there at night. [Developer thread](https://eeveeexpo.com/threads/9588/).
 - **Pokemon Extreme Epsilon:** A released fan game with a completed main story and postgame still being developed. Its legendary-location guide lists Cosmog (Lunala / Solgaleo) in the cave at the bottom of Area X. Exact evolution details still need checking. [Developer thread](https://www.eeveeexpo.com/threads/9298/) · [Legendary locations](https://pokemonextremeepsilon.fandom.com/wiki/Legendary_Locations).
 
+
+### 11. AshRun (ATMons / Cobblemon server) — strongest fit for long-term survival
+
+- **Type / platform:** Public Minecraft Java server using the All the Mons (ATMons) modpack; Minecraft 1.21.1, NeoForge. Server: `ashrun.org`.
+- **Why it stands out:** A protected public survival world with Cobblemon collection, quests, trading, server hunts, technology / automation progression, a Battle Tower terminal, and Crown Coliseum battles.
+- **Lunala route:** Current ATMons 2.2.1 server data documents a Cosmog quest using the **Cosmic Catalyst**. The server's Lunala data guide documents Cosmoem evolving into Lunala at level 53 at night. Its Lunala guide also lists a Tier 7 Psychic raid, but that raid record was checked against older ATMons 2.1.0 data; verify that the raid remains in 2.2.1 before relying on it.
+- **F2P / wipes:** AshRun says it is community-funded, has no paid power, and does not use constant routine wipes. It says exceptional resets should be announced in advance. These are the server's own stated policies, not a permanent guarantee.
+- **Assessment:** Excellent match for a long-term Cobblemon-style survival server with a real Lunala path and structured battle activities.
+- **Sources:** [Official server site and policies](https://ashrun.org/), [Cosmog quest in ATMons 2.2.1](https://ashrun.org/pokedex/cosmog), [Lunala evolution and older raid data](https://ashrun.org/pokedex/lunala), [ATMons 2.2.1 update](https://ashrun.org/updates/atmons-2-2-1).
+
+### 12. Cobblemon Conquest — strong structured PvE, but check server population
+
+- **Type / platform:** Public Minecraft Java server; Minecraft 1.21.1, Fabric, Cobblemon 1.8.4. The server says only the Cobblemon mod is required.
+- **Why it stands out:** 18 type-themed gyms in any order. Gym leaders use full teams of six and can use Mega Evolution, Z-Moves, and Ultra Burst. The server also has roaming legendaries, outbreaks, raids, summoning circles, and seasonal activities.
+- **Lunala route:** Lunala does not spawn naturally. The Ghost Legendary Summoner circle can reward Lunala directly (25% listed result) or summon Lunala as one of its possible Pokémon (also listed at 25%). A Legendary Conquest event also lists a level-70 Lunala at 0.95%.
+- **Grind / caveats:** Finding the Ghost Legendary Summoner circle is rare; documented Deep Dark / Dark Forest circle spawns have around 0.16–0.19% odds and require 170 tributes within 90 minutes. This is more realistic with other players contributing. The server homepage showed a low online count during the check, so verify activity before investing time. A September 2026 update said that update would not reset the world, but this is not a permanent no-reset guarantee.
+- **Assessment:** Very appealing PvE progression and a concrete Lunala route, but the circle requirements and population deserve checking.
+- **Sources:** [Official server site](https://cobblemonconquest.com/), [Lunala acquisition guide](https://cobblemonconquest.com/wiki/pokemon/lunala), [18 gyms](https://cobblemonconquest.com/wiki/feature/conquestgyms), [summoning circle spawn guide](https://cobblemonconquest.com/guides/legendaries), [summoning circle rewards](https://www.cobblemonconquest.com/wiki/feature/summoningcircles/table/summoningcircles-rewards).
+
+### 13. PokeIsrael — direct wild Lunala in a browser MMO
+
+- **Type / platform:** Free browser Pokémon RPG / MMO, desktop or mobile; English interface, with some community chat and older content in Hebrew.
+- **Why it stands out:** 800+ Pokémon, open 2D multiplayer town, regional exploration, gyms, PvP tournaments, clans, trading, daily quests, and co-op raids against legendary bosses.
+- **Lunala route:** Its English Pokédex lists Lunala as an available Pokémon with **Ghost House** habitat and rarity **4/8**. This suggests a direct wild-encounter route rather than a Cosmog evolution requirement, but the exact map / spawn conditions still need in-game confirmation.
+- **F2P reality:** Starting and registration are free; optional paid purchases exist.
+- **Assessment:** A promising quick-start MMO candidate. Check the Ghost House location and how the rarity rating translates into actual encounter frequency.
+- **Sources:** [English game site](https://www.pokeisrael.net/en/), [English Pokédex](https://www.pokeisrael.net/en/pokemon-list), [Lunala Pokédex entry](https://www.pokeisrael.net/pokedex/919), [multiplayer guide](https://www.pokeisrael.net/en/guides/pokemon-mmo).
+
+### 14. Pokemon Reborn — huge, difficult postgame route
+
+- **Type / platform:** Free story-focused fan RPG for PC, with compatibility options for other platforms.
+- **Why it stands out:** 18 gyms, difficult battles built around field effects, a large regional story, and a very extensive postgame legendary quest sequence.
+- **Lunala route:** Cosmog is obtained through the **Tier 6 Cosmog Quest** in Teknite Cave. The quest involves cave exploration / Power Gem crystal puzzles; after completing it, Cosmog can be caught while fishing with the Super Rod at levels 70–125 (the quest guide lists the encounter at 100%). Evolve Cosmog into Cosmoem at level 43, then level 53 at night for Lunala.
+- **Grind / caveat:** This is a deep postgame goal, not a quick legendary pickup. It is one of the more challenging games in the fan-game scene.
+- **Assessment:** Excellent if a demanding, long-form PvE campaign is appealing.
+- **Sources:** [Official project site](https://rebornevo.com/), [Cosmog Quest guide](https://pokemon-reborn.fandom.com/wiki/Cosmog_Quest), [postgame quest tiers](https://pokemon-reborn.fandom.com/wiki/Postgame), [Cosmoem evolution data](https://andrew-foote.github.io/reborn-db-site/pokemon/cosmoem.html).
+
+### 15. Pokemon Z — completed ancient-Kalos adventure with Fakemon
+
+- **Type / platform:** Free RPG Maker XP / Pokémon Essentials fan game for Windows; JoiPlay may work on Android.
+- **Why it stands out:** Completed story set in ancient Kalos, 12 gyms, Pokémon from Generations 1–9, Fakemon and new evolution lines, regional forms, custom Mega Evolutions, crafting, and multiple modes including Radical, Random, and built-in Nuzlocke.
+- **Lunala route:** Find Cosmog at **Certijo Isle after the Riddle King** or at **Old Vanitas after Yantra**. Cosmog evolves into Cosmoem at level 45. Use a **Night Stone** on Cosmoem to obtain Lunala; a Day Stone produces Solgaleo.
+- **Version caveat:** The original Spanish release is v2.18; the documented English release is v2.13 and has all 12 gyms available.
+- **Assessment:** One of the strongest traditional fan-game options, especially for the extra Fakemon and custom content.
+- **Sources:** [Project site](https://pokemonzfangame.com/), [downloads and language versions](https://pokemonzfangame.com/download/), [Generation 7 location / evolution guide](https://pokemonzfangame.com/gen-7-pokemon-location/), [legendary locations](https://pokemonzfangame.com/all-legendary-pokemon-locations/).
+
+### 16. Pokemon Elite Redux — very challenging battle-focused ROM hack
+
+- **Type / platform:** Free Emerald-based ROM hack; requires an emulator and a legally obtained base game.
+- **Why it stands out:** Eight gyms with full teams, held items, natures, EVs, and three always-active innate abilities per Pokémon. Multiple difficulty settings include More, Elite, and Hell.
+- **Lunala route:** Cosmog is a gift in Professor Birch's lab in Littleroot Town. Cosmog evolves into Cosmoem at level 43; Lunala is not a wild encounter and is obtained by evolving Cosmoem at level 53. The available Lunala guide does not specify the time-of-day condition, so confirm the exact branch in-game.
+- **Assessment:** A particularly strong option for someone who wants difficult, team-building-heavy PvE rather than a relaxed story run.
+- **Sources:** [Elite Redux walkthrough](https://elitereduxdex.com/walkthrough), [legendary locations](https://elitereduxdex.com/legendaries), [Lunala guide](https://romhackguides.com/hacks/elite-redux/pokemon/lunala/).
+
+### 17. Pokemon Nova — open-world Ultra Space RPG, route details still need checking
+
+- **Type / platform:** Free RPG Maker XP fan game for Windows; JoiPlay compatibility is documented.
+- **Why it stands out:** Open-world adventure set in Ultra Megalopolis, 25+ hours of story, more than 20 Rank Leaders, postgame, and all 1,025 Pokémon reportedly obtainable.
+- **Lunala evidence:** The game's FAQ says all 1,025 Pokémon are obtainable. Its v2.0 update added two more Cosmog encounters, and a player report identifies a postgame Cosmog gift from Lillie. The exact Cosmog locations and complete Cosmog-to-Lunala route are not laid out in the public FAQ, so treat the detailed route as needing in-game verification.
+- **Assessment:** Very promising single-player option with an Ultra Space setting that fits Lunala thematically.
+- **Sources:** [Game FAQ](https://pokemonnova.com/faq/), [official changelog](https://pokemonnova.com/changelog/), [creator's update notes](https://phiongames.blogspot.com/2026/06/pokemon-nova-changelog.html).
+
 ## Watchlist
 
 These are not fully confirmed, straightforward Lunala sources. Keep watching for developer responses, content updates, and improved access.
@@ -141,6 +203,28 @@ These are not fully confirmed, straightforward Lunala sources. Keep watching for
 - **Next check:** Ask whether Lunala can appear in the Event Cave or be listed on the Global Market, and whether the developers plan a direct Lunala event.
 - **Sources:** [Official site](https://pokechaos.com/en/), [legendary list](https://pokechaos.com/en/legendary-pokemon), [legendary acquisition guide](https://pokechaos.com/en/how-to-get-legendary-pokemon).
 
+
+### Poke RPG
+
+- **Current Lunala status:** Not individually confirmed yet.
+- **Why it's interesting:** Free browser MMO whose official site advertises 1,025 Pokémon to find, guild raids, eight Battle Frontier facilities, breeding, co-op encounters, and a player market.
+- **Next check:** Confirm Lunala is in the live encounter pool and find its exact spawn / evolution method before treating it as a confirmed source.
+- **Sources:** [Official site](https://pokemonrpggame.com/).
+
+### Tail Crew
+
+- **Current Lunala status:** Not individually confirmed yet.
+- **Why it's interesting:** Free 3D browser MMO with 970 Pokémon across nine generations, the Kanto story and Sevii Islands, gyms, Elite Four, boss raids, guilds, breeding, and player trading.
+- **Next check:** Confirm that Lunala is among the 970 currently obtainable species and identify its encounter route.
+- **Sources:** [Official site](https://tailcrew.com/).
+
+### Pokemon Rejuvenation
+
+- **Current Lunala status:** Not obtainable in the current documented version (V14); the game's location list marks Cosmog, Cosmoem, Solgaleo, and Lunala as not obtainable.
+- **Why it's interesting:** A large, ongoing story fan game with substantial future content potential.
+- **Next check:** Revisit only if a future version or developer announcement makes the Cosmog line obtainable.
+- **Sources:** [Official Pokémon locations](https://rejuvenation.wiki.gg/wiki/Pokemon_Locations), [Lunala entry](https://rejuvenation.wiki.gg/wiki/Lunala).
+
 ## Rejected games
 
 Do not recommend or spend further time investigating these as candidates unless the user explicitly reopens one.
@@ -161,11 +245,19 @@ These are standing exclusions unless the user explicitly reopens one.
 
 Best next games to evaluate for actual play:
 
-1. **PixelmonMMO** — strongest Minecraft server / structured PvE lead, subject to a reset and shop check.
-2. **Pokemon Blaze Online** — strongest free conventional MMO Lunala progression.
-3. **Pokemon Solar Eclipse** — strongest complete traditional fan-game option.
-4. **Pokemon Unbound** — strong completed single-player ROM hack.
-5. **PMD Online** — excellent documented Lunala recruitment route if Mystery Dungeon gameplay sounds appealing.
-6. **PokeSurvivor** — straightforward Lunala unlock in a very different genre.
+1. **AshRun (ATMons)** — strongest match to long-term Cobblemon survival, no routine wipes, no paid power, and PvE activities.
+2. **Cobblemon Conquest** — 18 full-team gyms and a documented Lunala summoning route; verify server activity and reset policy.
+3. **PixelmonMMO** — nine story regions and an explicit Lunala encounter; investigate store balance and reset policy.
+4. **Pokemon Blaze Online** — strong free conventional MMO progression, with a defined Mining 100 Cosmog route.
+5. **PokeIsrael** — browser MMO with Lunala listed as an obtainable wild species; confirm the exact Ghost House spawn.
+6. **Pokemon Solar Eclipse** — complete traditional fan-game with a postgame Lunala route.
+7. **Pokemon Z** — 12 gyms, Fakemon, custom content, and a Night Stone Lunala evolution.
+8. **Pokemon Reborn / Elite Redux / Unbound** — demanding single-player options with documented Lunala routes.
+9. **PMD Online** — repeatable Lunala boss recruitment if Mystery Dungeon gameplay appeals.
+10. **PokeSurvivor** — straightforward Lunala unlock in a very different genre.
+
+## Ruled out for now
+
+- **Pokemon Wonderful:** The current public spawn list documents 189 wild species across 48 maps; no Lunala entry was found. Recheck only if its roster expands substantially. [Game and current roster guide](https://pokemonwonderful.com/).
 
 The **Lunala Saga** is about finding a game worth playing and a realistic path to obtaining Lunala—not collecting a list of games that merely display her in a Pokédex.
