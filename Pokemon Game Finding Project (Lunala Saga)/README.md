@@ -96,7 +96,7 @@ These games have a documented Lunala route. Priority is an assessment of how pro
 - **Type / platform:** Browser-based Pokémon RPG.
 - **Lunala route:** Lunala can be acquired through the Cosmog line, but Cosmog is not a normal wild encounter. The documented options are the Discord quiz shop (1,500 quiz coins), player trading, or the player market / auction system; then evolve through Cosmoem into Lunala.
 - **Assessment:** Technically obtainable, but the Discord quiz-currency grind or market route makes it less attractive as a main game.
-- **Sources:** [Official game](https://pokemon-vortex.com/), [Cosmog acquisition](https://pokemon-vortex.com/wiki/Cosmog), [Lunala acquisition](https://pokemon-vortex.com/wiki/Lunala).
+- **Sources:** [Official game](https://pokemon-vortex.com/), [Cosmog acquisition](https://wiki.pokemon-vortex.com/wiki/Cosmog), [Lunala acquisition](https://wiki.pokemon-vortex.com/wiki/Lunala).
 
 ### 10. PokeRogue — confirmed, extreme RNG
 
