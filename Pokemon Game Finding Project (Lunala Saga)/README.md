@@ -15,4 +15,18 @@ The goal is to identify games where Lunala is obtainable now, as well as promisi
 - **Game viability:** Whether the game is enjoyable and worth playing beyond just having Lunala.
 - **Evidence and confidence:** Separate confirmed information from rumors, speculation, and player reports. Record sources and dates.
 
+## Rejected games
+
+Do not recommend or spend further time investigating these as candidates:
+
+| Game | Reason for rejection |
+|---|---|
+| PokAIdle | Dead / inactive. |
+| Poke Idle | Bad; not worth playing. |
+| Pokechill | Lunala is basically impossible to obtain. |
+| Pokeclicker | Already beaten. |
+| Any official Pokémon game | Explicitly excluded from this project. |
+
+These are standing exclusions unless the user explicitly reopens one.
+
 This is the **Lunala Saga**. The central question is not merely whether a game has Pokémon, but whether it can give us a way to obtain (or eventually obtain) Lunala.
