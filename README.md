@@ -4,6 +4,10 @@ A small, persistent knowledge base for notes and data that should survive across
 
 ## Contents
 
+### Pokemon Game Finding Project (Lunala Saga)
+
+- [Lunala game-finding project](Pokemon%20Game%20Finding%20Project%20%28Lunala%20Saga%29/README.md) — ongoing search for unofficial games with obtainable or upcoming Lunala, including acquisition routes, F2P caveats, watchlist, and rejected games.
+
 ### Evomon
 
 - [Type chart](Evomon/type-chart.md) — observed offensive and defensive type matchups. The chart is incomplete; uncertain interactions are marked rather than guessed.
