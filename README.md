@@ -6,7 +6,7 @@ A small, persistent knowledge base for notes and data that should survive across
 
 ### Pokemon Game Finding Project (Lunala Saga)
 
-- [Lunala game-finding project](Pokemon%20Game%20Finding%20Project%20%28Lunala%20Saga%29/README.md) — expanded December 9, 2026 investigation with 17 documented Lunala-route candidates, future-addition watchlist, F2P / grind assessments, and rejected games.
+- [Lunala game-finding project](Pokemon%20Game%20Finding%20Project%20%28Lunala%20Saga%29/README.md) — expanded December 9, 2026 investigation with 17 investigated game leads (including confirmed routes and routes still being verified), future-addition watchlist, F2P / grind assessments, and rejected games.
 
 ### Evomon
 
