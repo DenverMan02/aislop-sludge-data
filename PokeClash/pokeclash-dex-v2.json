@@ -1,9 +1,9 @@
 {
   "format": "pokeclash-dex-tracker",
   "version": 2,
-  "exportedAt": "2026-12-10T01:24:38.899Z",
+  "exportedAt": "2026-12-13T03:12:26.231Z",
   "nationalDexSize": 1025,
-  "ownedCount": 726,
+  "ownedCount": 758,
   "unlistedOwnedCount": 0,
   "ownedPokemon": [
     {
@@ -421,6 +421,10 @@
     {
       "id": 105,
       "name": "Marowak"
+    },
+    {
+      "id": 106,
+      "name": "Hitmonlee"
     },
     {
       "id": 107,
@@ -851,6 +855,10 @@
       "name": "Elekid"
     },
     {
+      "id": 240,
+      "name": "Magby"
+    },
+    {
       "id": 241,
       "name": "Miltank"
     },
@@ -865,6 +873,22 @@
     {
       "id": 247,
       "name": "Pupitar"
+    },
+    {
+      "id": 248,
+      "name": "Tyranitar"
+    },
+    {
+      "id": 255,
+      "name": "Torchic"
+    },
+    {
+      "id": 256,
+      "name": "Combusken"
+    },
+    {
+      "id": 257,
+      "name": "Blaziken"
     },
     {
       "id": 258,
@@ -1163,6 +1187,14 @@
       "name": "Solrock"
     },
     {
+      "id": 339,
+      "name": "Barboach"
+    },
+    {
+      "id": 340,
+      "name": "Whiscash"
+    },
+    {
       "id": 341,
       "name": "Corphish"
     },
@@ -1189,6 +1221,10 @@
     {
       "id": 349,
       "name": "Feebas"
+    },
+    {
+      "id": 350,
+      "name": "Milotic"
     },
     {
       "id": 351,
@@ -1243,8 +1279,16 @@
       "name": "Clamperl"
     },
     {
+      "id": 367,
+      "name": "Huntail"
+    },
+    {
       "id": 368,
       "name": "Gorebyss"
+    },
+    {
+      "id": 369,
+      "name": "Relicanth"
     },
     {
       "id": 370,
@@ -1253,6 +1297,14 @@
     {
       "id": 371,
       "name": "Bagon"
+    },
+    {
+      "id": 372,
+      "name": "Shelgon"
+    },
+    {
+      "id": 373,
+      "name": "Salamence"
     },
     {
       "id": 374,
@@ -1297,6 +1349,10 @@
     {
       "id": 394,
       "name": "Prinplup"
+    },
+    {
+      "id": 395,
+      "name": "Empoleon"
     },
     {
       "id": 396,
@@ -1351,6 +1407,10 @@
       "name": "Shieldon"
     },
     {
+      "id": 411,
+      "name": "Bastiodon"
+    },
+    {
       "id": 412,
       "name": "Burmy"
     },
@@ -1365,6 +1425,10 @@
     {
       "id": 415,
       "name": "Combee"
+    },
+    {
+      "id": 416,
+      "name": "Vespiquen"
     },
     {
       "id": 417,
@@ -1473,6 +1537,14 @@
     {
       "id": 446,
       "name": "Munchlax"
+    },
+    {
+      "id": 447,
+      "name": "Riolu"
+    },
+    {
+      "id": 448,
+      "name": "Lucario"
     },
     {
       "id": 449,
@@ -1819,6 +1891,10 @@
       "name": "Tirtouga"
     },
     {
+      "id": 565,
+      "name": "Carracosta"
+    },
+    {
       "id": 568,
       "name": "Trubbish"
     },
@@ -1903,6 +1979,10 @@
       "name": "Karrablast"
     },
     {
+      "id": 589,
+      "name": "Escavalier"
+    },
+    {
       "id": 590,
       "name": "Foongus"
     },
@@ -1941,6 +2021,14 @@
     {
       "id": 599,
       "name": "Klink"
+    },
+    {
+      "id": 600,
+      "name": "Klang"
+    },
+    {
+      "id": 601,
+      "name": "Klinklang"
     },
     {
       "id": 602,
@@ -1989,6 +2077,10 @@
     {
       "id": 616,
       "name": "Shelmet"
+    },
+    {
+      "id": 617,
+      "name": "Accelgor"
     },
     {
       "id": 618,
@@ -2179,6 +2271,10 @@
       "name": "Heliolisk"
     },
     {
+      "id": 700,
+      "name": "Sylveon"
+    },
+    {
       "id": 702,
       "name": "Dedenne"
     },
@@ -2269,6 +2365,10 @@
     {
       "id": 739,
       "name": "Crabrawler"
+    },
+    {
+      "id": 740,
+      "name": "Crabominable"
     },
     {
       "id": 742,
@@ -2403,6 +2503,14 @@
       "name": "Blacephalon"
     },
     {
+      "id": 814,
+      "name": "Raboot"
+    },
+    {
+      "id": 815,
+      "name": "Cinderace"
+    },
+    {
       "id": 816,
       "name": "Sobble"
     },
@@ -2515,6 +2623,14 @@
       "name": "Barraskewda"
     },
     {
+      "id": 848,
+      "name": "Toxel"
+    },
+    {
+      "id": 849,
+      "name": "Toxtricity"
+    },
+    {
       "id": 850,
       "name": "Sizzlipede"
     },
@@ -2571,6 +2687,10 @@
       "name": "Cursola"
     },
     {
+      "id": 865,
+      "name": "Sirfetch'd"
+    },
+    {
       "id": 867,
       "name": "Runerigus"
     },
@@ -2621,6 +2741,10 @@
     {
       "id": 886,
       "name": "Drakloak"
+    },
+    {
+      "id": 887,
+      "name": "Dragapult"
     },
     {
       "id": 899,
@@ -2881,6 +3005,10 @@
     {
       "id": 976,
       "name": "Veluza"
+    },
+    {
+      "id": 978,
+      "name": "Tatsugiri"
     },
     {
       "id": 979,
