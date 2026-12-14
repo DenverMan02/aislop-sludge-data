@@ -1,0 +1,24 @@
+# Owned Pokémon
+
+- Scyther
+- Heracross
+- Butterfree
+- Dustox
+- Kricketune
+- Beautifly
+- Illumise
+- Sewaddle
+- Ledyba
+- Burmyfem
+- Beedrill
+- Pineco
+- Burmymale
+- Dottler
+- Combeefem
+- Skorupi
+- Venonat
+- Volbeat
+- Nincada
+- Pinsir
+- Venipede
+- Spinarak
