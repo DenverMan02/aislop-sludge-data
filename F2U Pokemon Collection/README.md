@@ -1,6 +1,15 @@
 # F2U Pokémon Collection
 
-A completionist project to find and collect free-to-use original Pokémon/Fakemon designs for a noncommercial Pokémon fangame.
+A collection project to find free-to-use, human-made Pokémon designs for a noncommercial Pokémon fangame.
+
+## Current focus
+
+**Mega Evolutions first!** Prioritize:
+- Mega Evolutions for existing Pokémon.
+- Fakemon that have their own Mega Evolutions.
+- New regional variants also count as Fakemon and are in scope.
+
+Other Fakemon can be recorded for later, but they are not the current hunting priority.
 
 ## Asset requirements
 
@@ -25,4 +34,4 @@ Rejected as a collection source because its designs are already included in esse
 
 ## Collection notes
 
-The project prioritizes finding genuinely new, usable Fakemon designs. Avoid padding the collection with generic Pokémon assets, official Pokémon-only sprite repositories, duplicate designs, or AI-generated packs.
+Prioritize genuinely new, usable Mega Evolutions and Fakemon with Mega Evolutions. New regional variants count as Fakemon. Avoid padding the collection with generic Pokémon assets, official Pokémon-only sprite repositories, duplicate designs, or AI-generated packs.
