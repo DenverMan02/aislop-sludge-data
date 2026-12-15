@@ -58,7 +58,7 @@ Each Pokémon gets:
 
 ### Shiny Mankey → Primeape
 
-<badge>A — Top current investment</badge>
+**Grade: A — Top current investment**
 
 **Role:** Physical breaker / fast midgame attacker  
 **Type:** Fighting  
@@ -84,7 +84,7 @@ Each Pokémon gets:
 
 ### Slowpoke → Slowbro / Slowking
 
-<badge>A− — High-value bulky core</badge>
+**Grade: A− — High-value bulky core**
 
 **Role:** Bulky special attacker / defensive pivot  
 **Type:** Water / Psychic  
@@ -110,7 +110,7 @@ Each Pokémon gets:
 
 ### Tentacool → Tentacruel
 
-<badge>B+ — Fast special tank</badge>
+**Grade: B+ — Fast special tank**
 
 **Role:** Fast special wall / utility attacker  
 **Type:** Water / Poison  
@@ -135,7 +135,7 @@ Each Pokémon gets:
 
 ### Pikachu → Raichu
 
-<badge>B+ — Fast special attacker</badge>
+**Grade: B+ — Fast special attacker**
 
 **Role:** Fast special attacker / Electric coverage  
 **Type:** Electric  
@@ -160,7 +160,7 @@ Each Pokémon gets:
 
 ### Squirtle → Blastoise
 
-<badge>B+ — Reliable bulky Water</badge>
+**Grade: B+ — Reliable bulky Water**
 
 **Role:** Bulky special attacker / general-purpose tank  
 **Type:** Water  
@@ -185,7 +185,7 @@ Each Pokémon gets:
 
 ### Psyduck → Golduck
 
-<badge>B+ — Offensive Water alternative</badge>
+**Grade: B+ — Offensive Water alternative**
 
 **Role:** Offensive special Water attacker  
 **Type:** Water  
@@ -210,7 +210,7 @@ Each Pokémon gets:
 
 ### Spearow → Fearow
 
-<badge>B — Strong physical flier</badge>
+**Grade: B — Strong physical flier**
 
 **Role:** Fast physical attacker  
 **Type:** Normal / Flying  
@@ -235,7 +235,7 @@ Each Pokémon gets:
 
 ### Pidgey → Pidgeot
 
-<badge>C+ — Usable, but outclassed by Fearow offensively</badge>
+**Grade: C+ — Usable, but outclassed by Fearow offensively**
 
 **Role:** Bulkier physical flier  
 **Type:** Normal / Flying  
@@ -260,7 +260,7 @@ Each Pokémon gets:
 
 ### Rattata → Raticate
 
-<badge>C+ — Early-game physical cleaner</badge>
+**Grade: C+ — Early-game physical cleaner**
 
 **Role:** Fast physical cleaner / revenge attacker  
 **Type:** Normal  
@@ -286,7 +286,7 @@ Each Pokémon gets:
 
 ### Weedle → Beedrill / Mega Beedrill
 
-<badge color="warning">C+ regular / A conditional Mega</badge>
+**Grade: C+ regular / A conditional Mega**
 
 **Role:** Physical attacker; conditional Mega wallbreaker  
 **Type:** Bug / Poison  
@@ -317,7 +317,7 @@ Each Pokémon gets:
 
 ### Caterpie → Butterfree
 
-<badge>C — Status niche, poor STAB fit</badge>
+**Grade: C — Status niche, poor STAB fit**
 
 **Role:** Sleep/status support / special coverage  
 **Type:** Bug / Flying  
