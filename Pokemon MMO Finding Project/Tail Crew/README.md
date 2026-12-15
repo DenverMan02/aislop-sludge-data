@@ -1,0 +1,177 @@
+# Tail Crew
+
+**Game:** [Tail Crew](https://tailcrew.com/)  
+**Tracking started:** December 15, 2026  
+**Last updated:** December 15, 2026  
+**Status:** Actively played; early Kanto progression
+
+This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, progression, mechanics, events, bugs, and open questions. Distinguish **player-observed facts** from **guide-reported information** and **working hypotheses**; the game has inconsistent documentation/UI and several mechanics are still being reverse-engineered.
+
+## Current caught Pokémon
+
+**11 Pokémon caught.**
+
+| Pokémon | Current level / notes |
+|---|---|
+| Squirtle | Level not recorded; starter / learnset reference |
+| Rattata | Level not recorded |
+| Pidgey | Level not recorded |
+| Tentacool | Level 6 when caught near Pallet |
+| Spearow | Level not recorded |
+| Mankey | Level not recorded |
+| Caterpie | Level not recorded |
+| Weedle | Level not recorded |
+| Pikachu | Level not recorded |
+| Slowpoke | Level 12; caught overleveled |
+| Psyduck | Level 12; caught overleveled |
+
+Levels not listed above have not yet been recorded. Slowpoke and Psyduck were both found at level 12; Tentacool was caught at level 6 after returning to Pallet.
+
+## Progression and battle notes
+
+- The player reached **Rival 1.5** and barely won while underleveled.
+- Player's team was around **levels 4–7**; the rival used two Pokémon at **level 9**. The player won using a full six-Pokémon team.
+- Wild battles are reported to use real-time combat, while rival battles use turn-based combat.
+- Surf encounters can appear early because of how overworld encounters are calculated; the player encountered Surf-accessible Pokémon before normal Surf progression.
+- After Rival 1.5, the trainer-battle camera reportedly failed to return to its normal overworld orientation. This also rotated the effective movement directions and made movement difficult. Whether a reload fully fixes this is not yet confirmed.
+
+## Battle mechanics: old-generation clues
+
+The strongest current working hypothesis is that Tail Crew uses **pre-Generation IV type-based physical/special categories**, similar to Generation III. In that system, a move's type determines its damage category, rather than each move having its own category.
+
+### Type-based category reference (Gen III model)
+
+**Physical:** Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost, Steel  
+**Special:** Fire, Water, Grass, Electric, Psychic, Ice, Dragon, Dark
+
+Examples under this model:
+- Gust (Flying) is Physical.
+- Acid (Poison) is Physical.
+- Bite (Dark) is Special.
+- Shadow Ball (Ghost) is Physical.
+- Earthquake (Ground) is Physical.
+- Ice Beam (Ice) is Special.
+- Dragon Claw (Dragon) is Special.
+- Hidden Power Grass is Special; Hidden Power Ground would be Physical.
+
+### Player-observed clues
+
+- Tackle has been observed at **35 BP**.
+- Bubble has been observed at **20 BP**.
+- Bite is Dark-type and appears to be **Special**, consistent with the Gen II/III type-based split.
+- Gust and Acid have been observed as **Physical**.
+- Hidden Power has variable type and power; one observed Hidden Power was **42 BP Grass**, consistent with pre-Gen VI Hidden Power behavior.
+- Squirtle's listed level-up moves are Bite (18), Rapid Spin (23), Protect (28), Rain Dance (33), Skull Bash (40), and Hydro Pump (47). This exact sequence matches the Gen II/III Squirtle level-up learnset.
+- Bite illustrates the old category system especially well: it was Normal/Physical in Gen I, Dark/Special in Gen II–III, and Dark/Physical after Gen IV's physical/special split.
+
+**Important caveat:** These observations strongly support the old type-based category model, but not every modern move or type has been tested in Tail Crew. Newer types such as Fairy, and moves introduced after Gen III, need in-game verification. Do not assume all moves use their earliest-ever implementation; that is a hypothesis, not established behavior.
+
+### Lunala / modern Pokémon implications (theory only)
+
+If Tail Crew applies the old type-based categories consistently to later-generation moves:
+- Moongeist Beam (Ghost) would be Physical, even though Lunala's Special Attack is higher than its Attack.
+- Dark-type attacks would be Special, which could hurt high-Attack Pokémon such as Weavile, Absol, and Mega Gyarados.
+- Ghost-type attacks would be Physical, potentially benefiting high-Attack users such as Mega Banette.
+- Fighting-type special moves such as Focus Blast would become Physical, potentially benefiting Mega Mewtwo X.
+
+These are predictions from the Gen III model, **not yet confirmed Tail Crew damage tests**. Mega Pokémon and post-Gen-III species/moves are particularly interesting edge cases.
+
+## Abilities and stat display
+
+- Abilities **do exist**. The player initially thought they might be absent because the Evolution screen seemed to mention them mainly for Mega Evolutions, but subsequently confirmed that normal abilities are present.
+- Tail Crew's documentation reportedly gives Koffing and Gengar with Levitate as examples of abilities affecting battles.
+- Mega Evolution may change a Pokémon's ability; do not assume this means abilities are exclusive to Megas.
+- A displayed stat total of **88** for Squirtle was initially mistaken for its base stat total. The player realized this number is a level-/evolution-adjusted stat total used to compare stat differences between evolutionary stages; it is **not** Squirtle's actual BST.
+- Friendship gain is reportedly **daily limited**. The exact cap and reset behavior have not yet been established.
+
+## Evolutions and learnsets
+
+- Squirtle's current displayed level-up learnset:
+  - Level 18 — Bite
+  - Level 23 — Rapid Spin
+  - Level 28 — Protect
+  - Level 33 — Rain Dance
+  - Level 40 — Skull Bash
+  - Level 47 — Hydro Pump
+- The sequence matches the Gen II/III learnset, but that alone does not identify which of those two generations the game uses.
+- Crobat and Steelix were checked in the guide after the player worried they might not be implemented. The guide reportedly lists Golbat → Crobat by friendship and Onix → Steelix using a Metal Coat with a Link Stone / trade-style evolution. These methods have not yet been personally tested by the player.
+
+## Pokédex and regional content
+
+- A previous Tail Crew Pokédex/guide check reported **970 Pokémon**.
+- Tail Crew's own description reportedly says Generation I–VII are fully represented and Generation VIII/IX are only partially represented.
+- The player noticed Annihilape was absent. This is one observed omission; do not infer that all missing species are simply the last entries in the National Dex. The missing Generation VIII/IX roster has not been established.
+- Alola is not yet available as a playable region, according to the player's current game experience.
+- Regional forms such as Alolan Vulpix and Galarian Meowth are reportedly presented through a Forms button and share a National Dex number with their base species. Whether these forms are purely cosmetic or have distinct battle typing/stats/abilities remains unconfirmed.
+
+## Legendary Pokémon and event systems
+
+### Scheduled Legendary events
+
+The player found that the game **does show an upcoming Legendary schedule**. This corrects an earlier mistaken claim that there was no schedule.
+
+Schedule observed on December 15, 2026:
+| Pokémon | Event timing |
+|---|---|
+| Zapdos | Current event |
+| Moltres | December 18, 2026 |
+| Mew | December 25, 2026 |
+| Articuno | January 1, 2027 |
+
+The schedule is visible in-game and lets players plan for upcoming events. Recheck the UI for later dates rather than assuming the rotation continues unchanged.
+
+### Universal Legendary Shards
+
+Player-observed shard findings:
+- A **Universal Legendary Shard** was obtained randomly.
+- A Christmas gift later contained **two more Universal Legendary Shards**.
+- At least **three Universal Legendary Shards** have therefore been obtained so far.
+- The shard can currently be used for eligible Sinnoh Legendary Pokémon, but **not** Phione, Manaphy, Arceus, Darkrai, or Shaymin.
+- Other Legendary Pokémon require additional eligibility requirements before the Universal Legendary Shard can be used on them. The exact requirements for each species have not yet been documented.
+- Alola is not yet available, so Alolan Legendary eligibility/content is not currently testable.
+
+### Christmas gifts and token spins
+
+- The event appears to provide **six Christmas gifts daily**; the player had found the third gift of the day when one contained two Universal Legendary Shards.
+- A Christmas gift also provided a **Christmas token**.
+- The token spin can potentially award diamonds.
+- One spin awarded **three Dialga Shards**.
+- Reward odds and the complete reward pool have not yet been established.
+
+### Legendary access and monetization
+
+- A diamond gacha can award Legendary Pokémon.
+- The in-game Mall reportedly does not directly sell Legendary Pokémon, but a premium-currency gacha that can award them still creates a paid Legendary acquisition route.
+- Permanent game-speed upgrades were observed at **$10 for 2× speed** and **$15 for 3× speed**; 1× speed is free.
+- Earlier guide research suggested normal missions/medals/story/daily rewards do not routinely grant diamonds and described paid Trainer Club / diamond packs. The Christmas token wheel may be an exception because it can award diamonds; the full free-diamond economy needs more testing.
+- Do not describe Legendaries as exclusively paywalled: the Universal Legendary Shard and scheduled Legendary events are additional routes.
+
+## Other game systems and observations
+
+- Wild encounters and rival battles use different battle styles (real-time wild battles versus turn-based rival battles).
+- Settings interaction can trigger a blue graphics flicker; the flicker can also happen randomly.
+- The game has expanded its regions rapidly. Earlier observations recorded Kanto, Johto, Hoenn, Sinnoh, and Unova content; current region availability should be checked in-game because updates are frequent.
+- The Mega Stone gacha reportedly contains 56 stones. The observed/mentioned list includes many early-generation Mega Stones plus items for Lopunny, Garchomp and Garchomp Z, Lucario and Lucario Z, Abomasnow, Gallade, Darkrai, and a Meteorite Shard for Rayquaza. Darkranite is associated with Pokémon Legends: Z-A Mega Dimension DLC content. A stone/item appearing in the gacha does **not** prove that the corresponding Mega form is fully implemented in battles; the player noted that not all Megas are implemented yet.
+- Game UI/guide information has been inconsistent. Prefer direct in-game tests and label claims by confidence.
+
+## Open questions / next tests
+
+- [ ] Confirm whether a full relog resets the stuck trainer-battle camera and movement orientation.
+- [ ] Determine where normal Pokémon abilities are displayed and whether all abilities work in battle.
+- [ ] Test actual damage/category behavior for modern moves, especially Moongeist Beam, Fairy moves, and moves introduced after Gen III.
+- [ ] Confirm the category of representative moves with known high/low Attack versus Special Attack users.
+- [ ] Test how friendship gain is capped daily and how the cap resets.
+- [ ] Record exact levels and moves for the other caught Pokémon.
+- [ ] Find the full list of missing Gen VIII/IX Pokémon; do not assume a contiguous National Dex cutoff.
+- [ ] Establish which regional forms have different battle types, stats, abilities, or moves rather than only alternate appearances.
+- [ ] Document exact unlock requirements for Universal Legendary Shard eligibility outside Sinnoh.
+- [ ] Track Christmas gift locations, all six daily rewards, token-spin outcomes, and any free diamond rewards.
+- [ ] Verify Crobat and Steelix evolution methods in-game.
+- [ ] Track which Mega forms are actually battle-usable, not merely represented by stones/items.
+
+## Confidence labels used in this folder
+
+- **Player-observed:** Directly seen or experienced by the player in the live game.
+- **Guide-reported:** Stated in a Tail Crew guide or official description, but not personally tested.
+- **Working hypothesis:** A plausible explanation based on observed mechanics; not confirmed.
+- **Untested:** Not yet checked in-game.
