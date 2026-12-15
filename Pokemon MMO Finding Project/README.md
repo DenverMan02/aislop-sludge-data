@@ -27,7 +27,7 @@ This is the working catalog for the search for **playable Pokémon MMOs**. It re
 | Pokémon Blaze Online | https://www.pokemonblazeonline.com/ | Reported playable | User has already played it and got stuck; do not present as a fresh discovery. |
 | Pokémon MMO 3D | https://pokemon-mmo-3d.com/en | Reported playable | Downloadable 3D multiplayer game with real-time combat. |
 | PokeWorld MMO | https://pokeworldmmo.com/ | Reported playable | Separate 3D persistent-world project; user previously tried it and experienced lag / rare legendaries. |
-| Pokémon World (pokemonworld.net) | https://pokemonworld.net/ | Reported playable; verify | Eight-region 3D/browser project; distinct from PWO and PokeWorld MMO. |
+| Pokémon World (pokemonworld.net) | https://pokemonworld.net/ | Launches, but poor usability reported | User tested both web and mobile versions and found the graphics very buggy on both. Treat as technically accessible, not a good-quality playable recommendation. Distinct from PWO and PokeWorld MMO. |
 | Pokémon Dusk Reborn | https://pkmnreborn.com/ | Reported playable; verify | Browser persistent-world RPG; regions, badges, trading, clans and PvP advertised. |
 | PokéChaos Online | https://pokechaos.com/en | Reported playable | Browser MMO; story, clans, PvP and legendary systems. Lunala route not established in earlier Lunala research. |
 | Tail Crew | https://tailcrew.com/ | Reported playable | Newer 3D browser MMO; shared world, raids, guilds and PvP advertised. |
