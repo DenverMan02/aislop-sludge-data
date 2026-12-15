@@ -20,3 +20,12 @@ These are dated playthrough snapshots, not guaranteed current balances or prices
 ## Sniffer farm
 
 A free-to-use farm with **four Sniffers** was found. Cobblemon may add or alter Sniffer drops compared with vanilla Minecraft, but the exact PokeClash drop table has not yet been confirmed.
+
+## Restricted spawns
+
+PokeClash has two separate restricted-spawn cooldown rules, as reported during play:
+
+- **Global restricted-spawn cooldown:** After a restricted spawn occurs, **five more restricted spawns** must happen before another restricted spawn can occur.
+- **Individual Pokémon cooldown:** Each individual Pokémon species is restricted from spawning again for **five restricted spawns after it appears**.
+
+These are separate restrictions: the global cooldown limits how soon *any* next restricted spawn can happen, while the individual cooldown prevents the same Pokémon from appearing again too soon. The rules above are player-reported observations, not independently verified server documentation.
