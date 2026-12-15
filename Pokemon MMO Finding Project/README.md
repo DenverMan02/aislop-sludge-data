@@ -1,0 +1,139 @@
+# Pokémon MMO Finding Project
+
+**Catalog snapshot: December 15, 2026**
+
+This is the working catalog for the search for **playable Pokémon MMOs**. It records every distinct candidate surfaced in the December 15 research pass, including conventional shared-world MMOs, idle MMOs, and PokéTibia servers.
+
+## Rules for this catalog
+
+- The goal is to find games that can actually be played, not to build a museum of dead projects.
+- A surviving website, old download, directory listing, or announcement is **not** proof that a game is currently playable.
+- Keep uncertain entries, but label them **provisional / needs recheck**. Do not silently promote them to confirmed.
+- Separate conventional shared-world MMOs from idle games and PokéTibia-style games.
+- Recheck the actual client, server status, registration, and recent activity before recommending a game as playable.
+- Record user experience, exclusions, wipes/resets, monetization, legendary availability, fakemon/custom forms, and meaningful PvE as research continues.
+- Do not confuse similarly named projects. In particular, the two PokeAFK projects, the several PokeWorld projects, and PokeMMO versus unrelated games with similar names are separate entries.
+
+**Important:** The status labels below preserve what was reported during the initial research pass. They are not a guarantee that every server remains online after this snapshot. Treat population numbers as dated snapshots, not stable player counts.
+
+## A. Conventional shared-world Pokémon MMOs
+
+| Game | Website / client | Snapshot status | Notes |
+|---|---|---|---|
+| PokeMMO | https://pokemmo.com/en/ | Reported playable; established | Multi-region MMO; requires compatible game ROMs. |
+| Pokémon Revolution Online (PRO) | https://pokemonrevolution.net/ | Reported playable; established | Multi-region MMO. User previously rejected it because of the EXP/evolution system; do not recommend again unless user reopens it. |
+| Pokémon World Online (PWO) | https://www.pokemon-world-online.com/ | Reported playable | Long-running online Pokémon RPG; recent events/client activity were cited. |
+| PokéOne | https://pokeonecommunity.com/ | Reported playable | Multi-region MMO; a server-status snapshot reportedly showed it online. |
+| Pokémon Blaze Online | https://www.pokemonblazeonline.com/ | Reported playable | User has already played it and got stuck; do not present as a fresh discovery. |
+| Pokémon MMO 3D | https://pokemon-mmo-3d.com/en | Reported playable | Downloadable 3D multiplayer game with real-time combat. |
+| PokeWorld MMO | https://pokeworldmmo.com/ | Reported playable | Separate 3D persistent-world project; user previously tried it and experienced lag / rare legendaries. |
+| Pokémon World (pokemonworld.net) | https://pokemonworld.net/ | Reported playable; verify | Eight-region 3D/browser project; distinct from PWO and PokeWorld MMO. |
+| Pokémon Dusk Reborn | https://pkmnreborn.com/ | Reported playable; verify | Browser persistent-world RPG; regions, badges, trading, clans and PvP advertised. |
+| PokéChaos Online | https://pokechaos.com/en | Reported playable | Browser MMO; story, clans, PvP and legendary systems. Lunala route not established in earlier Lunala research. |
+| Tail Crew | https://tailcrew.com/ | Reported playable | Newer 3D browser MMO; shared world, raids, guilds and PvP advertised. |
+| Pokémon Wonderful / PokeWonder | https://pokewonder.online/ | Reported playable | Browser MMO; gyms, market, guilds and legendary Pokémon advertised. |
+| Red & Blue Online | https://redblueonline.com/ | Provisional; verify live client | Shared Kanto-style online adventure; trading/chat/PvP advertised. |
+| PRPG | https://prpg.nl/ | Provisional; verify live client | Browser world called Halcyon; regions, trading, breeding and legendary raids advertised. |
+| PokeForce | https://pokeforce.org/ | Development / public-test claim; verify | Johto-focused project; professions, crafting, fishing, guilds and economy advertised. |
+| Pokémon Engine | https://mmo.sgrillo.net/ | Provisional; verify | Small browser Kanto MMO project with shared map and real-time combat claims. |
+| PopoSafari | https://poposafari.net/ | Provisional; verify | Browser exploration/catching game; shared-world claim needs independent verification. |
+| Pokéngine | https://pokengine.org/ | Reported playable | Community-created regions and fakemon; browser-based multiplayer platform. |
+| PokeZen | https://playpokezen.com/ | Reported open beta | Windows/Android; Sinnoh adventure and Hoenn remake; trading, PvP and Battle Frontier advertised. |
+| PokeNexus | https://poke-nexus.com/ | Provisional; registration/site available, population unverified | Browser MMO claims five regions, 800+ Pokémon, clans, ranked PvP and trading. |
+| PokeIsrael | https://www.pokeisrael.net/en/ | Reported playable | Browser RPG with shared town/chat, trading, clans and raids. Hebrew community elements; English interface available. |
+| POKEWORLD (playpokeworld.com) | https://playpokeworld.com/ | Reported playable; verify | Separate browser/Android 3D project; Kanto/Johto, raids, guilds and housing advertised. |
+| PokeWorld (pokeworld.co.il) | https://pokeworld.co.il/ | Reported playable; verify | Separate Hebrew-language 3D browser project; December update was cited. |
+| Pokémon Dawn of Darkness (revival) | https://pdod.dev/ | Reported open beta | Revived project; Windows launcher, guilds, ranked PvP and large Pokédex advertised. |
+| Pokémon Rebirth | https://www.pokemonrebirth.com/ | **Not confirmed playable** | Previous check found registration paused / maintenance. Keep out of confirmed-playable recommendations until rechecked. |
+| PokeValley | Not established | **Not confirmed playable** | Previous client check returned an error. |
+| Pokémon Endurance Online | https://pokemonenduranceonline.dpdns.org/ | **Provisional / client failed accessibility check** | Announced release December 15, 2026; shared browser world advertised, but client did not load during check. |
+| PokeArise MMO | https://phaex01.itch.io/pokearise-mmo | **Provisional / not independently verified** | Itch.io marks Released; browser multiplayer, raids, guilds and co-op advertised. |
+| PokeRPG (pokemonrpggame.com) | https://www.pokemonrpggame.com/ | **Provisional / server unverified** | Browser MMO claims guild raids, market, breeding and 1,025 species. |
+| PokéFields | https://pokefields.com/ | **Playable beta claim; temporary test** | Upcoming downloadable MMO; beta/test access reported, but not a stable permanent progression recommendation. Announced launch date in prior research: February 21, 2027. |
+
+## B. Idle / automated Pokémon MMOs
+
+These are online multiplayer games, but their core progression is more automated than a traditional shared-world Pokémon adventure. Keep them in a separate category.
+
+| Game | Website | Snapshot status | Notes |
+|---|---|---|---|
+| PokéHunt | https://pkhunt.online/en/ | Reported playable | Hunting, raids, guilds, market, PvP and offline progress advertised. |
+| pokeAFK (pokeafk.io) | https://pokeafk.io/ | Reported playable | Separate project; 844 Pokémon, regions, bosses, guild wars, trading and offline hunting advertised. |
+| PokeAFK (pokeafk.com) | https://pokeafk.com/ | Reported playable | **Different project** from pokeafk.io; shared city, arena, dungeons, bosses, breeding and guilds advertised. |
+| Sigma Project | https://sigmaproject.online/en | Provisional | Idle MMO systems advertised; launcher endpoint was not independently reachable in prior check. |
+| Poke Idle World | https://poke.idleworld.online/ | Reported playable; population claim unverified | Idle RPG with catching, automated combat, trading and rankings. Self-reported player numbers should not be treated as verified. |
+
+## C. PokéTibia / Open Tibia Pokémon MMORPG servers
+
+These are individual servers in the Pokémon-themed Tibia ecosystem. They count as playable MMO candidates, but are a distinct gameplay style. Server names, operators, populations and availability can change quickly.
+
+| Server / game | Website | Snapshot status | Notes |
+|---|---|---|---|
+| KPDO / Exaioros | https://www.exaioros.com/ | Reported active | Multiple worlds; breeding, Mega Evolution and other progression systems. |
+| PokeXGames | https://www.pokexgames.com/ | Reported active | Major long-running project. Amber world reportedly launched December 4, 2026; a scheduled Amber shutdown on February 2, 2027 was also reported. Verify current world details before investing. |
+| PokeStorm | https://www.pokestorm.com.br/ | Reported active; snapshot ~20 online | Distortion World, paradox Pokémon and Mega Evolutions advertised; recent update cited. |
+| PokeBoom | https://www.pokeboom.com.br/ | Reported active; snapshot ~19 online | PC/mobile client, guilds, rankings and events. |
+| PokeImperium | https://pokeimperium.com/ | Reported active; small population | Mega Evolution, new continent, legendary bosses and ranked PvP. English interface reported. |
+| PokeXExtreme | https://pokexextreme.online/ | Reported online | Windows/mobile client, guilds, houses and rankings. |
+| P. Ancient Royals | https://www.ancroyals.com/ | Reported active; snapshot ~3–10 online | PC/Android, dungeons, held items, Mega Pokémon and PvP. |
+| NewPokemon | https://newpokemon.com.br/ | Reported active; tiny population | AFK hunting, dungeons, Mega bosses, IVs/EVs; December 15 client update cited. |
+| PokeAvalar | https://pokeavalar.pl/ | Technically online; very low / zero population snapshot | Custom PokéTibia world, evolutions, shinies, auctions and gyms. |
+| Poke Mania / PokeX Mania | https://pokexmania.com.br/ | Reported active; snapshot ~10–11 online | Pokémon Ultra Fusion, client download, rankings, guilds and marketplace. |
+| PokeXMortal | https://pokexmortal.com/ | Reported online; snapshot ~22 connected | Custom Open Tibia Pokémon world; population is monitor-reported. |
+| PokeOnline | https://www.pokeonline.com.br/ | Reported online | Quests, bosses, rare Pokémon, shinies, Megas, clans and PC/mobile support. |
+| Poke Jagger | https://poke.jaggerold.com.br/ | Technically online; effectively empty snapshot | Houses, guilds, market and highscores; do not describe as populated. |
+
+## D. Other names retained from the wider discovery pass
+
+These were mentioned in the earlier broad search but were not established as playable in the focused live-game check. They are **leads only**, not confirmed recommendations:
+
+- Pokémon Creed — https://www.pokemoncreed.net/
+- PokeFields — https://pokefields.com/ (also listed above)
+- PokeKoi
+- PokeFields
+- PokeWorld Online (older 2009 project; distinct from modern PokeWorld titles)
+- Pokémon Crater recreation projects
+- Pokémon Legion
+- Pokémon Legion RPG
+- Pokémonia
+- Pokémon NXT MMO
+- Pokémon Mystery Universe (PMU)
+- Pokémon Mystery Realms
+- PMD Online — https://pmd-online.com/ (Mystery Dungeon genre; user has previously tried / discussed a different Minecraft PMD Online, so verify identity before recommending)
+- Pokémon Mystery Dungeon Online — https://pokemonmysterydungeononline.com/ (development status needs recheck)
+- PokéLabyrinth (co-op/action RPG; not established as a persistent-world MMO)
+
+## E. Names explicitly not to treat as confirmed playable
+
+These appeared in the broader historical sweep, but should not be mixed into the playable catalog without fresh evidence:
+
+- Pokémon Crater (original service closed; Pokémon Vortex is a successor, not the same live MMO).
+- TPPC Online RPG / Pokémon Poke Center (online browser RPG, but not a conventional shared-world MMO; user has previously excluded TPPC-style virtual-pet sites in the Lunala search).
+- Pokémon Online (POL), Pokémon Online Revolution, Pokémon Global, Pokénet, Pokémonium (historical lineage / shutdowns).
+- Pokémon Den of Ages, PoKéQuesT, Pokémon Fantasy, Pokémon World Wide, Kando World, Pokémon: The Online Adventures / Pokémon Universe, Ekaiyo Online.
+- Pokémon Cyrus Online, older PokeWorld Online (2009), PokémonCraft / MonsterMMORPG, Pokémon Net Realm, Pokémon Dawn (XNA-era project), Pokémon Planet Legacy.
+- Pokémon PokeMMO (2012 browser project; not the modern PokeMMO).
+- PokeStory, older Pokémon Universe Online, older Pokémon Legion projects where current playability is not verified.
+- Pokémon Vortex, DelugeRPG, Pokémon Indigo, UnovaRPG, Pokémon Eclipse RPG, Pokémon Paradise RPG, PokemonFanGame, PokéVerse, PokeOrigins, WorldRift, PokExp, Evolution World, PokeMeowRPG: browser RPG / MMO-adjacent leads; require evidence of a live shared persistent world before promotion.
+- Virtual-pet / idle directory entries such as PokémonPets, PokéFarm Q, PokéHeroes, Global PokéDeX Plus, PokeSeason, PokeAway Online, PokeKoi, Idle Poke Moon, Poke Idle Legend: not conventional shared-world MMOs.
+
+## F. User-specific evaluation notes
+
+- The user wants **playable games**, not dead-game archaeology.
+- The user values substantial PvE, obtainable Legendary Pokémon, meaningful progression and persistent worlds.
+- Fakemon and new forms are desirable bonuses, not mandatory.
+- The game must be genuinely free-to-play in the sense that core gameplay and meaningful progression are available without paying. Paid advantages are acceptable.
+- Favor lasting worlds and no full wipes. Clearly flag seasonal resets, server wipes and scheduled shutdowns.
+- Do not recommend Minecraft servers/modpacks, Complex Cobblemon, Cobblemon Delta, or traditional Pokémon Essentials/RPG Maker games as part of this MMO hunt.
+- Do not keep recommending games the user has already rejected or played unless the user asks to revisit them.
+- The user has already tried PokeWorld MMO and found severe lag / very rare legendaries; Pokémon Blaze Online was played and the user got stuck; Pokémon Revolution Online was rejected due to its EXP/evolution system.
+- PokeIsrael was previously interesting to the user, but its suitability and legendary acquisition should be evaluated rather than assumed.
+- Keep the Lunala-specific game search in the separate **Pokemon Game Finding Project (Lunala Saga)** folder. This catalog is for the broader MMO hunt; a game appearing here does not mean Lunala is obtainable in it.
+
+## G. Next research tasks
+
+1. Recheck the browser/client launch and current server status for every provisional entry.
+2. Investigate more PokéTibia directories and individual servers; this ecosystem likely contains many additional projects.
+3. Find smaller independent browser MMO developers not covered by generic MMO lists.
+4. For each promising game, verify: playable client, current server activity, wipe policy, F2P progression, PvE depth, Legendary availability, fakemon/forms, and monetization.
+5. Promote an entry to **confirmed playable** only after a successful client/server check or strong current primary-source evidence.
