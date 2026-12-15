@@ -30,7 +30,7 @@ This is the working catalog for the search for **playable Pokémon MMOs**. It re
 | Pokémon World (pokemonworld.net) | https://pokemonworld.net/ | Launches, but poor usability reported | User tested both web and mobile versions and found the graphics very buggy on both. Treat as technically accessible, not a good-quality playable recommendation. Distinct from PWO and PokeWorld MMO. |
 | Pokémon Dusk Reborn | https://pkmnreborn.com/ | Reported playable; verify | Browser persistent-world RPG; regions, badges, trading, clans and PvP advertised. |
 | PokéChaos Online | https://pokechaos.com/en | Reported playable | Browser MMO; story, clans, PvP and legendary systems. Lunala route not established in earlier Lunala research. |
-| Tail Crew | https://tailcrew.com/ | Reported playable | Newer 3D browser MMO; shared world, raids, guilds and PvP advertised. |
+| Tail Crew | https://tailcrew.com/ | Reported playable; graphics/UI issue reported | Newer 3D browser MMO; shared world, raids, guilds and PvP advertised. User reports a blue screen-flicker bug that can occur randomly and is explicitly reproducible when interacting with settings. Severity / cause unknown. |
 | Pokémon Wonderful / PokeWonder | https://pokewonder.online/ | Reported playable | Browser MMO; gyms, market, guilds and legendary Pokémon advertised. |
 | Red & Blue Online | https://redblueonline.com/ | Provisional; verify live client | Shared Kanto-style online adventure; trading/chat/PvP advertised. |
 | PRPG | https://prpg.nl/ | Provisional; verify live client | Browser world called Halcyon; regions, trading, breeding and legendary raids advertised. |
