@@ -170,6 +170,14 @@ Player-observed shard findings:
 - This is consistent with the move's Gen II–V stats: Blizzard had 90% accuracy in Gen I, was reduced to 70% in Gen II, and retained 120 BP through Gen V. Its power dropped to 110 in Gen VI.
 - Therefore, Blizzard rules out Gen I and modern Gen VI+ values, but **does not distinguish Gen II from Gen III**.
 
+
+### Slowking evolution confirmed in Tail Crew's evolution UI
+
+- **Player-observed:** Checking the Slowpoke evolution information shows **Slowking** as an available evolution.
+- This confirms Tail Crew includes at least this Generation II evolutionary branch in its evolution data.
+- **Crobat implication:** Crobat is another Generation II evolution of a Kanto species (Golbat). Its inclusion is plausible, but Slowking's presence alone does not prove Crobat is implemented or that either evolution is available without progression restrictions. Check Golbat's evolution panel directly and test whether friendship evolution is blocked at any point.
+- Comparison note: FireRed/LeafGreen do include both Slowking and Crobat, but block cross-generation evolutions into Generation II/III species until the player obtains the National Pokédex.
+
 ## Other game systems and observations
 
 - Wild encounters and rival battles use different battle styles (real-time wild battles versus turn-based rival battles).
