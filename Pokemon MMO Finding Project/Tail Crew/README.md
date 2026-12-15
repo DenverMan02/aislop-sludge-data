@@ -155,6 +155,14 @@ Player-observed shard findings:
 - **Interpretation:** This is strong evidence that Tail Crew uses **Gen III level-up learnsets**, at least for Pidgey. It does not prove every species' learnset is identical to a particular Gen III game/version, but it is a much more useful discriminator than Squirtle's matching list.
 - The player's level 12 Slowpoke and Psyduck remain potential additional checks; compare their currently known moves against the Gen II and Gen III tables if needed.
 
+
+## Base stat era clue: Beedrill / Mega Beedrill
+
+- **Player-observed:** Mega Beedrill gains **110 total base-stat points** over Tail Crew's regular Beedrill.
+- This matches the pre-Generation VI Beedrill base stats: **65 / 80 / 40 / 45 / 80 / 75 = 385 BST**. Mega Beedrill has **65 / 150 / 40 / 15 / 80 / 145 = 495 BST**, a +110 increase.
+- In Generation VI, regular Beedrill's Attack was increased from 80 to 90, raising its BST to 395. Against that modern base form, Mega Beedrill's 495 BST is only +100.
+- **Interpretation:** This is strong evidence that Tail Crew uses Beedrill's pre-Gen-VI base stats, while still including its later-introduced Mega Evolution. Do not conclude the entire Pokédex uses one uniform stat generation from this single species; use other Pokémon with known historical stat changes to test consistency.
+
 ## TM moves and Blizzard observation
 
 - The player noticed that Pokémon details also expose **TM move compatibility / TM movesets**. This may be less useful than level-up learnsets for identifying Gen II versus Gen III, because TM compatibility can vary by individual game/version and may have been customized for Tail Crew. It remains a possible secondary comparison if a species has a known Gen II/III TM compatibility difference.
