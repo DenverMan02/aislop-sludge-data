@@ -43,20 +43,6 @@ Each analysis considers final evolution by default, with a separate note for how
 
 ## 3. Quick game-wide rankings
 
-| Owned Pokémon | Best relevant evolution | Line grade | Main role | Verdict |
-|---|---|---:|---|---|
-| **Shiny Mankey** | Primeape | **A** | Fast physical breaker | Best immediate investment; shiny bonus fixes some of its stat-budget problems. |
-| **Slowpoke** | Slowbro / Slowking | **A−** | Bulky special attacker / wall | Excellent stats for the old split; choose the evolution's defensive profile. |
-| **Tentacool** | Tentacruel | **B+** | Fast special tank / utility | Excellent Speed and Special Defense; Poison STAB is Physical and uses only 70 Attack. |
-| **Pikachu** | Raichu | **B+** | Fast special attacker | Electric is Special; Raichu has 90 SpA and 100 Speed. |
-| **Squirtle** | Blastoise | **B+** | Bulky special Water attacker | Strong balanced stats and useful Water STAB, but not especially fast. |
-| **Psyduck** | Golduck | **B+** | Offensive special Water attacker | Better immediate special offense and Speed than Blastoise, but less bulk and no secondary typing. |
-| **Spearow** | Fearow | **B** | Fast physical attacker | Both Normal and Flying STAB are Physical; 90 Attack / 100 Speed. |
-| **Weedle** | Beedrill / Mega Beedrill* | **C+ / A*** | Physical attacker | Regular Beedrill is underwhelming; Mega Beedrill could be a major payoff if the form is battle-usable. |
-| **Rattata** | Raticate | **C+** | Fast physical cleaner | Good Speed and Normal STAB, but frail and has modest overall stats. |
-| **Pidgey** | Pidgeot | **C+** | Faster-than-average physical flier | More bulk than Fearow, but less Attack and Speed; its Flying STAB is Physical. |
-| **Caterpie** | Butterfree | **C** | Sleep/status support | Compound Eyes can make status support valuable; its Bug/Flying STABs are Physical despite its better SpA. |
-
 | Owned line | Regular grade | Shiny grade | Main role | Game-wide verdict |
 |---|:---:|:---:|---|---|
 | **Mankey → Primeape** | **B−** | **B** | Fast physical Fighting attacker | Dependable physical option; the shiny boost makes its Attack, Speed and staying power more competitive. |
