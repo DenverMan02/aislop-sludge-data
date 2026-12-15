@@ -146,6 +146,14 @@ Player-observed shard findings:
 - Earlier guide research suggested normal missions/medals/story/daily rewards do not routinely grant diamonds and described paid Trainer Club / diamond packs. The Christmas token wheel may be an exception because it can award diamonds; the full free-diamond economy needs more testing.
 - Do not describe Legendaries as exclusively paywalled: the Universal Legendary Shard and scheduled Legendary events are additional routes.
 
+
+## TM moves and Blizzard observation
+
+- The player noticed that Pokémon details also expose **TM move compatibility / TM movesets**. This may be less useful than level-up learnsets for identifying Gen II versus Gen III, because TM compatibility can vary by individual game/version and may have been customized for Tail Crew. It remains a possible secondary comparison if a species has a known Gen II/III TM compatibility difference.
+- The TM list exposed **Blizzard** with **120 base power** and **70% accuracy**.
+- This is consistent with the move's Gen II–V stats: Blizzard had 90% accuracy in Gen I, was reduced to 70% in Gen II, and retained 120 BP through Gen V. Its power dropped to 110 in Gen VI.
+- Therefore, Blizzard rules out Gen I and modern Gen VI+ values, but **does not distinguish Gen II from Gen III**.
+
 ## Other game systems and observations
 
 - Wild encounters and rival battles use different battle styles (real-time wild battles versus turn-based rival battles).
