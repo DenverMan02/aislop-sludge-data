@@ -157,6 +157,14 @@ Player-observed shard findings:
 
 
 
+
+## Shiny Pokémon: stat bonus and first shiny caught
+
+- **Player-observed:** The player caught a **Shiny Mankey**.
+- **Official Tail Crew rule:** Shiny Pokémon receive **+10% to every stat** (HP, Attack, Defense, Special Attack, Special Defense, and Speed), in addition to the gold SHINY tag. The Tail Crew update notes date this feature to October 28, 2026.
+- This is a Tail Crew-specific gameplay bonus; it is not a standard main-series Pokémon shiny mechanic.
+- The official notes confirm the bonus but do not explicitly explain the developers' reasoning. A reasonable interpretation is that the bonus gives shinies additional gameplay value beyond their rarity and appearance.
+
 ## Ability-generation clues from the caught roster
 
 ### Ordinary ability access appears older than Gen IV
