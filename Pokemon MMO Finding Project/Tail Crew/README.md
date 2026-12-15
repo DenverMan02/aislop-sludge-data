@@ -159,13 +159,17 @@ Player-observed shard findings:
 
 ## Ability-generation clues from the caught roster
 
-### Non-hidden ability additions after Gen III
+### Ordinary ability access appears older than Gen IV
 
-Among the player's currently caught species, two Pokémon gained a **second ordinary (non-hidden) Ability** in Generation IV:
-- **Pidgey:** Gen III had Keen Eye only; **Tangled Feet** was added as its second regular Ability in Gen IV.
-- **Mankey:** Gen III had Vital Spirit only; **Anger Point** was added as its second regular Ability in Gen IV.
+- **Player-observed:** Pidgey does not appear to have the later-added ordinary ability **Tangled Feet**, and Mankey does not appear to have **Anger Point**. The player reports that the roster generally lacks these newer ordinary abilities, while Hidden Abilities are present.
+- **Generation comparison:** Pidgey had Keen Eye as its Gen III ordinary ability; Tangled Feet was added as a second ordinary ability in Gen IV. Mankey had Vital Spirit in Gen III; Anger Point was added in Gen IV.
+- **Interpretation:** Tail Crew's ordinary ability-access pools may be based on older ability slots, while Hidden Abilities are separately included. This is based on the observed options and should be checked against the exact in-game ability lists for each species.
 
-The other current roster species' ordinary Ability slots were already present in Gen III. Their additional Hidden Abilities are later additions (generally made available in Gen V), as separately noted by the player. Therefore, if Tail Crew offers Tangled Feet to Pidgey or Anger Point to Mankey as a normal ability option, that is evidence of at least Gen IV+ ability access data.
+### Lightning Rod description and effect era
+
+- **Player-observed:** Pikachu's Hidden Ability Lightning Rod has this in-game description: "The Pokémon draws in all Electric-type moves. Instead of taking damage from them, its Sp. Atk stat is boosted."
+- This wording matches the modern Generation IX-style description. The immunity plus Special Attack boost was introduced in Generation V; Generation III Lightning Rod only redirected opposing Electric-type moves and did not grant immunity or a Special Attack boost.
+- **Interpretation:** Ability availability and ability implementation appear to use different eras: the ordinary ability pools may be older, while at least Lightning Rod uses a later effect/description. The description strongly suggests modern wording, but the actual effect should still be tested in battle if possible.
 
 ### Later changes to Ability effects
 
