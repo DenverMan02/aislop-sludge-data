@@ -147,6 +147,14 @@ Player-observed shard findings:
 - Do not describe Legendaries as exclusively paywalled: the Universal Legendary Shard and scheduled Legendary events are additional routes.
 
 
+
+### Gen II vs. Gen III test result: Pidgey
+
+- **Player-observed:** The player's Pidgey learned **Quick Attack at level 13**.
+- **Comparison:** Pidgey learns Quick Attack at level 15 in the Gen II level-up learnset, versus level 13 in the Gen III level-up learnset.
+- **Interpretation:** This is strong evidence that Tail Crew uses **Gen III level-up learnsets**, at least for Pidgey. It does not prove every species' learnset is identical to a particular Gen III game/version, but it is a much more useful discriminator than Squirtle's matching list.
+- The player's level 12 Slowpoke and Psyduck remain potential additional checks; compare their currently known moves against the Gen II and Gen III tables if needed.
+
 ## TM moves and Blizzard observation
 
 - The player noticed that Pokémon details also expose **TM move compatibility / TM movesets**. This may be less useful than level-up learnsets for identifying Gen II versus Gen III, because TM compatibility can vary by individual game/version and may have been customized for Tail Crew. It remains a possible secondary comparison if a species has a known Gen II/III TM compatibility difference.
