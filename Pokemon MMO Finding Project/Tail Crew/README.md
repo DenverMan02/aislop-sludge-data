@@ -156,6 +156,30 @@ Player-observed shard findings:
 - The player's level 12 Slowpoke and Psyduck remain potential additional checks; compare their currently known moves against the Gen II and Gen III tables if needed.
 
 
+
+## Ability-generation clues from the caught roster
+
+### Non-hidden ability additions after Gen III
+
+Among the player's currently caught species, two Pokémon gained a **second ordinary (non-hidden) Ability** in Generation IV:
+- **Pidgey:** Gen III had Keen Eye only; **Tangled Feet** was added as its second regular Ability in Gen IV.
+- **Mankey:** Gen III had Vital Spirit only; **Anger Point** was added as its second regular Ability in Gen IV.
+
+The other current roster species' ordinary Ability slots were already present in Gen III. Their additional Hidden Abilities are later additions (generally made available in Gen V), as separately noted by the player. Therefore, if Tail Crew offers Tangled Feet to Pidgey or Anger Point to Mankey as a normal ability option, that is evidence of at least Gen IV+ ability access data.
+
+### Later changes to Ability effects
+
+Some ability effects were changed after Gen III, so names alone do not establish which generation's battle engine Tail Crew uses:
+- **Keen Eye** (Pidgey, Spearow): In Gen III it prevents the holder's accuracy from being lowered. From Gen VI it also ignores the target's evasion stages.
+- **Oblivious** (Slowpoke): In Gen III it prevents infatuation, but not Taunt. It gained Taunt immunity in Gen VI and immunity to Intimidate in Gen VIII.
+- **Lightning Rod** (Pikachu's Hidden Ability): In Gen III it redirects single-target Electric moves in battles where redirection applies. From Gen V it also grants Electric immunity and raises Special Attack when hit by an Electric move.
+
+### Mega-specific later abilities
+
+Mega Evolution adds further abilities not available to the ordinary base forms; for example Mega Beedrill has Adaptability and Mega Pidgeot has No Guard. These are Mega-form abilities, not evidence that the base species' ordinary ability slots were updated.
+
+Sources checked: Bulbapedia's [List of modified Ability access](https://bulbapedia.bulbagarden.net/wiki/Changed_abilities), [Keen Eye](https://bulbapedia.bulbagarden.net/wiki/Keen_Eye_%28ability%29), [Anger Point](https://bulbapedia.bulbagarden.net/wiki/Anger_Point_%28ability%29), [Oblivious](https://bulbapedia.bulbagarden.net/wiki/Oblivious_%28ability%29), and [Lightning Rod](https://bulbapedia.bulbagarden.net/wiki/Lightning_Rod_%28ability%29).
+
 ## Base stat era clue: Beedrill / Mega Beedrill
 
 - **Player-observed:** Mega Beedrill gains **110 total base-stat points** over Tail Crew's regular Beedrill.
