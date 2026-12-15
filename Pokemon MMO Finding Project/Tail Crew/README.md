@@ -243,3 +243,7 @@ Sources checked: Bulbapedia's [List of modified Ability access](https://bulbaped
 - **Guide-reported:** Stated in a Tail Crew guide or official description, but not personally tested.
 - **Working hypothesis:** A plausible explanation based on observed mechanics; not confirmed.
 - **Untested:** Not yet checked in-game.
+
+## Roster guide
+
+See [Roster Viability.md](Roster%20Viability.md) for Smogon-style role analyses, provisional grades, stat spreads, and team-building advice for the currently caught Pokémon.
