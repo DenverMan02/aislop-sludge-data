@@ -19,24 +19,29 @@ The ratings use the following working rules from the player's observations:
 
 The Gen II–V base-stat reference and Gen III type-based category table are linked in the sources section.
 
-## 2. Rating scale
+## 2. Rating scale — game-wide PvE viability
 
-| Grade | Meaning in this guide |
+These grades estimate how useful each Pokémon line is across **Tail Crew as a whole**, not how it compares only with the player's currently caught Pokémon. The reference pool includes the broader species roster, later evolutions, Legendary Pokémon and Mega Evolutions where implemented.
+
+| Grade | General game-wide meaning |
 |---|---|
-| **A** | Strong pick; worth building around in this roster/meta. |
-| **B** | Good and useful, but has a clear limitation or faces competition. |
-| **C** | Niche, outclassed, or heavily dependent on a particular role/move/ability. |
-| **D** | Poor investment for general progression; only use for a specific reason. |
+| **S** | Exceptional; a top-end option that can remain excellent across difficult content. |
+| **A** | Very strong; a high-value investment with a clear advantage or strong role compression. |
+| **B** | Solid; reliably useful, but not among the game's strongest options overall. |
+| **C** | Niche, outclassed, or useful mainly in a narrower role / earlier progression. |
+| **D** | Generally poor investment compared with the wider roster, barring a special strategy. |
 
-Grades are relative to the currently known roster and the observed Tail Crew PvE environment. **No S-tier is assigned yet** because the game-specific damage formula, available move pools, and enemy teams are not sufficiently mapped.
+**These are provisional PvE estimates, not Smogon usage-based tiers or objective rankings.** Tail Crew's full matchup environment, move pools, item access, boss teams and ability implementation are not mapped well enough for precise tiers. A grade describes the Pokémon's expected long-term line value, not its current low-level performance.
 
-Each Pokémon gets:
-- **Line grade:** projected value after reaching its best currently relevant evolution.
-- **Current-stage note:** how worthwhile the Pokémon is before evolving.
-- **Meta fit:** whether its useful STAB types hit the Attack or Special Attack stat under the old split.
-- **Role:** what it should contribute to a team.
+Every line receives two grades:
+- **Regular:** normal, non-shiny version.
+- **Shiny:** same line with Tail Crew's reported **+10% to all six stats**.
 
-## 3. Quick roster ranking
+The shiny grade is not automatically raised. A uniform stat boost improves damage, bulk and Speed, but it does not fix a bad type/category match, poor move access, or a crippling weakness. It can raise a Pokémon's grade when the extra stats materially improve its role or thresholds.
+
+Each analysis considers final evolution by default, with a separate note for how the unevolved Pokémon performs during progression. Mega grades are listed separately and marked conditional unless the Mega is confirmed usable in battle.
+
+## 3. Quick game-wide rankings
 
 | Owned Pokémon | Best relevant evolution | Line grade | Main role | Verdict |
 |---|---|---:|---|---|
@@ -52,13 +57,31 @@ Each Pokémon gets:
 | **Pidgey** | Pidgeot | **C+** | Faster-than-average physical flier | More bulk than Fearow, but less Attack and Speed; its Flying STAB is Physical. |
 | **Caterpie** | Butterfree | **C** | Sleep/status support | Compound Eyes can make status support valuable; its Bug/Flying STABs are Physical despite its better SpA. |
 
-\*Mega Beedrill's **A** grade is conditional on Tail Crew actually implementing Mega Beedrill as a usable battle form and the player obtaining the required Mega access. Having its stone/item represented does not by itself prove the Mega form works.
+| Owned line | Regular grade | Shiny grade | Main role | Game-wide verdict |
+|---|:---:|:---:|---|---|
+| **Mankey → Primeape** | **B−** | **B** | Fast physical Fighting attacker | Dependable physical option; the shiny boost makes its Attack, Speed and staying power more competitive. |
+| **Slowpoke → Slowbro / Slowking** | **B+** | **A−** | Bulky special attacker / defensive pivot | Strong overall stats, excellent defensive profile and two Special STAB types under the old split. |
+| **Tentacool → Tentacruel** | **B+** | **A−** | Fast special tank / utility | 515 BST, 120 Special Defense and 100 Speed give it a valuable combination; Poison STAB is the awkward part. |
+| **Pikachu → Raichu** | **B−** | **B** | Fast special Electric attacker | Strong Speed and useful Special STAB, but it is frail and does not have elite overall stats. Pikachu with Light Ball could be a separate case if supported. |
+| **Squirtle → Blastoise** | **B** | **B+** | Bulky special Water attacker | 530 BST and strong mixed bulk make it dependable, although its offensive stats and Speed are modest. |
+| **Psyduck → Golduck** | **B−** | **B** | Balanced special Water attacker | Respectable 95 Special Attack and 85 Speed, but it lacks an exceptional stat or unique role. |
+| **Spearow → Fearow** | **C+** | **B−** | Fast physical Normal/Flying attacker | Both STAB types are Physical, but 442 BST and limited bulk leave it outclassed by many later options. |
+| **Weedle → Beedrill** | **C** | **C+** | Physical attacker | Poor overall stats and frailty. |
+| **Weedle → Mega Beedrill*** | **A−** | **A** | Fast physical Mega wallbreaker | 150 Attack, 145 Speed and Adaptability are a major payoff if fully implemented; very frail and Mega-dependent. |
+| **Rattata → Raticate** | **C+** | **B−** | Fast physical Normal attacker | 97 Speed and Normal STAB are useful, but its 413 BST and frailty are limiting. Stronger if Guts / Hustle strategies and items work. |
+| **Pidgey → Pidgeot** | **C+** | **B−** | Balanced physical flier | Usable Attack, Speed and bulk, but no exceptional stat; many Flying types can outperform it. |
+| **Caterpie → Butterfree** | **C** | **C+** | Status support / special coverage | Compound Eyes can enable a useful support niche, but both STAB types are Physical while its best attacking stat is Special Attack. |
+
+\*Mega Beedrill's grade assumes that its Mega form, Mega ability and battle transformation are fully implemented and obtainable. A listed stone/item is not proof of battle functionality.
+
+## 4. Individual analyses
+*Mega Beedrill's **A** grade is conditional on Tail Crew actually implementing Mega Beedrill as a usable battle form and the player obtaining the required Mega access. Having its stone/item represented does not by itself prove the Mega form works.
 
 ## 4. Individual analyses
 
-### Shiny Mankey → Primeape
+### Mankey → Primeape
 
-**Grade: A — Top current investment**
+**Regular: B− | Shiny: B**
 
 **Role:** Physical breaker / fast midgame attacker  
 **Type:** Fighting  
@@ -76,7 +99,7 @@ Each Pokémon gets:
 - It has no Annihilape evolution in Tail Crew's currently reported species roster, so evaluate it as Primeape rather than assuming the Gen IX upgrade.
 - Its eventual ceiling depends on which Fighting moves and coverage moves Tail Crew actually makes available.
 
-**Recommendation:** Keep and prioritize. This is the clearest standout of the currently owned group.
+**Recommendation:** A worthwhile general-purpose physical attacker, especially as a shiny. It is not a top-tier game-wide pick, but its type and stat profile work cleanly with the old split.
 
 **Set direction to investigate:** physical Fighting STAB, then Rock/Ground/Normal coverage if the learnset or TMs permit. Do not lock in a final four-move set until its actual move access is recorded.
 
@@ -84,7 +107,7 @@ Each Pokémon gets:
 
 ### Slowpoke → Slowbro / Slowking
 
-**Grade: A− — High-value bulky core**
+**Regular: B+ | Shiny: A−**
 
 **Role:** Bulky special attacker / defensive pivot  
 **Type:** Water / Psychic  
@@ -102,7 +125,7 @@ Each Pokémon gets:
 - Water overlaps with Squirtle, Psyduck and Tentacool in the current collection.
 - Exact availability of recovery, status and coverage moves has not been verified.
 
-**Recommendation:** Definitely keep. It is one of the best long-term options in the collection. Choose Slowbro if physical bulk matters more; choose Slowking if special bulk matters more.
+**Recommendation:** A strong general-purpose investment across the wider roster. The shiny boost can push its already-good bulk and Special Attack into a higher bracket. Choose Slowbro if physical bulk matters more; choose Slowking if special bulk matters more.
 
 **Set direction to investigate:** Water special STAB + Psychic special STAB, followed by recovery/status or Ice coverage if available.
 
@@ -110,7 +133,7 @@ Each Pokémon gets:
 
 ### Tentacool → Tentacruel
 
-**Grade: B+ — Fast special tank**
+**Regular: B+ | Shiny: A−**
 
 **Role:** Fast special wall / utility attacker  
 **Type:** Water / Poison  
@@ -127,7 +150,7 @@ Each Pokémon gets:
 - 65 Defense is a real vulnerability.
 - It competes with several other Water types in this roster.
 
-**Recommendation:** Keep and consider evolving. It offers something different from the other Water types: speed and exceptional special bulk.
+**Recommendation:** A strong all-round utility Pokémon even beyond this collection. Its shiny boost is especially valuable because it improves both its excellent Special Defense and its already-high Speed.
 
 **Set direction to investigate:** Water special STAB, utility/status, and only use Poison attacks when the available move's power justifies the weaker physical stat. Check whether Rapid Spin, Toxic or other support options are available in Tail Crew.
 
@@ -135,7 +158,7 @@ Each Pokémon gets:
 
 ### Pikachu → Raichu
 
-**Grade: B+ — Fast special attacker**
+**Regular: B− | Shiny: B**
 
 **Role:** Fast special attacker / Electric coverage  
 **Type:** Electric  
@@ -152,7 +175,7 @@ Each Pokémon gets:
 - Pikachu's Light Ball would substantially change its rating if Tail Crew has implemented the item, but that has not been confirmed.
 - Exact availability of strong Electric moves and coverage TMs is unknown.
 
-**Recommendation:** Keep. Raichu is a good candidate for the team's fast Special attacker role.
+**Recommendation:** A solid specialist rather than a universal top pick. The shiny boost helps its key Speed and Special Attack, but does not solve its fragility.
 
 **Set direction to investigate:** reliable Electric special STAB, then special coverage if available. Do not assume physical Electric attacks are useful just because Pikachu/Raichu have respectable Attack.
 
@@ -160,7 +183,7 @@ Each Pokémon gets:
 
 ### Squirtle → Blastoise
 
-**Grade: B+ — Reliable bulky Water**
+**Regular: B | Shiny: B+**
 
 **Role:** Bulky special attacker / general-purpose tank  
 **Type:** Water  
@@ -177,7 +200,7 @@ Each Pokémon gets:
 - 85 Special Attack is lower than Golduck's 95 or Slowbro/Slowking's 100.
 - It overlaps heavily with the collection's other Water Pokémon.
 
-**Recommendation:** Keep as the reliable bulky Water choice. It is not necessarily the strongest Water attacker, but it is the safest all-rounder.
+**Recommendation:** A dependable general-purpose Pokémon. Its shiny version is notably more attractive because the bonus improves both defenses, HP and its usable Special Attack.
 
 **Set direction to investigate:** Water special STAB, Ice special coverage, and utility or defensive options.
 
@@ -185,7 +208,7 @@ Each Pokémon gets:
 
 ### Psyduck → Golduck
 
-**Grade: B+ — Offensive Water alternative**
+**Regular: B− | Shiny: B**
 
 **Role:** Offensive special Water attacker  
 **Type:** Water  
@@ -202,7 +225,7 @@ Each Pokémon gets:
 - It lacks Slowbro/Slowking's Psychic STAB and Tentacruel's utility profile.
 - It overlaps with the team's other Water types.
 
-**Recommendation:** Keep as an offensive alternative to Blastoise. If you want Water damage and speed rather than a defensive anchor, Golduck is attractive.
+**Recommendation:** A solid, uncomplicated special attacker, but its stats are spread fairly evenly rather than excelling in one area. Shiny helps, though it remains a middle-of-the-pack option game-wide.
 
 **Set direction to investigate:** Water special STAB + Ice special coverage + utility or another special coverage move.
 
@@ -210,7 +233,7 @@ Each Pokémon gets:
 
 ### Spearow → Fearow
 
-**Grade: B — Strong physical flier**
+**Regular: C+ | Shiny: B−**
 
 **Role:** Fast physical attacker  
 **Type:** Normal / Flying  
@@ -227,7 +250,7 @@ Each Pokémon gets:
 - 65/65 defenses make it vulnerable if it fails to KO.
 - Its role is fairly straightforward and may be outclassed later by stronger physical attackers.
 
-**Recommendation:** Prefer Fearow over Pidgeot if you want a dedicated fast Normal/Flying attacker.
+**Recommendation:** A useful early/midgame attacker, but not a standout across the full game. Shiny Fearow reaches 99 Attack and 110 Speed before level scaling, making it considerably more threatening.
 
 **Set direction to investigate:** strong Flying physical STAB (for example Drill Peck if present), reliable Normal physical STAB, then coverage.
 
@@ -235,7 +258,7 @@ Each Pokémon gets:
 
 ### Pidgey → Pidgeot
 
-**Grade: C+ — Usable, but outclassed by Fearow offensively**
+**Regular: C+ | Shiny: B−**
 
 **Role:** Bulkier physical flier  
 **Type:** Normal / Flying  
@@ -252,7 +275,7 @@ Each Pokémon gets:
 - Pidgeot's 70 Special Attack is not well supported by its Flying STAB under the old split.
 - Its pre-Gen-VI base stats mean it does not receive the later +10 Speed buff.
 
-**Recommendation:** Keep for now, but if the team needs a physical Flying attacker, Fearow is the stronger offensive choice. Pidgeot is the bulkier alternative.
+**Recommendation:** A reasonable generalist, but not a premium long-term investment. The shiny boost makes its rounded stats more appealing, particularly its Speed and Attack.
 
 **Set direction to investigate:** physical Flying/Normal STAB and utility. A Mega Pidgeot analysis should be separate if Tail Crew confirms the form is battle-usable; do not assume it solves the old-split Flying STAB mismatch.
 
@@ -260,7 +283,7 @@ Each Pokémon gets:
 
 ### Rattata → Raticate
 
-**Grade: C+ — Early-game physical cleaner**
+**Regular: C+ | Shiny: B−**
 
 **Role:** Fast physical cleaner / revenge attacker  
 **Type:** Normal  
@@ -278,7 +301,7 @@ Each Pokémon gets:
 - It has no secondary STAB type.
 - It will likely fall behind Primeape and Fearow as stronger physical attackers become available.
 
-**Recommendation:** Useful early, but not a priority for expensive long-term investment unless its ability/item combination proves especially strong.
+**Recommendation:** Mostly an early-game or niche investment. A shiny helps its Attack and Speed, while a working Guts / Hustle setup could improve its damage considerably.
 
 **Set direction to investigate:** Normal physical STAB, Quick Attack or other priority if available, and Super Fang for utility if its Tail Crew learnset retains it.
 
@@ -286,7 +309,9 @@ Each Pokémon gets:
 
 ### Weedle → Beedrill / Mega Beedrill
 
-**Grade: C+ regular / A conditional Mega**
+**Regular Beedrill: C | Shiny Beedrill: C+**
+
+**Mega Beedrill: A− | Shiny Mega Beedrill: A (conditional)**
 
 **Role:** Physical attacker; conditional Mega wallbreaker  
 **Type:** Bug / Poison  
@@ -309,7 +334,7 @@ Each Pokémon gets:
 - Even Mega Beedrill remains very frail physically.
 - Do not invest in regular Beedrill solely because a Mega stone exists; first verify that the Mega can actually be activated and used in battle.
 
-**Recommendation:** Low priority before Mega access; potentially one of the strongest owned lines if Mega Beedrill is fully implemented.
+**Recommendation:** Regular Beedrill is a poor long-term investment across the full roster. Mega Beedrill is a different story: if its transformation and Adaptability function, it becomes a strong game-wide physical Mega. A shiny Mega's 10% boost across its enormous Attack and Speed is a real additional advantage.
 
 **Set direction to investigate:** physical Bug and Poison STAB. Mega Beedrill should prioritize strong attacks that benefit from Adaptability if that ability is active.
 
@@ -317,7 +342,7 @@ Each Pokémon gets:
 
 ### Caterpie → Butterfree
 
-**Grade: C — Status niche, poor STAB fit**
+**Regular: C | Shiny: C+**
 
 **Role:** Sleep/status support / special coverage  
 **Type:** Bug / Flying  
@@ -334,15 +359,15 @@ Each Pokémon gets:
 - It is not fast or bulky enough to compensate through raw stats.
 - Hidden Ability access may help if Tinted Lens is available and working, but it does not fix the low Attack stat.
 
-**Recommendation:** Keep as a utility option if Compound Eyes + sleep support is useful. Do not treat it as a primary damage dealer unless Tail Crew offers unusually good special coverage or a custom exception.
+**Recommendation:** A niche support pick, not a main damage dealer. The shiny boost improves its survivability and Speed, but does not fix the poor STAB-to-offensive-stat fit.
 
 **Set direction to investigate:** status support first; special coverage second. Check whether its actual learnset/TMs include Psychic, Giga Drain or other useful Special attacks.
 
-## 5. Current team-building advice
+## 5. How to use these grades for your current team
 
-### Best six to prioritize from the current collection
+### Example balanced team core from your collection
 
-For a balanced early-Kanto PvE team, my provisional core is:
+This is a roster-synergy suggestion, not the game-wide ranking. For a balanced early-Kanto PvE team, a provisional core is:
 
 1. **Shiny Mankey** — physical Fighting damage; your strongest standout.
 2. **Pikachu → Raichu** — fast Special Electric damage.
@@ -351,7 +376,7 @@ For a balanced early-Kanto PvE team, my provisional core is:
 5. **Spearow → Fearow** — fast physical Flying/Normal attacker.
 6. **Tentacool → Tentacruel** *or* **Psyduck → Golduck** — Tentacruel for special bulk/utility; Golduck for stronger direct Water offense.
 
-This is not a final six: it contains two or three Water types because the current collection is heavily Water-weighted. Once more species are caught, the redundant Water slot is the easiest one to replace.
+This is not a claim that these are the six strongest species in Tail Crew. It contains two or three Water types because the current collection is heavily Water-weighted. As you catch more species, compare them using the game-wide grades above and replace redundant roles.
 
 ### What I would deprioritize
 
