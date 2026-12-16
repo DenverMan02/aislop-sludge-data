@@ -1,10 +1,10 @@
 # Tail Crew — Individual Pokémon Viability Guide
 
 **Last revised:** December 15, 2026  
-**Scope:** Every Pokémon in the currently owned evolutionary lines, with each species and Mega form rated separately.  
+**Scope:** Every Pokémon in the currently owned evolutionary lines, with each species and every eligible Mega form rated separately.  
 **Meta:** Tail Crew's observed old type-based physical/special split, pre-Gen-VI base stats, Gen III-like level-up learnsets, mixed-era ability implementation, and +10% shiny stat bonus.
 
-> **Rating philosophy:** Grades are intended to estimate game-wide Tail Crew PvE usefulness, not how a Pokémon compares only with the player's current collection. Each species is a separate entry. Evolution does not inherit the previous stage's grade, and alternate evolutions are not bundled together. Mega forms receive their own separate entries. Conditional Mega grades are marked with an asterisk.
+> **Rating philosophy:** Grades estimate game-wide Tail Crew PvE usefulness, not how a Pokémon compares only with the player's current collection. Each species and each alternate evolution gets its own entry. Every Mega form for an owned line is listed separately, including multiple Mega variants for the same species. Mega forms are included when a Pokémon Champions Mega ability is documented; forms without a confirmed Champions ability are held out until that data exists. Conditional Tail Crew access or functionality is marked with an asterisk.
 
 ## Rating scale
 
@@ -18,42 +18,47 @@
 
 **Regular** is the non-shiny grade. **Shiny** is the same species with Tail Crew's reported +10% to all six stats. Shiny grades do not automatically rise: the stat boost can improve damage, bulk and Speed, but cannot fix poor STAB/category alignment or missing move access. A grade only rises when the extra stats are expected to change its game-wide usefulness meaningfully.
 
-These are provisional PvE estimates, not official Smogon tiers or usage statistics. Tail Crew's complete boss matchups, encounter balance, movesets, items, battle formulas, and ability effects have not been fully tested.
+These are provisional PvE estimates, not official Smogon tiers or usage statistics. Grades are deliberately conservative: a +10% shiny stat bonus does not automatically earn a higher tier, and high BST alone does not guarantee a high rating. Tail Crew's complete boss matchups, encounter balance, movesets, items, battle formulas, and ability effects have not been fully tested.
 
 ## Quick reference — every form individually
 
-| Pokémon | Regular | Shiny | Main role |
+| Pokémon / form | Regular | Shiny | Main role |
 |---|:---:|:---:|---|
-| **Mankey** | **C+** | **B−** | Early physical attacker |
-| **Primeape** | **B−** | **B** | Fast physical breaker |
-| **Slowpoke** | **C+** | **B−** | Bulky early-game special support |
-| **Slowbro** | **B+** | **A−** | Physical wall / bulky special attacker |
-| **Slowking** | **B+** | **A−** | Special wall / bulky special attacker |
+| Mankey | C+ | B− | Early physical attacker |
+| Primeape | B− | B | Physical Fighting attacker |
+| Slowpoke | C+ | B− | Early bulky special support |
+| Slowbro | B+ | A− | Physical wall / special attacker |
+| Slowking | B+ | A− | Special wall / special attacker |
 | **Mega Slowbro** | **A−*** | **A*** | Mega physical wall / special tank |
-| **Tentacool** | **C** | **C+** | Fast special-bulk utility |
-| **Tentacruel** | **B+** | **A−** | Fast special tank / utility |
-| **Pikachu** | **C+** | **B−** | Fast special attacker |
-| **Raichu** | **B−** | **B** | Fast special attacker |
-| **Squirtle** | **C+** | **B−** | Defensive early-game Water |
-| **Wartortle** | **C+** | **B−** | Bulky middle-stage Water |
-| **Blastoise** | **B** | **B+** | Bulky special Water attacker |
-| **Psyduck** | **C+** | **B−** | Early special Water attacker |
-| **Golduck** | **B−** | **B** | Special Water attacker |
-| **Spearow** | **C** | **C+** | Early fast physical flier |
-| **Fearow** | **B−** | **B** | Fast physical flier |
-| **Pidgey** | **D** | **D+** | Early physical flier |
-| **Pidgeotto** | **C−** | **C** | Middle-stage physical flier |
-| **Pidgeot** | **C+** | **B−** | Balanced physical flier |
-| **Mega Pidgeot** | **C+*** | **B−*** | Fast special-leaning Mega with awkward STAB |
-| **Rattata** | **C** | **C+** | Early physical cleaner |
-| **Raticate** | **C+** | **B−** | Fast physical cleaner |
-| **Weedle** | **D** | **D** | Early route bug |
-| **Kakuna** | **D** | **D** | Defensive cocoon stage |
-| **Beedrill** | **C** | **C+** | Physical attacker |
+| Tentacool | C | C+ | Unevolved special-bulk utility |
+| Tentacruel | B+ | A− | Fast special tank / utility |
+| Pikachu | C+ | B− | Frail fast special attacker |
+| Raichu | B− | B | Fast special Electric attacker |
+| **Mega Raichu X** | **B*** | **B+*** | Electric Terrain support / mixed attacker |
+| **Mega Raichu Y** | **A−*** | **A*** | Fast special Electric sweeper |
+| Squirtle | C+ | B− | Early defensive Water |
+| Wartortle | C+ | B− | Bulky middle-stage Water |
+| Blastoise | B | B+ | Bulky special Water attacker |
+| **Mega Blastoise** | **A−*** | **A*** | Mega special tank / pulse attacker |
+| Psyduck | C+ | B− | Early special Water attacker |
+| Golduck | B− | B | Special Water attacker |
+| Spearow | C | C+ | Early fast physical flier |
+| Fearow | B− | B | Fast physical Normal/Flying attacker |
+| Pidgey | D | D+ | Early physical flier |
+| Pidgeotto | C− | C | Middle-stage physical flier |
+| Pidgeot | C+ | B− | Balanced physical flier |
+| **Mega Pidgeot** | **C+*** | **B−*** | No Guard flier with old-split STAB mismatch |
+| Rattata | C | C+ | Early physical cleaner |
+| Raticate | C+ | B− | Fast physical Normal attacker |
+| Weedle | D | D | Early route bug |
+| Kakuna | D | D | Defensive cocoon stage |
+| Beedrill | C | C+ | Physical attacker |
 | **Mega Beedrill** | **A−*** | **A*** | Extremely fast physical Mega breaker |
-| **Caterpie** | **D** | **D** | Early route bug |
-| **Metapod** | **D** | **D** | Defensive cocoon stage |
-| **Butterfree** | **C** | **C** | Status support / special coverage |
+| Caterpie | D | D | Early route bug |
+| Metapod | D | D | Defensive cocoon stage |
+| Butterfree | C | C | Status support / special coverage |
+
+\*Mega forms are listed by Tail Crew's current Mega guide and have a corresponding documented Pokémon Champions ability. Mega ratings assume Tail Crew's form uses the listed stat spread and ability correctly. The shiny Mega rating assumes Tail Crew's +10% shiny stat bonus persists after Mega Evolution. Verify both in battle before treating those details as certain.
 
 ## Individual analyses
 
@@ -109,6 +114,30 @@ Excellent physical bulk and 100 Special Attack; both STAB types use Special Atta
 Shares Slowbro's 100 Special Attack and dual Special STAB, but swaps its 110 Defense for 110 Special Defense. Better into special damage, worse into physical hits; equally slow.
 
 
+
+### Mega Slowbro
+
+**Regular: A− | Shiny: A**  
+**Type:** Water / Psychic  
+**Champions Mega ability:** Shell Armor  
+**Base stats:** 95 / 75 / 180 / 130 / 80 / 30 — **590 BST**  
+**Role:** Mega physical wall / bulky special attacker
+
+**Why it is strong**
+- 180 Defense is exceptional physical bulk, backed by 95 HP.
+- Water and Psychic are both Special under the old type-based split, so its 130 Special Attack powers both STAB types correctly.
+- Shell Armor prevents critical hits, making its defensive role more dependable.
+- The shiny +10% bonus improves its HP, already enormous Defense, and Special Attack.
+
+**Limitations**
+- 30 Speed is extremely low.
+- Its 80 Special Defense is only moderate; it is not an all-purpose wall.
+- Mega Evolution is not available in every battle mode: Tail Crew's guide says it works in turn-based wild, trainer/story and PvP battles, but not open-world real-time fights or server-run boss battles.
+- Mega Slowbro's value therefore depends on the battle mode, and it competes for the once-per-battle Mega slot.
+
+**Recommendation:** A strong defensive Mega for turn-based progression and PvP. Its rating comes from its genuinely exceptional Defense plus correctly aligned Special STAB, not simply its 590 BST.
+
+
 ### Mega Slowbro
 
 **Regular: A−* | Shiny: A***  
@@ -157,6 +186,51 @@ Electric attacks are Special, so Pikachu's 50 Special Attack is the key offensiv
 **Role:** Fast special attacker
 
 100 Speed and 90 Special Attack make it a solid fast Electric attacker. Its 90 Attack does not improve Electric STAB under the old split, and its 60 HP / 55 Defense leave it fragile.
+
+
+
+### Mega Raichu X
+
+**Regular: B | Shiny: B+**  
+**Type:** Electric  
+**Champions Mega ability:** Electric Surge  
+**Reference base stats:** 60 / 135 / 95 / 90 / 95 / 110 — **585 BST**  
+**Role:** Electric Terrain support / bulky mixed attacker
+
+**Why it can work**
+- Electric Surge sets Electric Terrain on entry, potentially strengthening Electric attacks and supporting an Electric-focused team.
+- It gains excellent physical bulk (95 Defense) and 95 Special Defense while retaining 110 Speed.
+- It has 135 Attack for physical coverage, even though its Electric STAB uses Special Attack under the old split.
+
+**Limitations**
+- The 135 Attack is mismatched with its Electric STAB: Electric is Special, and Mega Raichu X has only 90 Special Attack.
+- It does not gain a Special Attack increase over ordinary Raichu in the Champions reference spread.
+- Electric Terrain's exact strength and duration in Tail Crew should be tested rather than assumed to be identical to Pokémon Champions.
+
+**Recommendation:** A useful terrain-support Mega, but not the strongest direct Raichu damage form in this meta. It becomes more interesting if it has strong physical coverage that uses its 135 Attack.
+
+
+
+### Mega Raichu Y
+
+**Regular: A− | Shiny: A**  
+**Type:** Electric  
+**Champions Mega ability:** No Guard  
+**Reference base stats:** 60 / 100 / 55 / 160 / 80 / 130 — **585 BST**  
+**Role:** Fast special Electric sweeper
+
+**Why it is strong**
+- 160 Special Attack is perfectly aligned with Electric STAB, because Electric is Special under the old split.
+- 130 Speed makes it an excellent fast attacker.
+- No Guard makes moves used by or against it unable to miss under the Champions ability description; this can make powerful but inaccurate coverage much more reliable.
+- The shiny bonus further improves its Special Attack, Speed and frail defensive stats.
+
+**Limitations**
+- 55 Defense and 60 HP leave it vulnerable to physical attacks.
+- No Guard also means opposing moves aimed at it cannot miss.
+- Its grade depends on Tail Crew implementing No Guard's current effect and making suitable high-power special moves available.
+
+**Recommendation:** The preferred direct-offense Raichu Mega under the old split. Unlike Mega Raichu X, its Mega stat allocation directly supports its Electric-type Special attacks.
 
 
 ### Squirtle
@@ -269,6 +343,29 @@ Reasonable all-around stats and 91 Speed, but both STAB types are Physical and i
 135 Special Attack and 121 Speed look fantastic, but Normal and Flying are Physical in this meta, so its STAB attacks use only 80 Attack. No Guard may make Hurricane reliable, but it remains a Physical attack under the assumed split. Mega availability/implementation is unconfirmed.
 
 
+
+### Mega Blastoise
+
+**Regular: A− | Shiny: A**  
+**Type:** Water  
+**Champions Mega ability:** Mega Launcher  
+**Base stats:** 79 / 103 / 120 / 135 / 115 / 78 — **630 BST**  
+**Role:** Bulky Mega special attacker / pulse-move specialist
+
+**Why it is strong**
+- 135 Special Attack is excellent and Water is Special under the old type-based split, so its STAB uses the correct offensive stat.
+- 120 Defense and 115 Special Defense give it substantial bulk.
+- Mega Launcher boosts pulse moves by 50%; Water Pulse, Dark Pulse and Dragon Pulse are all Special types under the old split, making the ability especially compatible with its strong Special Attack.
+- The shiny bonus improves both defenses and its already-high Special Attack.
+
+**Limitations**
+- 78 Speed is modest, so it may have to absorb a hit before attacking.
+- Mega Launcher only benefits qualifying pulse moves; it does not boost every special attack.
+- Its rating depends on Tail Crew making enough useful pulse moves available.
+
+**Recommendation:** A strong, well-rounded Mega whose stat distribution and ability work naturally with the old type-based categories. It is a more dependable special tank than a fast sweeper.
+
+
 ### Rattata
 
 **Regular: C | Shiny: C+**  
@@ -361,15 +458,19 @@ Compound Eyes can make accuracy-sensitive status support attractive if its effec
 
 ### Mega form caveats
 
-- Mega Beedrill and Mega Slowbro are included as separate theoretical entries. Their grades assume the respective Mega form, transformation, and Mega ability are available and work in battle. The presence of a stone or an entry in the Mega Stone gacha is not sufficient proof.
-- Mega Pidgeot is also shown separately for completeness, but its Tail Crew availability and battle implementation have not been established. Its awkward old-split STAB interaction is the reason its rating is much lower than its 579 BST might suggest.
-- A shiny Mega is rated using the same +10% all-stat Tail Crew bonus, assuming the bonus remains active after Mega Evolution. Verify this in-game before treating the shiny Mega rating as confirmed.
+- Tail Crew's current official guide lists Mega Beedrill, Mega Pidgeot, Mega Blastoise, Mega Slowbro, Mega Raichu X and Mega Raichu Y for the player's owned evolution lines. All six have documented Pokémon Champions Mega abilities: Adaptability, No Guard, Mega Launcher, Shell Armor, Electric Surge and No Guard respectively.
+- Their individual grades consider those ability effects alongside the old type-based physical/special split. For example, Mega Raichu X's high Attack does not power Electric STAB, while Mega Raichu Y's 160 Special Attack does.
+- A shiny Mega is rated using the same +10% all-stat Tail Crew bonus, assuming the bonus remains active after Mega Evolution. Verify this in-game before treating that detail as confirmed.
 
 ## How to use these ratings
 
 The ratings describe each species on its own across the wider game. For a team, consider role coverage and avoid stacking too many Pokémon with the same defensive weaknesses or offensive function. The current collection happens to contain several Water types, but that does not lower their game-wide grades.
 
 Do not release or discard a Pokémon solely because it has a D or C grade: early-stage Pokémon can still be needed for evolution, collection progress, event requirements, or specific matchups.
+
+### Mega access and battle-mode limitation
+
+Tail Crew's Mega guide says Mega Evolution unlocks after all eight Kanto Gym Badges. A Key Stone costs 50,000 coins and each species' Mega Stone costs 300,000 coins at a Poké Mart. Mega Evolution can be used once per battle in turn-based wild, trainer/story and ranked PvP battles, but **not** in open-world real-time fights or server-run boss battles. This significantly limits the situations in which Mega-specific grades apply.
 
 ## What may change the grades
 
@@ -385,4 +486,6 @@ Do not release or discard a Pokémon solely because it has a D or C grade: early
 
 - [Generation III base-stat table (Bulbapedia)](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_base_stats_%28Generation_III%29) — source for the old base stat spreads used in these entries. The relevant base stat comparison is also summarized in [Bulbapedia's base stats overview](https://bulbapedia.bulbagarden.net/wiki/Base_stat).
 - [Generation III move categories (Bulbapedia)](https://bulbapedia.bulbagarden.net/wiki/Kind) — reference for the old type-based Physical/Special system.
+- [Tail Crew's Mega Evolution guide](https://tailcrew.com/articles/mega-evolution-guide) — official list of 64 forms, unlock rules, Mega stat/type/Ability behavior, and battle-mode restrictions (last updated December 1, 2026).
+- [Pokémon Champions Mega abilities](https://www.serebii.net/pokemonchampions/megaabilities.shtml) — reference for the documented Mega ability assignments; see also the specific stat/ability references for [Mega Raichu X](https://pokedaily.net/champions/pokemon/mega-raichu-x/), [Mega Raichu Y](https://pokedaily.net/champions/pokemon/mega-raichu-y/), and [Mega Blastoise](https://www.championsdex.app/pokemon/mega-blastoise?format=Singles).
 - Tail Crew-specific rules and observations are recorded in the adjacent [Tail Crew research notes](README.md). Player observations are distinguished from unverified hypotheses there.
