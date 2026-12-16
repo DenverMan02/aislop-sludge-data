@@ -64,7 +64,7 @@
 - **Nidoqueen's ratings:** **B− standard / B shiny standard / B+ Hidden Ability / A− shiny Hidden Ability**. See the Individual Pokémon Viability Guide for separate ratings for Nidoran♀, Nidorina, and Nidoqueen.
 - **Why hunt it:** Nidoqueen has 495 BST using pre-Generation-VI stats, useful mixed bulk and 82 Attack. Poison and Ground are both Physical in Tail Crew's observed old split, so both STAB types use its Attack. Its Hidden Ability Sheer Force may strengthen moves with secondary effects.
 - **Shiny payoff:** The +10% to all six stats improves Nidoqueen's HP, Attack and defenses. The most attractive result is a shiny Nidoqueen with Sheer Force, but it is a strong bulky attacker rather than a top-end sweeper.
-- **Caveat:** Sheer Force's move synergy needs in-game confirmation. Nidoqueen has no Mega form in Tail Crew's current 64-form Mega list, and it has no documented Pokémon Champions Mega ability, so no hypothetical Mega is counted in the hunt value.
+- **Caveat:** Sheer Force's move synergy and the exact compatible moves need in-game confirmation.
 
 ### 7. Squirtle line (starter) — 1 in 8,192
 **Hunt relevance: B+ — Worthwhile, but twice as rare as the 1/4,096 lines**
@@ -141,3 +141,14 @@
 - [Tail Crew Research Notes](README.md) — observed game mechanics and unresolved questions.
 
 
+
+### 13. Jigglypuff line — 1 in 5,120
+**Hunt relevance: C — Low priority (not yet caught)**
+
+- **Observed species:** Jigglypuff. Tail Crew displays it as **pure Normal-type**.
+- **Final evolution:** Wigglytuff.
+- **Reference Wigglytuff stats:** 140 / 70 / 45 / 75 / 50 / 45 — **425 BST** using pre-Gen-VI stats.
+- **Why hunt it:** Wigglytuff has enormous HP and reasonable Attack/Special Attack. Its Normal STAB is Physical under Tail Crew's old type-based split, using 70 Attack; its 75 Special Attack can still support non-STAB special coverage if useful moves are available.
+- **Why it is low priority:** It is slow (45 Speed), its defenses are poor (45 Defense / 50 Special Defense), and its 425 BST is modest for a final evolution. The +10% shiny bonus improves its bulk and offenses but does not remove those limitations.
+- **Ability caveat:** Do not assume modern Competitive is available as a standard ability; that slot was added much later in the main series. Check Tail Crew's actual ability display before assigning an ability-dependent grade.
+- **Shiny odds:** 1 in 5,120, matching Tail Crew's official Easy rarity tier. At these odds, the line is less attractive to actively hunt than the stronger 1-in-4,096 candidates.
