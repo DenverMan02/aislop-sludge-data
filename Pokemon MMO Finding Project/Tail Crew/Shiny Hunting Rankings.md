@@ -57,7 +57,16 @@
 - **Why hunt it:** Golduck has 95 Special Attack and 85 Speed; Water is Special, so its STAB uses the correct attacking stat. Swift Swim can double its Speed in rain, turning it into a much more threatening special attacker. The shiny bonus improves both its offense and its average bulk.
 - **Caveat:** The high Hidden Ability rating assumes reliable rain support and that Swift Swim works as expected in Tail Crew. Without rain, the difference from its standard ability pool is much smaller.
 
-### 6. Squirtle line (starter) — 1 in 8,192
+### 6. Nidoran♀ line — 1 in 4,096
+**Hunt relevance: B+ — Worthwhile**
+
+- **Owned species:** Nidoran♀; its line evolves through Nidorina into Nidoqueen.
+- **Nidoqueen's ratings:** **B− standard / B shiny standard / B+ Hidden Ability / A− shiny Hidden Ability**. See the Individual Pokémon Viability Guide for separate ratings for Nidoran♀, Nidorina, and Nidoqueen.
+- **Why hunt it:** Nidoqueen has 495 BST using pre-Generation-VI stats, useful mixed bulk and 82 Attack. Poison and Ground are both Physical in Tail Crew's observed old split, so both STAB types use its Attack. Its Hidden Ability Sheer Force may strengthen moves with secondary effects.
+- **Shiny payoff:** The +10% to all six stats improves Nidoqueen's HP, Attack and defenses. The most attractive result is a shiny Nidoqueen with Sheer Force, but it is a strong bulky attacker rather than a top-end sweeper.
+- **Caveat:** Sheer Force's move synergy needs in-game confirmation. Nidoqueen has no Mega form in Tail Crew's current 64-form Mega list, and it has no documented Pokémon Champions Mega ability, so no hypothetical Mega is counted in the hunt value.
+
+### 7. Squirtle line (starter) — 1 in 8,192
 **Hunt relevance: B+ — Worthwhile, but twice as rare as the 1/4,096 lines**
 
 - **Final evolution:** Blastoise.
@@ -66,7 +75,7 @@
 - **Why hunt it:** Blastoise has 530 BST, strong mixed bulk and 85 Special Attack, which correctly powers Water STAB under the old split. Mega Blastoise has 135 Special Attack, 120 Defense and 115 Special Defense; Mega Launcher can make compatible pulse moves especially strong. This is a well-rounded shiny Mega target.
 - **Caveat:** The starter's 1-in-8,192 odds make this a substantially longer hunt than the other listed lines. Mega Blastoise is only usable in the battle modes that permit Mega Evolution, not open-world real-time fights or server-run bosses.
 
-### 7. Rattata line — 1 in 4,096
+### 8. Rattata line — 1 in 4,096
 **Hunt relevance: B — Worthwhile**
 
 - **Final evolution:** Raticate.
@@ -74,7 +83,7 @@
 - **Why hunt it:** Raticate has 97 Speed and 81 Attack, and Normal is Physical, so its STAB uses the right stat. Hustle can create a stronger physical attacker, while the shiny bonus adds useful Attack and Speed.
 - **Caveat:** Hustle reduces move accuracy. Its stronger damage is not free, and Raticate remains frail and modestly statted compared with the full game roster. Guts may be more consistent if Tail Crew supports a reliable status-orb setup.
 
-### 8. Spearow line — 1 in 4,096
+### 9. Spearow line — 1 in 4,096
 **Hunt relevance: B− — Moderate**
 
 - **Final evolution:** Fearow.
@@ -82,7 +91,7 @@
 - **Why hunt it:** Fearow has 90 Attack and 100 Speed. Normal and Flying are both Physical under the old split, so both STAB types match its Attack. Shiny stats make it a more threatening fast attacker.
 - **Caveat:** Sniper only creates a meaningful upgrade if Tail Crew offers strong high-critical-hit moves and its critical-hit mechanics are reliable. Fearow's defenses and 442 BST leave it outclassed by stronger late-game options.
 
-### 9. Mankey line — 1 in 4,096
+### 10. Mankey line — 1 in 4,096
 **Hunt relevance: Already obtained — shiny Mankey caught**
 
 - **Final evolution:** Primeape.
@@ -90,7 +99,7 @@
 - **Why it is a good shiny:** Primeape has 105 Attack and 95 Speed, and Fighting is Physical. The +10% shiny boost strengthens the exact stats that make it a good physical attacker. Defiant can be a strong answer to opposing stat drops.
 - **Caveat:** The player already caught a Shiny Mankey, so this line does not need to be a priority hunt again unless seeking a different ability, nature or duplicate. Defiant is most valuable when an opponent actually lowers stats.
 
-### 10. Pidgey line — 1 in 4,096
+### 11. Pidgey line — 1 in 4,096
 **Hunt relevance: C — Low priority**
 
 - **Final evolution:** Pidgeot.
@@ -99,7 +108,7 @@
 - **Why it has some value:** Pidgeot gets a respectable 10% increase to its HP, Attack, defenses and Speed. Mega Pidgeot's 121 Speed and No Guard can make certain inaccurate moves reliable.
 - **Why it is low priority here:** Normal and Flying are Physical in the old split, but Mega Pidgeot's huge 135 Special Attack does not power either STAB type. No Guard fixes accuracy, not the damage category. Its 80 Attack remains the limiting stat.
 
-### 11. Caterpie line — 1 in 4,096
+### 12. Caterpie line — 1 in 4,096
 **Hunt relevance: C — Low priority**
 
 - **Final evolution:** Butterfree.
@@ -131,11 +140,4 @@
 - [Individual Pokémon Viability Guide](Roster%20Viability.md) — separate species, ability, shiny and Mega grades.
 - [Tail Crew Research Notes](README.md) — observed game mechanics and unresolved questions.
 
-### Nidoran♀ line — 1 in 4,096
-**Hunt relevance: A− — High priority**
 
-- **Owned species:** Nidoran♀; its line evolves through Nidorina into Nidoqueen.
-- **Shiny ratings:** Nidoqueen — **B standard / B+ shiny standard / A− Hidden Ability / A shiny Hidden Ability** (see the individual ability grades in the viability guide; the shorthand here emphasizes the strongest shiny outcome).
-- **Why hunt it:** Nidoqueen has 505 BST, useful mixed bulk and 92 Attack. Poison and Ground are both Physical in Tail Crew's observed old split, so both STAB types use its stronger Attack. Its Hidden Ability Sheer Force can raise the power of attacks with secondary effects, potentially giving it a powerful coverage/breaker role.
-- **Shiny payoff:** The +10% to all six stats improves Nidoqueen's HP, Attack and defenses at once. A shiny Nidoqueen with Sheer Force is a worthwhile long-term target.
-- **Caveat:** Its Hidden Ability and the exact Sheer Force-boosted moves available in Tail Crew still need in-game confirmation. It has no Mega form in Tail Crew's current 64-form Mega list, and Nidoqueen is not currently listed as having a Pokémon Champions Mega ability. Do not count a hypothetical Mega toward its hunt value.
