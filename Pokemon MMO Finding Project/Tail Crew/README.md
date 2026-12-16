@@ -332,3 +332,10 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 - The Tail Crew online guide does **not** publish Brock's exact movesets, held items, natures, EVs or IVs. Do not claim these match FRLG without inspecting the in-game battle or another primary source.
 - FireRed/LeafGreen reference moves: Geodude (Tackle, Defense Curl); Onix (Tackle, Bind, Rock Tomb). In the original Red/Blue games, Onix instead has Tackle, Screech and Bide. This distinction may help identify whether Tail Crew's move choices lean FRLG/Gen III or Gen I.
 - For planning, both Brock Pokémon are Rock/Ground and take 4× damage from Water and Grass attacks. Electric attacks do not affect them.
+
+## Progression bypass: cancel dialogue by relogging
+
+- **Player-observed exploit:** A dialogue can be exited without triggering its associated effects by relogging while the dialogue is active.
+- The player used this to bypass a trainer/NPC gate that says Brock must be defeated first, then proceeded to the next route without beating Brock.
+- This indicates that at least this progression check is tied to a dialogue completion/effect rather than a hard map/route lock.
+- **Status:** Unintended-behavior / exploit report. It may be patched, may not work for other NPCs or gates, and should not be assumed to bypass every badge or progression requirement.
