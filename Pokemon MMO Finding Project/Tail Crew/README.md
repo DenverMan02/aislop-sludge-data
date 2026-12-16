@@ -307,3 +307,8 @@ Do not combine standard and Hidden Ability performance into a single grade. Use 
 Every Mega form remains a separate species/form entry. Since the Mega ability replaces the base Pokémon's standard or Hidden Ability during Mega Evolution, rate each Mega separately with its fixed Mega ability (regular and shiny), and do not invent an HA Mega rating. Keep alternate Mega variants (such as Raichu X and Raichu Y) separate.
 
 Shiny grades must remain conservative. Tail Crew's +10% to all stats does not automatically promote a Pokémon: only change the tier when the bonus meaningfully changes its game-wide role or performance. Butterfree remains the cautionary example: regular and shiny grades stay the same because the stat boost does not fix the mismatch between its low Attack and Physical Bug/Flying STAB.
+
+
+## Shiny hunt priority rankings
+
+See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-line ranked shiny hunt list. Each entry carries its own base shiny odds and practical hunt relevance, taking regular/Hidden Ability shiny grades and eligible Mega forms into account. The starter odds differ from the standard owned species; the file lists odds beside each individual line and does not group the odds into generic species lists.
