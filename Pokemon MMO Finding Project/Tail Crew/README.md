@@ -24,6 +24,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Pikachu | Level not recorded |
 | Slowpoke | Level 12; caught overleveled |
 | Psyduck | Level 12; caught overleveled |
+| Nidoran♀ | Level not recorded; caught on an early route using the dialogue-gate bypass |
 
 Levels not listed above have not yet been recorded. Slowpoke and Psyduck were both found at level 12; Tentacool was caught at level 6 after returning to Pallet.
 
