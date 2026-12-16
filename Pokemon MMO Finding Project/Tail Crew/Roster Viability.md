@@ -1,6 +1,6 @@
 # Tail Crew — Individual Pokémon Viability Guide
 
-**Last revised:** December 15, 2026  
+**Last revised:** December 16, 2026  
 **Scope:** The terminal evolution(s) of the currently tracked owned lines, plus eligible Mega forms. Pre-evolutions and middle stages are deliberately excluded from the viability rankings.  
 **Meta:** Tail Crew's observed old type-based Physical/Special split, Generation III base stats for non-Mega species, Generation III regular ability pools, Generation V Hidden Ability pools, Generation VI Mega-era stats and abilities, and +10% shiny stat bonus.
 
@@ -349,6 +349,9 @@ These grades describe game-wide individual viability. For team building, combine
 - [Tail Crew Mega Evolution guide](https://tailcrew.com/articles/mega-evolution-guide) — lists Mega forms and Mega rules.
 - [Pokémon Champions Mega abilities](https://www.serebii.net/pokemonchampions/megaabilities.shtml) — reference for Mega ability assignments.
 - [Pokémon base stats, Generations II–V](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_base_stats_%28Generation_III%29) — reference for old base stat spreads.
+- [Golem Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Golem_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for Double-Edge access and Rock Head synergy.
+- [Parasect Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Parasect_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for Spore and support moves.
+- [Tail Crew friendship guide](https://tailcrew.com/articles/friendship-guide) and [evolution guide](https://tailcrew.com/articles/how-evolution-works) — Crobat's friendship evolution and Graveler's Link Stone evolution.
 - Hidden Ability names are listed as conventional reference data and are not all verified in Tail Crew's own UI.
 - Tail Crew-specific player observations and unresolved hypotheses are recorded in [README.md](README.md).
 
