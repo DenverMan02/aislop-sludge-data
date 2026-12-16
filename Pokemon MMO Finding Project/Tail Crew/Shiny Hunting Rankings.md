@@ -3,14 +3,14 @@
 **Last revised:** December 15, 2026  
 **Purpose:** Prioritize shiny hunts using both (1) the actual wild shiny odds for the line and (2) how valuable that Pokémon becomes with Tail Crew's +10% to all six stats. This is a game-wide usefulness ranking, not simply a rarity list.
 
-> **How to read this:** Hunt relevance is the practical priority. The shiny viability grades are the existing game-wide ratings for the final evolution, separated by standard ability and Hidden Ability. Mega forms are separate and listed individually. A strong Mega does not automatically make the line a top hunt if Mega battles are restricted or the odds are unusually low.
+> **How to read this:** Hunt relevance is the practical priority. The shiny viability grade is the game-wide rating using the species' selected best ability. Mega forms are separate and listed individually. A strong Mega does not automatically make the line a top hunt if Mega battles are restricted or the odds are unusually low.
 
 ## Hunt priority scale
 
 - **A — High priority:** A shiny version has a meaningfully strong endgame role, a valuable HA option, or a strong eligible Mega.
 - **B — Worthwhile:** A shiny version is a good team member or has a useful niche, but is not essential.
 - **C — Low priority:** The shiny bonus does not overcome the line's major limitations, or the line is mainly outclassed.
-- **Already obtained:** The player already has a shiny in this line; repeat hunting is mainly for a different ability, nature, or duplicate.
+- **Already obtained:** The player already has a shiny in this line; repeat hunting is mainly for a different nature or duplicate.
 
 ## Ranked shiny hunts
 
@@ -27,7 +27,7 @@
 **Hunt relevance: A — High priority, conditional on Mega access**
 
 - **Final evolution:** Beedrill.
-- **Shiny ratings:** Beedrill — **C+ standard / B− Hidden Ability**.
+- **Best ability and shiny rating:** Sniper, **B− shiny**.
 - **Mega:** **Mega Beedrill — A shiny rating**, with Adaptability.
 - **Why hunt it:** Regular Beedrill is mediocre, but Mega Beedrill's 150 Attack and 145 Speed line up exceptionally well with Physical Bug and Poison STAB. Adaptability further boosts those STAB attacks. A shiny adds 10% to its already enormous Attack and Speed.
 - **Caveat:** The Mega form is the real reason to hunt this line. Its 40 Defense is extremely poor, and Mega use is restricted to supported turn-based battles/PvP rather than open-world real-time fights or server bosses. Do not value a shiny Weedle as though it were automatically a battle-ready Mega.
@@ -36,7 +36,7 @@
 **Hunt relevance: A− — High priority**
 
 - **Final evolution:** Raichu.
-- **Shiny ratings:** Raichu — **B standard / B+ Hidden Ability**. Pikachu itself is frail, but the shiny bonus is useful.
+- **Best ability and shiny rating:** Raichu — Lightning Rod, **B+ shiny**. Pikachu itself is frail, but the shiny bonus is useful.
 - **Megas:** **Mega Raichu X — B+ shiny rating** (Electric Surge); **Mega Raichu Y — A shiny rating** (No Guard). These are separate forms with different stat distributions and roles.
 - **Why hunt it:** Electric is Special in the old split. Mega Raichu Y's 160 Special Attack and 130 Speed fit Electric STAB extremely well. Lightning Rod also gives regular Raichu a strong matchup-dependent Special Attack boost and Electric immunity.
 - **Caveat:** Mega Raichu X has 135 Attack, but Electric STAB is Special, so its Electric attacks still use only 90 Special Attack. Mega Raichu Y is the stronger direct attacker. Light Ball is also worth checking for Pikachu: Tail Crew's held-item guide says it doubles both Attack and Special Attack, which may make a shiny Pikachu itself more interesting than its base stats suggest.
@@ -45,7 +45,7 @@
 **Hunt relevance: A− — High priority**
 
 - **Final evolution:** Tentacruel.
-- **Shiny ratings:** **A− standard / A− Hidden Ability**.
+- **Best ability and shiny rating:** Clear Body, **A− shiny**.
 - **Why hunt it:** 120 Special Defense, 100 Speed and 80 Special Attack create a useful fast special tank/utility Pokémon. The shiny bonus improves its bulk and Speed without needing a specific setup.
 - **Caveat:** Water STAB is Special, but Poison STAB is Physical and uses only 70 Attack. Rain Dish is weather-dependent and does not necessarily outperform Clear Body or Liquid Ooze in every matchup. The shiny is valuable for Tentacruel's overall stat profile, not because every ability is an upgrade.
 
@@ -53,7 +53,7 @@
 **Hunt relevance: B+ — Worthwhile, especially with Hidden Ability**
 
 - **Final evolution:** Golduck.
-- **Shiny ratings:** **B standard / A− Hidden Ability** (Swift Swim).
+- **Best ability and shiny rating:** Swift Swim, **A− shiny**.
 - **Why hunt it:** Golduck has 95 Special Attack and 85 Speed; Water is Special, so its STAB uses the correct attacking stat. Swift Swim can double its Speed in rain, turning it into a much more threatening special attacker. The shiny bonus improves both its offense and its average bulk.
 - **Caveat:** The high Hidden Ability rating assumes reliable rain support and that Swift Swim works as expected in Tail Crew. Without rain, the difference from its standard ability pool is much smaller.
 
