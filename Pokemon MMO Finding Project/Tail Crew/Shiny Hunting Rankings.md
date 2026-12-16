@@ -59,7 +59,16 @@
 - **Why hunt it:** Regular Beedrill is weak (D/D+), but Mega Beedrill's 150 Attack and 145 Speed align exceptionally well with Physical Bug and Poison STAB. Adaptability further boosts those attacks. The Mega form is the real payoff for this line.
 - **Caveat:** Mega Beedrill's 40 Defense is extremely poor, and Mega use is restricted to supported turn-based battles/PvP rather than open-world real-time fights or server bosses. Do not value a shiny Weedle as though it were automatically a battle-ready Mega.
 
-### 6. Squirtle line (starter) — 1 in 8,192
+### 6. Zubat line — 1 in 4,096*  
+**Hunt relevance: B — Worthwhile**
+
+- **Terminal evolution:** Crobat.
+- **Best ability and shiny rating:** Infiltrator* — **B shiny**.
+- **Why hunt it:** Crobat has 535 BST, 130 Speed and 90 Attack. Poison and Flying are both Physical under Tail Crew's observed old split, so both STAB types use its Attack. It is exceptionally fast and has solid bulk for an offensive Pokémon.
+- **Caveat:** Infiltrator can bypass screens and substitutes, but its PvE value depends on how often Tail Crew opponents use those effects; Inner Focus is the regular-ability alternative. Zubat's 1-in-4,096 estimate is based on its standard catch rate of 255 and Tail Crew's current Common-tier rule; confirm the exact odds in the in-game Pokédex. Crobat evolves from Golbat at 220 friendship.
+
+
+### 7. Squirtle line (starter) — 1 in 8,192
 **Hunt relevance: B — Worthwhile, but twice as rare as the 1/4,096 lines**
 
 - **Terminal evolution:** Blastoise.
@@ -68,7 +77,7 @@
 - **Why hunt it:** Blastoise has 530 BST, strong mixed bulk and 85 Special Attack, which correctly powers Water STAB under the old split. Mega Blastoise has 135 Special Attack, 120 Defense and 115 Special Defense; Mega Launcher can make compatible pulse moves especially strong.
 - **Caveat:** The starter's 1-in-8,192 odds make this a substantially longer hunt. Mega Blastoise is only usable in battle modes that permit Mega Evolution, not open-world real-time fights or server-run bosses.
 
-### 7. Tentacool line — 1 in 4,096
+### 8. Tentacool line — 1 in 4,096
 **Hunt relevance: C — Opportunistic**
 
 - **Terminal evolution:** Tentacruel.
@@ -76,7 +85,7 @@
 - **Why hunt it:** Tentacruel has 120 Special Defense, 100 Speed and 80 Special Attack, giving it a fast special-tank/utility role. The shiny bonus improves its bulk and Speed.
 - **Caveat:** Water STAB is Special, but Poison STAB is Physical and uses only 70 Attack. The line has value, but it is not a high-damage standout.
 
-### 8. Psyduck line — 1 in 4,096
+### 9. Psyduck line — 1 in 4,096
 **Hunt relevance: C — Opportunistic**
 
 - **Terminal evolution:** Golduck.
@@ -84,7 +93,16 @@
 - **Why hunt it:** Golduck has 95 Special Attack and 85 Speed; Water is Special, so its STAB uses the correct attacking stat. Swift Swim can double Speed in rain.
 - **Caveat:** The ability's payoff assumes reliable rain support and that Swift Swim works as expected. Outside rain, Golduck is a fairly ordinary attacker.
 
-### 9. Rattata line — 1 in 4,096
+### 10. Geodude line — 1 in 4,096*  
+**Hunt relevance: C — Opportunistic**
+
+- **Terminal evolution:** Golem.
+- **Best ability and shiny rating:** Rock Head* — **B− shiny**.
+- **Why hunt it:** Golem has 485 BST, 110 Attack and 130 Defense. Rock and Ground are both Physical under the old split, so its STAB attacks use its strong Attack; Ground also grants an Electric immunity.
+- **Caveat:** Golem is very slow (45 Speed), has only 65 Special Defense, and is 4× weak to Water and Grass. Rock Head is appealing if Tail Crew retains Golem's access to Double-Edge. Geodude's 1-in-4,096 estimate is based on its standard catch rate of 255 and Tail Crew's Common-tier rule; confirm the exact odds in the in-game Pokédex. Graveler evolves into Golem using a Link Stone.
+
+
+### 11. Rattata line — 1 in 4,096
 **Hunt relevance: C — Opportunistic**
 
 - **Terminal evolution:** Raticate.
@@ -92,7 +110,7 @@
 - **Why hunt it:** Raticate has 97 Speed and 81 Attack, and Normal is Physical, so its STAB uses the right stat. Hustle can increase damage substantially.
 - **Caveat:** Hustle reduces move accuracy. Raticate remains frail and modestly statted compared with the wider roster, so its shiny is a niche addition rather than a major upgrade.
 
-### 10. Spearow line — 1 in 4,096
+### 12. Spearow line — 1 in 4,096
 **Hunt relevance: C — Opportunistic**
 
 - **Terminal evolution:** Fearow.
@@ -100,7 +118,7 @@
 - **Why hunt it:** Fearow has 90 Attack and 100 Speed. Normal and Flying are both Physical under the old split, so both STAB types match its Attack.
 - **Caveat:** Sniper only creates a meaningful upgrade if Tail Crew offers strong high-critical-hit moves and reliable critical-hit mechanics. Fearow's 442 BST and modest defenses leave it outclassed by stronger options.
 
-### 11. Mankey line — 1 in 4,096
+### 13. Mankey line — 1 in 4,096
 **Hunt relevance: Already obtained — shiny Mankey caught**
 
 - **Terminal form currently tracked:** Primeape.
@@ -108,7 +126,16 @@
 - **Why it has some value:** Primeape has 105 Attack and 95 Speed, and Fighting is Physical. The shiny boost improves the exact stats behind its physical-attacker role. Defiant can punish opposing stat drops.
 - **Caveat:** The player already caught a Shiny Mankey, so this line does not need priority hunting again unless seeking a different ability, nature or duplicate.
 
-### 12. Pidgey line — 1 in 4,096
+### 14. Paras line — 1 in 4,096*  
+**Hunt relevance: D — Low priority**
+
+- **Terminal evolution:** Parasect.
+- **Best ability and shiny rating:** Effect Spore* — **C− shiny**.
+- **Why it has a niche:** Parasect has 95 Attack, and its Generation III learnset includes Spore, a 100%-accurate sleep move. If Tail Crew retains Spore and it works against the relevant PvE targets, that gives Parasect useful control beyond its raw stats.
+- **Why it is a low-priority hunt:** Parasect has only 405 BST, 30 Speed, and a poor old-split STAB alignment: Bug is Physical, but Grass is Special and uses only 60 Special Attack. Its 1-in-4,096 estimate is based on Paras's standard catch rate of 190, exactly the threshold for Tail Crew's Common tier; confirm the exact odds in the in-game Pokédex.
+
+
+### 15. Pidgey line — 1 in 4,096
 **Hunt relevance: D — Low priority**
 
 - **Terminal evolution:** Pidgeot.
@@ -117,7 +144,7 @@
 - **Why it has limited value:** Pidgeot gains a 10% increase to its stats, and Mega Pidgeot has 121 Speed and 135 Special Attack.
 - **Why it remains low priority:** Normal and Flying are Physical in the old split, but Mega Pidgeot's 135 Special Attack does not power either STAB type. No Guard fixes accuracy, not the damage category; its 80 Attack remains the limiting stat.
 
-### 13. Caterpie line — 1 in 4,096
+### 16. Caterpie line — 1 in 4,096
 **Hunt relevance: E — Collection-only**
 
 - **Terminal evolution:** Butterfree.
@@ -125,7 +152,7 @@
 - **Why it has a niche:** Compound Eyes may help accuracy-sensitive support moves.
 - **Why it is a poor hunt:** Bug and Flying are Physical under the old split, while Butterfree has only 45 Attack and 80 Special Attack. The shiny +10% improves its stats but does not fix the STAB mismatch. This is deliberately rated **E/E**, not promoted for being shiny.
 
-### 14. Jigglypuff line — 1 in 5,120
+### 17. Jigglypuff line — 1 in 5,120
 **Hunt relevance: E — Collection-only (not yet caught)**
 
 - **Observed species:** Jigglypuff. Tail Crew displays it as **pure Normal-type**.
@@ -139,17 +166,17 @@
 
 **Best active target:** Slowpoke. Both terminal evolutions have useful defensive roles, and Mega Slowbro adds another strong payoff.
 
-**Worthwhile targets:** Nidoking, Nidoqueen, Pikachu and Weedle. Each has a meaningful terminal form or Mega, but ability uncertainty or Mega restrictions keep them below an automatic must-hunt tier.
+**Worthwhile targets:** Nidoking, Nidoqueen, Pikachu, Weedle and Zubat. Crobat is a strong fast attacker with no Mega restriction, while the other lines have meaningful terminal forms or Mega payoffs.
 
-**Opportunistic targets:** Squirtle, Tentacool, Psyduck, Rattata and Spearow. These can become useful shiny additions, but their limitations or lower overall grades make them secondary.
+**Opportunistic targets:** Squirtle, Tentacool, Psyduck, Geodude, Rattata and Spearow. These can become useful shiny additions, but their limitations or lower overall grades make them secondary.
 
-**Low-priority / collection-only:** Pidgey, Caterpie and Jigglypuff. Their shiny forms do not gain enough practical value to justify prioritizing them over the stronger lines.
+**Low-priority targets:** Paras and Pidgey. **Collection-only:** Caterpie and Jigglypuff. Their battle payoffs do not justify prioritizing them over the stronger lines.
 
 **Already completed:** Mankey. The player already has a Shiny Mankey; only seek another if chasing a specific ability/nature or another copy.
 
 ## Important interpretation notes
 
-- The odds shown are the exact line-specific wild odds supplied by the player for this ranking. Each line carries its own odds; this is not a generic rarity list.
+- The odds for previously tracked lines are based on the player's observed Pokédex values. The new Geodude (255), Zubat (255) and Paras (190) lines are provisionally estimated at 1 in 4,096 from their standard species catch rates and Tail Crew's Common-tier threshold of 190 or more. Check each species' in-game Pokédex entry before treating those three odds as confirmed; Tail Crew may customize catch rates.
 - Hunt relevance is separate from the A–F viability grade. It combines odds, the terminal shiny's practical strength, and how much a Mega actually expands the line's role.
 - A line's Mega is included as a separate payoff, but Mega Evolution is restricted in Tail Crew: the official guide says it can be used in turn-based wild, trainer/story and ranked PvP battles, not open-world real-time fights or server-run boss battles.
 - Each ranked terminal species uses one selected best ability in the viability guide. Some selected abilities and their access conditions remain provisional; the in-game Summary and battle tests take precedence.
