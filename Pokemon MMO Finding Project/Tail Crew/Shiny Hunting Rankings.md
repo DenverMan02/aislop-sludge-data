@@ -1,6 +1,6 @@
 # Tail Crew — Shiny Hunting Rankings
 
-**Last revised:** December 15, 2026  
+**Last revised:** December 16, 2026  
 **Purpose:** Prioritize shiny hunts using both the actual wild shiny odds for the line and the practical value of its terminal shiny form. This is a hunt-priority list, not a second per-stage viability ranking.
 
 > **How to read this:** The viability grade is the game-wide regular/shiny grade from [Roster Viability.md](Roster%20Viability.md), using one selected best ability per species. This list ranks evolutionary lines, not every individual stage. Mega forms are listed separately because they can change a line's payoff, but their availability is limited to supported battle modes.
@@ -176,7 +176,7 @@
 
 ## Important interpretation notes
 
-- The odds for previously tracked lines are based on the player's observed Pokédex values. The new Geodude (255), Zubat (255) and Paras (190) lines are provisionally estimated at 1 in 4,096 from their standard species catch rates and Tail Crew's Common-tier threshold of 190 or more. Check each species' in-game Pokédex entry before treating those three odds as confirmed; Tail Crew may customize catch rates.
+- The odds for previously tracked lines are based on the player's observed Pokédex values. The new Geodude (255), Zubat (255) and Paras (190) lines are provisionally estimated at 1 in 4,096 from their standard species catch rates and Tail Crew's Common-tier threshold of 190 or more. Check each species' in-game Pokédex entry before treating those three odds as confirmed; Tail Crew may customize catch rates. The threshold comes from Tail Crew's [official shiny odds guide](https://tailcrew.com/articles/shiny-odds-explained).
 - Hunt relevance is separate from the A–F viability grade. It combines odds, the terminal shiny's practical strength, and how much a Mega actually expands the line's role.
 - A line's Mega is included as a separate payoff, but Mega Evolution is restricted in Tail Crew: the official guide says it can be used in turn-based wild, trainer/story and ranked PvP battles, not open-world real-time fights or server-run boss battles.
 - Each ranked terminal species uses one selected best ability in the viability guide. Some selected abilities and their access conditions remain provisional; the in-game Summary and battle tests take precedence.
