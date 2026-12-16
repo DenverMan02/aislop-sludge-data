@@ -293,3 +293,17 @@ Official references:
 - [Shiny hunting tips (updated Dec 15, 2026)](https://tailcrew.com/articles/shiny-hunting-tips)
 - [Shards explained (updated Dec 14, 2026)](https://tailcrew.com/articles/shards-explained)
 - [Older shiny guide (updated Nov 17, 2026; superseded on odds/chains)](https://tailcrew.com/articles/how-to-get-shiny-pokemon)
+
+## Expanded viability rating format (standard abilities vs Hidden Abilities)
+
+The Roster Viability guide now keeps ability-dependent performance separate. For every non-Mega species, track four independent grades:
+1. Standard ability, regular Pokémon.
+2. Standard ability, shiny Pokémon.
+3. Hidden Ability, regular Pokémon.
+4. Hidden Ability, shiny Pokémon.
+
+Do not combine standard and Hidden Ability performance into a single grade. Use the actual ability shown in Tail Crew as the authority; conventional species ability lists are reference material only until confirmed in-game. Rate the ability's real PvE value, including whether its effect is consistent, conditional, weather-dependent, or reliant on specific move/item access.
+
+Every Mega form remains a separate species/form entry. Since the Mega ability replaces the base Pokémon's standard or Hidden Ability during Mega Evolution, rate each Mega separately with its fixed Mega ability (regular and shiny), and do not invent an HA Mega rating. Keep alternate Mega variants (such as Raichu X and Raichu Y) separate.
+
+Shiny grades must remain conservative. Tail Crew's +10% to all stats does not automatically promote a Pokémon: only change the tier when the bonus meaningfully changes its game-wide role or performance. Butterfree remains the cautionary example: regular and shiny grades stay the same because the stat boost does not fix the mismatch between its low Attack and Physical Bug/Flying STAB.
