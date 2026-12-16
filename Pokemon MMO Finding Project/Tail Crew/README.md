@@ -337,13 +337,19 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 
 - **Player-observed exploit:** A dialogue can be exited without triggering its associated effects by relogging while the dialogue is active.
 - The player used this to bypass a trainer/NPC gate that says Brock must be defeated first, then proceeded to the next route without beating Brock.
-- **Applicable gate type:** NPCs that block progress only through a dialogue interaction (the NPC tells the player "no" and/or pushes the player back as a dialogue effect), but are not physically positioned to obstruct the path.
-- **Not bypassable this way:** Physical obstacles and HM-required terrain/route barriers. The player expects anything requiring an HM to remain impossible to skip with this relog method.
-- **Possible challenge implication:** A no-Pokémon route may be possible through sections that rely only on soft NPC/dialogue gates. It cannot be assumed to work through HM gates or forced battles.
+- **Applicable gate type:** Non-trainer NPCs that block progress only through a dialogue interaction (the NPC tells the player "no" and/or pushes the player back as a dialogue effect), but are not physically positioned to obstruct the path.
+- **Trainer correction:** This does **not** skip trainer battles. Even if the dialogue is interrupted, interacting with the trainer again retriggers the battle, so trainers remain mandatory obstacles wherever they initiate a battle.
+- **Not bypassable this way:** Physical obstacles, HM-required terrain/route barriers, and trainer battles. The player expects anything requiring an HM to remain impossible to skip with this relog method.
 - **Status:** Unintended-behavior / exploit report. The exact set of bypassable NPC gates is not yet mapped, and the exploit may be patched.
 
 ### Possible no-Pokémon progression challenge
 
 - **Player inference:** Because relogging during dialogue can cancel the dialogue's effects and bypass at least the trainer gate that requires Brock to be defeated, this may allow route progression without owning or carrying a Pokémon.
-- **Not yet fully demonstrated:** The player has confirmed bypassing the Brock gate and accessing the next route early, but a full no-Pokémon progression run has not yet been completed. Other gates may use hard-coded checks or require forced battles.
-- Treat "no-Pokémon progression" as a plausible exploit/challenge route, not a confirmed ability to complete the entire game without Pokémon.
+- **Not yet fully demonstrated:** The player has confirmed bypassing a non-trainer Brock progression gate and accessing the next route early, but trainer battles and HM obstacles cannot be skipped by this method. A full no-Pokémon progression run has not been completed.
+- Treat "no-Pokémon progression" as a limited challenge concept for areas with soft non-trainer NPC gates, not a confirmed ability to complete the game without Pokémon.
+
+
+### Trainer battle limitation
+
+- The dialogue-relog method does **not** bypass trainers. If the player interrupts a trainer's dialogue and interacts again, the trainer simply retriggers the battle. Trainer battles remain mandatory when they are on the route.
+- The bypass applies only to non-trainer NPCs whose dialogue causes a refusal/pushback despite the NPC not physically blocking the path.
