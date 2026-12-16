@@ -363,4 +363,14 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 - Reference stats (HP / Atk / Def / SpA / SpD / Spe): Nidoran♀ 55/47/52/40/40/41 (275 BST); Nidorina 70/62/67/55/55/56 (365 BST); Nidoqueen's **pre-Gen-VI** stats are 90/82/87/75/85/76 (495 BST). Nidoqueen's Attack was later raised from 82 to 92.
 - Reference abilities: Nidoran♀ and Nidorina — Poison Point / Rivalry, Hidden Ability Hustle. Nidoqueen — Poison Point / Rivalry, Hidden Ability Sheer Force. Verify the exact ability list in Tail Crew's Summary before treating all slots as confirmed.
 - Nidoqueen's Poison and Ground STAB types are both Physical under the current working old-split model, so both use its pre-Gen-VI 82 Attack. Sheer Force may be a valuable Hidden Ability because it boosts eligible attacks with secondary effects, but its exact move compatibility and effect in Tail Crew are untested.
-- **Mega check:** The current Tail Crew Mega guide lists 64 forms and does not include Nidoqueen; the current Pokémon Champions Mega ability list also has no Mega Nidoqueen entry. Therefore do not create a Mega Nidoqueen viability entry unless a later update adds a documented Champions Mega ability.
+
+
+
+## Additional shiny-hunt candidate: Jigglypuff
+
+- **Player-observed:** Tail Crew lists Jigglypuff as a **pure Normal-type** Pokémon.
+- **Player-reported shiny odds:** **1 in 5,120**. This corresponds to Tail Crew's official Easy catch-rate rarity tier.
+- Jigglypuff has not been added to the caught roster; treat it as a discovered shiny-hunt candidate only.
+- Its final evolution, Wigglytuff, has pre-Gen-VI base stats of 140 / 70 / 45 / 75 / 50 / 45 (425 BST). Under the current old type-based battle model, Normal STAB is Physical and uses its 70 Attack.
+- Shiny hunt assessment: provisional **C / low priority**. Wigglytuff's huge HP and reasonable offenses are useful, but its low Speed and weak defenses limit its long-term game-wide viability. A shiny's +10% bonus does not remove those weaknesses.
+- Do not assume Competitive is available as a standard Tail Crew ability; that ability slot was introduced later in the main series. Check the in-game ability screen before assigning ability-dependent grades.
