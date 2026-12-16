@@ -339,3 +339,9 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 - The player used this to bypass a trainer/NPC gate that says Brock must be defeated first, then proceeded to the next route without beating Brock.
 - This indicates that at least this progression check is tied to a dialogue completion/effect rather than a hard map/route lock.
 - **Status:** Unintended-behavior / exploit report. It may be patched, may not work for other NPCs or gates, and should not be assumed to bypass every badge or progression requirement.
+
+### Possible no-Pokémon progression challenge
+
+- **Player inference:** Because relogging during dialogue can cancel the dialogue's effects and bypass at least the trainer gate that requires Brock to be defeated, this may allow route progression without owning or carrying a Pokémon.
+- **Not yet fully demonstrated:** The player has confirmed bypassing the Brock gate and accessing the next route early, but a full no-Pokémon progression run has not yet been completed. Other gates may use hard-coded checks or require forced battles.
+- Treat "no-Pokémon progression" as a plausible exploit/challenge route, not a confirmed ability to complete the entire game without Pokémon.
