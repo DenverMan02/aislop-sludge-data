@@ -66,7 +66,16 @@
 - **Shiny payoff:** The +10% to all six stats improves Nidoqueen's HP, Attack and defenses. The most attractive result is a shiny Nidoqueen with Sheer Force, but it is a strong bulky attacker rather than a top-end sweeper.
 - **Caveat:** Sheer Force's move synergy and the exact compatible moves need in-game confirmation.
 
-### 7. Squirtle line (starter) — 1 in 8,192
+### 7. Nidoran♂ line — 1 in 4,096
+**Hunt relevance: B+ — Worthwhile**
+
+- **Owned species:** Nidoran♂; its line evolves into Nidorino and then Nidoking.
+- **Nidoking ratings:** **B standard / B+ shiny standard / A− Hidden Ability / A shiny Hidden Ability**. The individual species and ability grades are in the viability guide.
+- **Why hunt it:** Nidoking has 495 BST using pre-Generation-VI stats, 92 Attack and 85 Speed. Poison and Ground are both Physical in Tail Crew's observed old split, so its STAB attacks use its stronger Attack. Its Hidden Ability Sheer Force can turn compatible coverage moves into much stronger attacks.
+- **Shiny payoff:** The +10% stat bonus improves its Attack, Speed and mixed bulk. A shiny Nidoking with Sheer Force could be a flexible offensive Pokémon rather than a one-type specialist.
+- **Caveat:** Sheer Force's exact move compatibility and implementation in Tail Crew still need confirmation. The hunt is worthwhile, but not yet an unquestionable top priority until its usable move pool is known.
+
+### 8. Squirtle line (starter) — 1 in 8,192
 **Hunt relevance: B+ — Worthwhile, but twice as rare as the 1/4,096 lines**
 
 - **Final evolution:** Blastoise.
@@ -75,7 +84,7 @@
 - **Why hunt it:** Blastoise has 530 BST, strong mixed bulk and 85 Special Attack, which correctly powers Water STAB under the old split. Mega Blastoise has 135 Special Attack, 120 Defense and 115 Special Defense; Mega Launcher can make compatible pulse moves especially strong. This is a well-rounded shiny Mega target.
 - **Caveat:** The starter's 1-in-8,192 odds make this a substantially longer hunt than the other listed lines. Mega Blastoise is only usable in the battle modes that permit Mega Evolution, not open-world real-time fights or server-run bosses.
 
-### 8. Rattata line — 1 in 4,096
+### 9. Rattata line — 1 in 4,096
 **Hunt relevance: B — Worthwhile**
 
 - **Final evolution:** Raticate.
@@ -83,7 +92,7 @@
 - **Why hunt it:** Raticate has 97 Speed and 81 Attack, and Normal is Physical, so its STAB uses the right stat. Hustle can create a stronger physical attacker, while the shiny bonus adds useful Attack and Speed.
 - **Caveat:** Hustle reduces move accuracy. Its stronger damage is not free, and Raticate remains frail and modestly statted compared with the full game roster. Guts may be more consistent if Tail Crew supports a reliable status-orb setup.
 
-### 9. Spearow line — 1 in 4,096
+### 10. Spearow line — 1 in 4,096
 **Hunt relevance: B− — Moderate**
 
 - **Final evolution:** Fearow.
@@ -91,7 +100,7 @@
 - **Why hunt it:** Fearow has 90 Attack and 100 Speed. Normal and Flying are both Physical under the old split, so both STAB types match its Attack. Shiny stats make it a more threatening fast attacker.
 - **Caveat:** Sniper only creates a meaningful upgrade if Tail Crew offers strong high-critical-hit moves and its critical-hit mechanics are reliable. Fearow's defenses and 442 BST leave it outclassed by stronger late-game options.
 
-### 10. Mankey line — 1 in 4,096
+### 11. Mankey line — 1 in 4,096
 **Hunt relevance: Already obtained — shiny Mankey caught**
 
 - **Final evolution:** Primeape.
@@ -99,7 +108,7 @@
 - **Why it is a good shiny:** Primeape has 105 Attack and 95 Speed, and Fighting is Physical. The +10% shiny boost strengthens the exact stats that make it a good physical attacker. Defiant can be a strong answer to opposing stat drops.
 - **Caveat:** The player already caught a Shiny Mankey, so this line does not need to be a priority hunt again unless seeking a different ability, nature or duplicate. Defiant is most valuable when an opponent actually lowers stats.
 
-### 11. Pidgey line — 1 in 4,096
+### 12. Pidgey line — 1 in 4,096
 **Hunt relevance: C — Low priority**
 
 - **Final evolution:** Pidgeot.
@@ -108,7 +117,7 @@
 - **Why it has some value:** Pidgeot gets a respectable 10% increase to its HP, Attack, defenses and Speed. Mega Pidgeot's 121 Speed and No Guard can make certain inaccurate moves reliable.
 - **Why it is low priority here:** Normal and Flying are Physical in the old split, but Mega Pidgeot's huge 135 Special Attack does not power either STAB type. No Guard fixes accuracy, not the damage category. Its 80 Attack remains the limiting stat.
 
-### 12. Caterpie line — 1 in 4,096
+### 13. Caterpie line — 1 in 4,096
 **Hunt relevance: C — Low priority**
 
 - **Final evolution:** Butterfree.
@@ -142,7 +151,7 @@
 
 
 
-### 13. Jigglypuff line — 1 in 5,120
+### 14. Jigglypuff line — 1 in 5,120
 **Hunt relevance: C — Low priority (not yet caught)**
 
 - **Observed species:** Jigglypuff. Tail Crew displays it as **pure Normal-type**.
