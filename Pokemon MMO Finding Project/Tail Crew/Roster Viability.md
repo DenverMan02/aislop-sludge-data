@@ -2,7 +2,7 @@
 
 **Last revised:** December 15, 2026  
 **Scope:** The terminal evolution(s) of the currently tracked owned lines, plus eligible Mega forms. Pre-evolutions and middle stages are deliberately excluded from the viability rankings.  
-**Meta:** Tail Crew's observed old type-based Physical/Special split, pre-Gen-VI base stats, Gen III-like level-up learnsets, mixed-era ability implementation, and +10% shiny stat bonus.
+**Meta:** Tail Crew's observed old type-based Physical/Special split, Generation III base stats for non-Mega species, Generation III regular ability pools, Generation V Hidden Ability pools, Generation VI Mega-era stats and abilities, and +10% shiny stat bonus.
 
 > **Rating philosophy:** Grades estimate game-wide Tail Crew PvE usefulness, not merely how a Pokémon compares with the player's current collection. The guide ranks the Pokémon a player would realistically invest in long-term: terminal evolutions and their eligible Mega forms. Branch evolutions such as Slowbro and Slowking remain separate. Each entry lists one best ability and one regular/shiny grade pair.
 
@@ -204,7 +204,7 @@ Normal STAB is Physical, matching Raticate's 81 Attack, and 97 Speed is a useful
 **Best ability:** Sniper*  
 **Rating:** D regular / D+ shiny  
 **Type:** Bug / Poison  
-**Base stats:** 65 / 90 / 40 / 45 / 80 / 75 — **395 BST**  
+**Generation III base stats:** 65 / 80 / 40 / 45 / 80 / 75 — **385 BST**  
 **Role:** Frail physical attacker
 
 Both Bug and Poison are Physical under the old split, so Beedrill's 90 Attack powers its STAB. Its 40 Defense, 75 Speed and 395 BST make it very fragile and underpowered next to stronger terminal evolutions. Sniper is only a major benefit when high-critical-hit moves are available and reliable. The shiny boost improves its Attack and Speed but does not remove its defensive weakness. Mega Beedrill is a separate and much stronger case.
@@ -214,7 +214,7 @@ Both Bug and Poison are Physical under the old split, so Beedrill's 90 Attack po
 **Best ability:** Compound Eyes*  
 **Rating:** E regular / E shiny  
 **Type:** Bug / Flying  
-**Base stats:** 60 / 45 / 50 / 80 / 80 / 70 — **395 BST**  
+**Generation III base stats:** 60 / 45 / 50 / 80 / 80 / 70 — **385 BST**  
 **Role:** Limited accuracy-sensitive support
 
 Butterfree's central problem is its old-split STAB mismatch: Bug and Flying are Physical, but it has only 45 Attack. Its 80 Special Attack does not power those STAB types. Compound Eyes may help accuracy-sensitive support moves, so it is not automatically unusable, but its low BST, poor physical damage and mediocre Speed leave it with little long-term value. The shiny +10% boost does not repair the mismatch, so its grade stays E.
