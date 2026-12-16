@@ -551,3 +551,8 @@ These grades describe game-wide individual viability. For team building, combine
 - [Pokémon base stats, Generations II–V](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_base_stats_%28Generation_III%29) — reference for old base stat spreads.
 - Hidden Ability names are listed as conventional reference data and are not all verified in Tail Crew's own UI.
 - Tail Crew-specific player observations and unresolved hypotheses are recorded in [README.md](README.md).
+
+
+## Shiny hunting rankings
+
+For hunt priority, combining each line's base odds with its shiny/Hidden Ability/Mega value, see [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md). This is separate from raw viability: a line can be strong when shiny but still be a lower-priority hunt due to rarer odds or restricted Mega access.
