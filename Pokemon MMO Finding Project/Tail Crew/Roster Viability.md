@@ -41,6 +41,9 @@ A shiny grade does **not** automatically rise. The +10% stat bonus does not fix 
 | **Nidoran♀** | **D** | **D** | **D+** | **D+** |
 | **Nidorina** | **C−** | **C** | **C** | **C+** |
 | **Nidoqueen** | **B−** | **B** | **B+** | **A−** |
+| **Nidoran♂** | **D** | **D** | **D+** | **D+** |
+| **Nidorino** | **C−** | **C** | **C+** | **B−** |
+| **Nidoking** | **B** | **B+** | **A−** | **A** |
 | **Primeape** | **B−** | **B** | **B** | **B+** |
 | **Slowpoke** | **C+** | **B−** | **B−** | **B** |
 | **Slowbro** | **B+** | **A−** | **A−** | **A** |
@@ -105,7 +108,7 @@ Defiant is conditional on the opponent lowering a stat. It can swing a matchup, 
 **Hidden Ability rating:** D+ regular / D+ shiny  
 **Type:** Poison  
 **Base stats:** 55 / 47 / 52 / 40 / 40 / 41 — **275 BST**  
-**Standard ability pool (reference):** Poison Point / Rivalry  
+**Standard ability (Gen III-era reference):** Poison Point (Rivalry is a Gen IV addition and is not assumed available)  
 **Hidden Ability (reference):** Hustle  
 **Role:** Early physical Poison attacker
 
@@ -119,7 +122,7 @@ Poison is Physical under Tail Crew's observed old type-based split, so Nidoran�
 **Hidden Ability rating:** C regular / C+ shiny  
 **Type:** Poison  
 **Base stats:** 70 / 62 / 67 / 55 / 55 / 56 — **365 BST**  
-**Standard ability pool (reference):** Poison Point / Rivalry  
+**Standard ability (Gen III-era reference):** Poison Point (Rivalry is a Gen IV addition and is not assumed available)  
 **Hidden Ability (reference):** Hustle  
 **Role:** Middle-stage physical Poison attacker
 
@@ -133,17 +136,63 @@ Nidorina's 62 Attack is still modest, but Poison STAB is Physical and uses that 
 **Hidden Ability rating:** B+ regular / A− shiny  
 **Type:** Poison / Ground  
 **Pre-Generation VI base stats:** 90 / 82 / 87 / 75 / 85 / 76 — **495 BST**  
-**Standard ability pool (reference):** Poison Point / Rivalry  
+**Standard ability (Gen III-era reference):** Poison Point (Rivalry is a Gen IV addition and is not assumed available)  
 **Hidden Ability (reference):** Sheer Force  
 **Role:** Bulky physical dual-STAB attacker / Sheer Force coverage breaker
 
 Nidoqueen is a substantial improvement over its pre-evolutions. Its 90 HP, 87 Defense and 85 Special Defense give it useful mixed bulk, while 82 Attack powers both of its STAB types under the old split: Poison and Ground are both Physical. It also has an Electric immunity from its Ground typing.
 
-**Ability assessment:** Standard abilities are matchup-dependent: Poison Point can punish contact attackers, while Rivalry can increase or reduce damage depending on the opponent's gender. Sheer Force is the standout Hidden Ability because it boosts damaging moves with secondary effects by 30% while removing those effects. Under the old type-based split, Poison and Ground moves are Physical, so Sheer Force-boosted Sludge Bomb / Poison Jab and Earth Power would all use Nidoqueen's Attack rather than its 75 Special Attack, assuming those moves are available and the ability works normally.
+**Ability assessment:** Poison Point can punish contact attackers. Rivalry is a later Gen IV ability and is not assumed to be in Tail Crew's older ordinary ability pool unless it appears in the in-game Summary. Sheer Force is the standout Hidden Ability because it boosts damaging moves with secondary effects by 30% while removing those effects. Under the old type-based split, Poison and Ground moves are Physical, so Sheer Force-boosted Sludge Bomb / Poison Jab and Earth Power would all use Nidoqueen's Attack rather than its 75 Special Attack, assuming those moves are available and the ability works normally.
 
 **Why the shiny is worthwhile:** +10% raises its 82 Attack, both defenses and HP, making it a more durable attacker. Its shiny Hidden Ability version is particularly attractive because it combines improved stats with Sheer Force's damage boost, though the 82 Attack base stat means it is a strong bulky attacker rather than a top-end sweeper.
 
 **Caveats:** 76 Speed is only moderate, and 75 Special Attack means special coverage moves do not hit as hard as its Physical STAB. The Sheer Force grade is provisional until the in-game move pool and effect are tested.
+
+### Nidoran♂
+
+**Standard ability rating:** D regular / D shiny  
+**Hidden Ability rating:** D+ regular / D+ shiny  
+**Type:** Poison  
+**Base stats:** 46 / 57 / 40 / 40 / 40 / 50 — **273 BST**  
+**Standard ability (Gen III-era reference):** Poison Point  
+**Hidden Ability (reference):** Hustle  
+**Role:** Early physical Poison attacker
+
+Poison is Physical under Tail Crew's observed old type-based split, so Nidoran♂ uses its 57 Attack for STAB. That is a better offensive-category match than many early Pokémon, but 273 BST, 40 defenses and only 50 Speed keep it firmly in early-route territory.
+
+**Ability assessment:** Poison Point can punish contact attackers. Hustle substantially boosts physical damage but lowers move accuracy; on Nidoran♂, the damage increase is real, but its low base Attack and overall stats keep it from becoming a strong game-wide Pokémon.
+
+### Nidorino
+
+**Standard ability rating:** C− regular / C shiny  
+**Hidden Ability rating:** C+ regular / B− shiny  
+**Type:** Poison  
+**Base stats:** 61 / 72 / 57 / 55 / 55 / 65 — **365 BST**  
+**Standard ability (Gen III-era reference):** Poison Point  
+**Hidden Ability (reference):** Hustle  
+**Role:** Middle-stage physical Poison attacker
+
+Nidorino's 72 Attack is respectable for a middle stage, and Poison STAB is Physical under the old split. It is faster and stronger than Nidoran♂, but its 365 BST and mediocre defenses make it a stepping stone rather than a final investment.
+
+**Ability assessment:** Hustle turns its 72 Attack into a much more threatening effective damage stat, but the accuracy penalty remains significant. The shiny bonus improves the Attack and Speed that matter most, but Nidorino is still primarily a bridge to Nidoking.
+
+### Nidoking
+
+**Standard ability rating:** B regular / B+ shiny  
+**Hidden Ability rating:** A− regular / A shiny  
+**Type:** Poison / Ground  
+**Pre-Generation VI base stats:** 81 / 92 / 77 / 85 / 75 / 85 — **495 BST**  
+**Standard ability (Gen III-era reference):** Poison Point  
+**Hidden Ability (reference):** Sheer Force  
+**Role:** Fast mixed attacker / Sheer Force coverage breaker
+
+Nidoking is the more offensive counterpart to Nidoqueen. Its 92 Attack and 85 Speed are higher than Nidoqueen's pre-Gen-VI 82 Attack and 76 Speed, while Nidoqueen has better HP and defensive stats. Both Poison and Ground are Physical under the old type-based split, so Nidoking's 92 Attack powers both STAB types.
+
+**Ability assessment:** Poison Point provides some contact-punishment utility. Sheer Force is the standout Hidden Ability: it boosts eligible damaging moves with secondary effects by 30% while removing those effects. This is especially promising for Nidoking because its broad coverage movepool can include moves from several types, and in Tail Crew's old split Poison/Ground attacks use Attack while Fire/Ice/Electric coverage uses Special Attack. The exact compatible moves and Sheer Force functionality still need to be tested in Tail Crew.
+
+**Why the shiny is worthwhile:** +10% improves its 92 Attack, 85 Speed, and mixed defenses. A shiny Nidoking with Sheer Force could be a very strong, flexible attacker. It is less bulky than Nidoqueen but has the stronger offensive profile.
+
+**Caveats:** Its overall rating depends heavily on Tail Crew providing Sheer Force-compatible coverage moves and implementing the ability normally. Do not assume Rivalry is available as a standard ability: it was added in Gen IV and Tail Crew's ordinary ability pools appear older.
 
 ### Primeape
 
