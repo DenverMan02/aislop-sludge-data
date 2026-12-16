@@ -135,7 +135,7 @@
 **Hunt relevance: A− — High priority**
 
 - **Owned species:** Nidoran♀; its line evolves through Nidorina into Nidoqueen.
-- **Shiny ratings:** Nidoqueen — **B+ standard / A shiny standard / A− Hidden Ability / A shiny Hidden Ability** (see the individual ability grades in the viability guide; the shorthand here emphasizes the strongest shiny outcome).
+- **Shiny ratings:** Nidoqueen — **B standard / B+ shiny standard / A− Hidden Ability / A shiny Hidden Ability** (see the individual ability grades in the viability guide; the shorthand here emphasizes the strongest shiny outcome).
 - **Why hunt it:** Nidoqueen has 505 BST, useful mixed bulk and 92 Attack. Poison and Ground are both Physical in Tail Crew's observed old split, so both STAB types use its stronger Attack. Its Hidden Ability Sheer Force can raise the power of attacks with secondary effects, potentially giving it a powerful coverage/breaker role.
 - **Shiny payoff:** The +10% to all six stats improves Nidoqueen's HP, Attack and defenses at once. A shiny Nidoqueen with Sheer Force is a worthwhile long-term target.
 - **Caveat:** Its Hidden Ability and the exact Sheer Force-boosted moves available in Tail Crew still need in-game confirmation. It has no Mega form in Tail Crew's current 64-form Mega list, and Nidoqueen is not currently listed as having a Pokémon Champions Mega ability. Do not count a hypothetical Mega toward its hunt value.
