@@ -312,3 +312,14 @@ Shiny grades must remain conservative. Tail Crew's +10% to all stats does not au
 ## Shiny hunt priority rankings
 
 See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-line ranked shiny hunt list. Each entry carries its own base shiny odds and practical hunt relevance, taking regular/Hidden Ability shiny grades and eligible Mega forms into account. The starter odds differ from the standard owned species; the file lists odds beside each individual line and does not group the odds into generic species lists.
+
+## EXP Share distribution (official guide checked December 15, 2026)
+
+- The official [How to level up fast in Tail Crew](https://tailcrew.com/articles/how-to-level-up-fast) guide (last updated November 27, 2026) says Exp. Share distributes **half of each battle's EXP to the Pokémon that fought**, and the other half is **shared among the rest of the party**.
+- With a full party of six and one active battler, the split is:
+  - Active battler: 50% of the battle EXP.
+  - Each of the five non-battlers: 10% each.
+- Therefore, each benched Pokémon gets exactly **one-fifth as much EXP as the active battler** (5× less relative to the active battler). It does **not** mean each bench Pokémon gets one-fifth of the full battle EXP: each gets one-tenth.
+- The active battler also receives only half of the battle's original EXP while Exp. Share is distributing the other half, so the total party EXP is conserved across the group.
+- Tail Crew's guide also says trainer battles and Gym Leaders give 1.5× normal EXP, while wild Pokémon give half normal EXP because real-time encounters happen more quickly. The EXP Pass gives 1.5× EXP from wild and trainer battles for up to four hours daily; event boosts and the pass together are capped at 2×.
+- This split explains why leveling all six at once can make each bench Pokémon feel extremely slow. To power-level one specific Pokémon, having it fight directly avoids receiving only a 10% share in a full party.
