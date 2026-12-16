@@ -4,6 +4,11 @@ A small, persistent knowledge base for notes and data that should survive across
 
 ## Contents
 
+### Game Concepts
+
+- [Game concepts index](Game%20Concepts/README.md) — early game concepts and design notes.
+- [Pokémon VS. THE UNIVERSE](Game%20Concepts/pkmnvstu/README.md) — a Pokémon-led, multiverse crossover tower-defense concept.
+
 ### Pokemon Game Finding Project (Lunala Saga)
 
 - [Lunala game-finding project](Pokemon%20Game%20Finding%20Project%20%28Lunala%20Saga%29/README.md) — search focused on browser / online RPGs and custom game formats; excludes Minecraft, traditional Essentials / RPG Maker fangames, ROM hacks, and virtual-pet collection sites. Tracks Lunala routes, watchlist, rejected games, and the two confirmed trials: PokéSurvivor and PMD Online.
