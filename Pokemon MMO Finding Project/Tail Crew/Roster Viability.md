@@ -1,480 +1,553 @@
 # Tail Crew — Individual Pokémon Viability Guide
 
 **Last revised:** December 15, 2026  
-**Scope:** Every Pokémon in the currently owned evolutionary lines, each species separately, plus every Mega form available for those lines that has a documented Pokémon Champions Mega ability.  
-**Meta:** Tail Crew's observed old type-based physical/special split, pre-Generation-VI base stats, Gen III-like level-up learnsets, mixed-era ability implementation, and +10% shiny stat bonus.
+**Scope:** Every Pokémon in the currently owned evolutionary lines, plus every eligible Mega form for those lines.  
+**Meta:** Tail Crew's observed old type-based Physical/Special split, pre-Gen-VI base stats, Gen III-like level-up learnsets, mixed-era ability implementation, and +10% shiny stat bonus.
 
-> **Rating philosophy:** Grades estimate game-wide Tail Crew PvE usefulness, not how a Pokémon compares only with the player's current collection. Each species and alternate evolution gets its own entry. Mega forms are never folded into the base species or into another Mega variant. A form without a documented Pokémon Champions Mega ability is not assigned a Mega grade yet.
+> **Rating philosophy:** Grades estimate game-wide Tail Crew PvE usefulness, not merely how a Pokémon compares with the player's current collection. Each species, each evolution, each Hidden Ability variant, and each eligible Mega form is evaluated separately. Shiny is also split out. This prevents a good Hidden Ability from being silently treated as the Pokémon's default performance.
 
-## Rating scale — game-wide PvE
+## Rating scale
 
 | Grade | Meaning |
 |---|---|
-| **S** | Exceptional; a top-end option for difficult content. |
-| **A** | Very strong; a high-value investment with a standout role or excellent stat/ability synergy. |
+| **S** | Exceptional; top-end option for difficult content. |
+| **A** | Very strong; high-value investment with standout role or excellent stat/ability synergy. |
 | **B** | Solid and reliably useful, but not among the strongest options overall. |
 | **C** | Niche, outclassed, or mainly useful during progression / in a specific role. |
 | **D** | Poor long-term investment compared with the wider roster. |
 
-**Regular** is the non-shiny grade. **Shiny** is the same Pokémon with Tail Crew's reported +10% to all six stats. Shiny grades do not automatically rise: the boost can improve damage, bulk and Speed, but cannot fix poor STAB/category alignment, missing move access, or an unfavourable role. A shiny grade only rises when the extra stats materially improve its game-wide usefulness. Butterfree is deliberately **C/C**, not C/C+, because the bonus does not solve its main offensive mismatch.
+Grades are provisional PvE estimates, not official Smogon usage-based tiers. Tail Crew's complete boss matchups, move pools, held-item availability, battle formulas and exact ability implementations have not all been tested.
 
-These are provisional PvE estimates, not official Smogon tiers or usage statistics. Tail Crew's full boss matchups, encounter balance, move pools, item availability, battle formulas and ability effects are not completely mapped. The grades should be treated as conservative strategic estimates, not guarantees.
+## How to read the ratings
 
-## Quick reference — every form individually
+Every non-Mega species has **four separate grades**:
 
-| Pokémon / form | Regular | Shiny | Main role |
-|---|:---:|:---:|---|
-| **Mankey** | **C+** | **B−** | Early physical attacker |
-| **Primeape** | **B−** | **B** | Fast physical breaker |
-| **Slowpoke** | **C+** | **B−** | Bulky early-game special support |
-| **Slowbro** | **B+** | **A−** | Physical wall / bulky special attacker |
-| **Slowking** | **B+** | **A−** | Special wall / bulky special attacker |
-| **Mega Slowbro** | **A−*** | **A*** | Mega physical wall / special tank |
-| **Tentacool** | **C** | **C+** | Unevolved special-bulk utility |
-| **Tentacruel** | **B+** | **A−** | Fast special tank / utility |
-| **Pikachu** | **C+** | **B−** | Frail fast special attacker |
-| **Raichu** | **B−** | **B** | Fast special attacker |
-| **Mega Raichu X** | **B*** | **B+*** | Electric Terrain support / mixed attacker |
-| **Mega Raichu Y** | **A−*** | **A*** | Fast special Electric sweeper |
-| **Squirtle** | **C+** | **B−** | Defensive early-game Water |
-| **Wartortle** | **C+** | **B−** | Bulky middle-stage Water |
-| **Blastoise** | **B** | **B+** | Bulky special Water attacker |
-| **Mega Blastoise** | **A−*** | **A*** | Bulky Mega special attacker / pulse specialist |
-| **Psyduck** | **C+** | **B−** | Early special Water attacker |
-| **Golduck** | **B−** | **B** | Special Water attacker |
-| **Spearow** | **C** | **C+** | Early fast physical flier |
-| **Fearow** | **B−** | **B** | Fast physical flier |
-| **Pidgey** | **D** | **D+** | Early physical flier |
-| **Pidgeotto** | **C−** | **C** | Middle-stage physical flier |
-| **Pidgeot** | **C+** | **B−** | Balanced physical flier |
-| **Mega Pidgeot** | **C+*** | **B−*** | No Guard flier with old-split STAB mismatch |
-| **Rattata** | **C** | **C+** | Early physical cleaner |
-| **Raticate** | **C+** | **B−** | Fast physical cleaner |
-| **Weedle** | **D** | **D** | Early route bug |
-| **Kakuna** | **D** | **D** | Defensive cocoon stage |
-| **Beedrill** | **C** | **C+** | Physical attacker |
-| **Mega Beedrill** | **A−*** | **A*** | Very fast physical Mega breaker |
-| **Caterpie** | **D** | **D** | Early route bug |
-| **Metapod** | **D** | **D** | Defensive cocoon stage |
-| **Butterfree** | **C** | **C** | Status support / special coverage |
+1. **Standard ability — regular:** the species using its ordinary ability pool.
+2. **Standard ability — shiny:** same ordinary ability pool with Tail Crew's +10% to all six stats.
+3. **Hidden Ability — regular:** the species using its Hidden Ability.
+4. **Hidden Ability — shiny:** Hidden Ability plus the +10% shiny stat bonus.
 
-\* Mega grades are conditional on Tail Crew's Mega implementation being available and functioning as described. Shiny Mega grades assume the +10% stat bonus persists after Mega Evolution; this should be verified in-game.
+Where a species has more than one ordinary ability, the assessment considers the available standard ability options and calls out the role difference. The Hidden Ability grades assume the conventional species Hidden Ability listed below is actually present and works in Tail Crew. Ability availability is not inferred solely from the main-series Pokédex: the exact Tail Crew ability shown on the Pokémon's Summary should take priority.
 
-## Individual analyses
+A shiny grade does **not** automatically rise. The +10% stat bonus does not fix a bad STAB/category match or a useless ability. Butterfree is deliberately C in all four variants: Tinted Lens does not repair its low Attack for Physical Bug/Flying STAB.
 
-Stat order is **HP / Attack / Defense / Sp. Atk / Sp. Def / Speed**. These use pre-Gen-VI base stats for ordinary Pokémon when later generations changed them. Mega stat spreads and abilities are cross-referenced against Pokémon Champions data; Tail Crew's own Mega guide says the transformed Pokémon uses the Mega form's stats, type and Ability. Direct Tail Crew stat-panel confirmation is still preferred.
+**Mega forms are separate entries.** A Mega's ability replaces the base species' standard or Hidden Ability while Mega Evolved, so its table shows the Mega ability's regular and shiny grades. The pre-Mega Pokémon still has its four ability-dependent grades.
+
+## Quick reference — individual species
+
+| Pokémon | Standard | Shiny std. | Hidden Ability | Shiny HA |
+|---|:---:|:---:|:---:|:---:|
+| **Mankey** | **C+** | **B−** | **C+** | **B−** |
+| **Primeape** | **B−** | **B** | **B** | **B+** |
+| **Slowpoke** | **C+** | **B−** | **B−** | **B** |
+| **Slowbro** | **B+** | **A−** | **A−** | **A** |
+| **Slowking** | **B+** | **A−** | **A−** | **A** |
+| **Tentacool** | **C** | **C+** | **C** | **C+** |
+| **Tentacruel** | **B+** | **A−** | **B+** | **A−** |
+| **Pikachu** | **C+** | **B−** | **B** | **B+** |
+| **Raichu** | **B−** | **B** | **B** | **B+** |
+| **Squirtle** | **C+** | **B−** | **C+** | **B−** |
+| **Wartortle** | **C+** | **B−** | **C+** | **B−** |
+| **Blastoise** | **B** | **B+** | **B** | **B+** |
+| **Psyduck** | **C+** | **B−** | **B−** | **B** |
+| **Golduck** | **B−** | **B** | **B+** | **A−** |
+| **Spearow** | **C** | **C+** | **C+** | **B−** |
+| **Fearow** | **B−** | **B** | **B** | **B+** |
+| **Pidgey** | **D** | **D+** | **D** | **D+** |
+| **Pidgeotto** | **C−** | **C** | **C−** | **C** |
+| **Pidgeot** | **C+** | **B−** | **C+** | **B−** |
+| **Rattata** | **C** | **C+** | **C+** | **B−** |
+| **Raticate** | **C+** | **B−** | **B** | **B+** |
+| **Weedle** | **D** | **D** | **D** | **D** |
+| **Kakuna** | **D** | **D** | **D** | **D** |
+| **Beedrill** | **C** | **C+** | **C+** | **B−** |
+| **Caterpie** | **D** | **D** | **D** | **D** |
+| **Metapod** | **D** | **D** | **D** | **D** |
+| **Butterfree** | **C** | **C** | **C** | **C** |
+
+## Quick reference — Mega forms
+
+| Mega form | Mega ability | Regular | Shiny |
+|---|---|:---:|:---:|
+| **Mega Slowbro** | Shell Armor | **A−*** | **A*** |
+| **Mega Raichu X** | Electric Surge | **B*** | **B+*** |
+| **Mega Raichu Y** | No Guard | **A−*** | **A*** |
+| **Mega Blastoise** | Mega Launcher | **A−*** | **A*** |
+| **Mega Pidgeot** | No Guard | **C+*** | **C+*** |
+| **Mega Beedrill** | Adaptability | **A−*** | **A*** |
+
+Mega grades are conditional (*) on the Tail Crew transformation, stats and ability functioning as documented. A Mega does not separately retain its base Hidden Ability after transformation; the Mega ability is the active ability.
+
+## Individual species analyses
+
+Stat order is **HP / Attack / Defense / Sp. Atk / Sp. Def / Speed**. Ordinary species use pre-Gen-VI stats where later generations changed them. Under the working old-split model, a move's type determines whether it uses Attack or Special Attack.
 
 ### Mankey
 
-**Regular: C+ | Shiny: B−**  
+**Standard ability rating:** C+ regular / B− shiny  
+**Hidden Ability rating:** C+ regular / B− shiny  
 **Type:** Fighting  
 **Base stats:** 40 / 80 / 35 / 35 / 45 / 70 — **305 BST**  
+**Standard ability pool (reference):** Vital Spirit  
+**Hidden Ability (reference):** Defiant  
 **Role:** Early physical attacker
 
-80 Attack and 70 Speed are decent for an unevolved Pokémon, and Fighting is Physical. Its low bulk and 305 BST cap its game-wide ceiling.
+Defiant is conditional on the opponent lowering a stat. It can swing a matchup, but ordinary progression fights may not trigger it often. Vital Spirit's sleep immunity is more consistent utility.
 
-**Assessment:** A useful early-game attacker, but it is not a long-term standout without its shiny bonus.
+**Ability assessment:** undefined
 
 ### Primeape
 
-**Regular: B− | Shiny: B**  
+**Standard ability rating:** B− regular / B shiny  
+**Hidden Ability rating:** B regular / B+ shiny  
 **Type:** Fighting  
 **Base stats:** 65 / 105 / 60 / 60 / 70 / 95 — **455 BST**  
+**Standard ability pool (reference):** Vital Spirit  
+**Hidden Ability (reference):** Defiant  
 **Role:** Fast physical breaker
 
-105 Attack and 95 Speed line up well with Physical Fighting STAB. It has a clean offensive role and works naturally with the old type-based split.
+Defiant can turn Intimidate or other stat drops into a major Attack boost, making it the preferred ability when opponents actually lower stats. Without those triggers, Vital Spirit is more consistent but less explosive.
 
-**Assessment:** A dependable physical attacker, but it lacks the bulk and overall stats of top-end late-game options. No Annihilape evolution is assumed.
+**Ability assessment:** undefined
 
 ### Slowpoke
 
-**Regular: C+ | Shiny: B−**  
+**Standard ability rating:** C+ regular / B− shiny  
+**Hidden Ability rating:** B− regular / B shiny  
 **Type:** Water / Psychic  
 **Base stats:** 90 / 65 / 65 / 40 / 40 / 15 — **315 BST**  
-**Role:** Bulky early-game special support
+**Standard ability pool (reference):** Oblivious / Own Tempo  
+**Hidden Ability (reference):** Regenerator  
+**Role:** Bulky early-game support
 
-90 HP gives it staying power, and both STAB types are Special. However, 40 Special Attack and 15 Speed make it weak offensively.
+Regenerator makes switching more sustainable, but Slowpoke's 40 Special Attack and 15 Speed still limit its direct impact. It is a modest improvement, not a transformation.
 
-**Assessment:** Useful while progressing, but its current-stage power is low. Its value is mostly in reaching a strong final evolution.
+**Ability assessment:** undefined
 
 ### Slowbro
 
-**Regular: B+ | Shiny: A−**  
+**Standard ability rating:** B+ regular / A− shiny  
+**Hidden Ability rating:** A− regular / A shiny  
 **Type:** Water / Psychic  
 **Base stats:** 95 / 75 / 110 / 100 / 80 / 30 — **490 BST**  
+**Standard ability pool (reference):** Oblivious / Own Tempo  
+**Hidden Ability (reference):** Regenerator  
 **Role:** Physical wall / bulky special attacker
 
-Excellent physical bulk and 100 Special Attack; both STAB types use Special Attack under the old split. It can absorb physical hits and retaliate with strong special moves.
+Regenerator adds strong repeated-battle longevity to an already excellent defensive spread. It is particularly valuable in longer trainer fights where switching is practical.
 
-**Assessment:** A strong general-purpose investment. Very slow, and its 80 Special Defense means it should not be treated as a universal wall.
+**Ability assessment:** undefined
 
 ### Slowking
 
-**Regular: B+ | Shiny: A−**  
+**Standard ability rating:** B+ regular / A− shiny  
+**Hidden Ability rating:** A− regular / A shiny  
 **Type:** Water / Psychic  
 **Base stats:** 95 / 75 / 80 / 100 / 110 / 30 — **490 BST**  
+**Standard ability pool (reference):** Oblivious / Own Tempo  
+**Hidden Ability (reference):** Regenerator  
 **Role:** Special wall / bulky special attacker
 
-Shares Slowbro's 100 Special Attack and dual Special STAB, but swaps its 110 Defense for 110 Special Defense. It is better into special damage and worse into physical hits.
+Regenerator helps it recover health while switching, complementing its 110 Special Defense. It can be a very durable special pivot.
 
-**Assessment:** A strong defensive alternative to Slowbro, not a strictly better or worse form. Also extremely slow.
-
-### Mega Slowbro
-
-**Regular: A−* | Shiny: A***  
-**Pokémon Champions Mega ability:** Shell Armor  
-**Type:** Water / Psychic  
-**Base stats:** 95 / 75 / 180 / 130 / 80 / 30 — **590 BST**  
-**Role:** Mega physical wall / special tank
-
-180 Defense is exceptional physical bulk, backed by 95 HP. Water and Psychic are both Special under the old split, so 130 Special Attack powers both STAB types. Shell Armor prevents critical hits.
-
-**Assessment:** A strong defensive Mega for turn-based progression and PvP. Its 80 Special Defense and 30 Speed keep it from being an all-purpose wall. Mega access is battle-mode-limited.
+**Ability assessment:** undefined
 
 ### Tentacool
 
-**Regular: C | Shiny: C+**  
+**Standard ability rating:** C regular / C+ shiny  
+**Hidden Ability rating:** C regular / C+ shiny  
 **Type:** Water / Poison  
 **Base stats:** 40 / 40 / 35 / 50 / 100 / 70 — **335 BST**  
+**Standard ability pool (reference):** Clear Body / Liquid Ooze  
+**Hidden Ability (reference):** Rain Dish  
 **Role:** Unevolved special-bulk utility
 
-100 Special Defense and 70 Speed are unusually good for an unevolved Pokémon. Water is Special, but Poison is Physical and its Attack is only 40. Low HP and Defense leave it fragile against physical hits.
+Rain Dish is weather-dependent and does not fix the low HP, Defense, or Attack. The shiny bonus improves its general bulk, but this remains a transition stage.
 
-**Assessment:** A useful transition stage, but evolve it rather than investing in it as a long-term battler.
+**Ability assessment:** undefined
 
 ### Tentacruel
 
-**Regular: B+ | Shiny: A−**  
+**Standard ability rating:** B+ regular / A− shiny  
+**Hidden Ability rating:** B+ regular / A− shiny  
 **Type:** Water / Poison  
 **Base stats:** 80 / 70 / 65 / 80 / 120 / 100 — **515 BST**  
+**Standard ability pool (reference):** Clear Body / Liquid Ooze  
+**Hidden Ability (reference):** Rain Dish  
 **Role:** Fast special tank / utility
 
-120 Special Defense, 100 Speed, and 80 Special Attack create a valuable utility profile. Water STAB is Special; Poison STAB is Physical and uses the weaker 70 Attack.
+Rain Dish can add sustain in a rain team, but Clear Body or Liquid Ooze may be more useful outside weather-specific setups. The hidden ability is a sidegrade, not a free upgrade.
 
-**Assessment:** A strong game-wide utility pick. Its value is not just damage: speed and special bulk give it a distinct role.
+**Ability assessment:** undefined
 
 ### Pikachu
 
-**Regular: C+ | Shiny: B−**  
+**Standard ability rating:** C+ regular / B− shiny  
+**Hidden Ability rating:** B regular / B+ shiny  
 **Type:** Electric  
 **Base stats:** 35 / 55 / 30 / 50 / 40 / 90 — **300 BST**  
+**Standard ability pool (reference):** Static  
+**Hidden Ability (reference):** Lightning Rod  
 **Role:** Frail fast special attacker
 
-Electric attacks are Special, so Pikachu's 50 Special Attack is the key offensive stat. 90 Speed is good, but 35 HP and 30 Defense make it very frail.
+Lightning Rod grants Electric immunity and boosts Special Attack when struck by an Electric move, making it a meaningful defensive/offensive upgrade when Electric attacks are present. Light Ball is separately documented by Tail Crew to double both Attack and Special Attack, which makes Pikachu's item-dependent ceiling much higher.
 
-**Assessment:** Light Ball could change this assessment substantially if Tail Crew supports the item and its intended effect; this is not yet confirmed.
+**Ability assessment:** undefined
 
 ### Raichu
 
-**Regular: B− | Shiny: B**  
+**Standard ability rating:** B− regular / B shiny  
+**Hidden Ability rating:** B regular / B+ shiny  
 **Type:** Electric  
 **Base stats:** 60 / 90 / 55 / 90 / 80 / 100 — **475 BST**  
+**Standard ability pool (reference):** Static  
+**Hidden Ability (reference):** Lightning Rod  
 **Role:** Fast special attacker
 
-100 Speed and 90 Special Attack make it a solid fast Electric attacker. Its 90 Attack does not improve Electric STAB under the old split.
+Lightning Rod can turn Electric attacks into a Special Attack boost, which directly improves Raichu's Special Electric STAB. It is a useful upgrade in matchups with Electric moves, though Static remains broadly useful against contact attackers.
 
-**Assessment:** A solid specialist rather than a top-tier all-rounder. Its frailty is the main limitation.
+**Ability assessment:** undefined
+
+### Squirtle
+
+**Standard ability rating:** C+ regular / B− shiny  
+**Hidden Ability rating:** C+ regular / B− shiny  
+**Type:** Water  
+**Base stats:** 44 / 48 / 65 / 50 / 64 / 43 — **314 BST**  
+**Standard ability pool (reference):** Torrent  
+**Hidden Ability (reference):** Rain Dish  
+**Role:** Defensive early-game Water
+
+Rain Dish is useful only while rain is active; Torrent can give Water attacks a clutch damage boost at low HP. Neither ability removes its early-stage stat limitations.
+
+**Ability assessment:** undefined
+
+### Wartortle
+
+**Standard ability rating:** C+ regular / B− shiny  
+**Hidden Ability rating:** C+ regular / B− shiny  
+**Type:** Water  
+**Base stats:** 59 / 63 / 80 / 65 / 80 / 58 — **405 BST**  
+**Standard ability pool (reference):** Torrent  
+**Hidden Ability (reference):** Rain Dish  
+**Role:** Bulky middle-stage Water
+
+Rain Dish adds passive recovery in rain but is weather-dependent. Torrent is usually the more direct solo-progression ability unless the team deliberately maintains rain.
+
+**Ability assessment:** undefined
+
+### Blastoise
+
+**Standard ability rating:** B regular / B+ shiny  
+**Hidden Ability rating:** B regular / B+ shiny  
+**Type:** Water  
+**Base stats:** 79 / 83 / 100 / 85 / 105 / 78 — **530 BST**  
+**Standard ability pool (reference):** Torrent  
+**Hidden Ability (reference):** Rain Dish  
+**Role:** Bulky special Water attacker
+
+Rain Dish can improve longevity in a rain team, while Torrent offers a stronger Water attack at low HP. Choose according to weather support and the role needed; neither is categorically superior.
+
+**Ability assessment:** undefined
+
+### Psyduck
+
+**Standard ability rating:** C+ regular / B− shiny  
+**Hidden Ability rating:** B− regular / B shiny  
+**Type:** Water  
+**Base stats:** 50 / 52 / 48 / 65 / 50 / 55 — **320 BST**  
+**Standard ability pool (reference):** Damp / Cloud Nine  
+**Hidden Ability (reference):** Swift Swim  
+**Role:** Early special Water attacker
+
+Swift Swim can be a major Speed boost in rain, but Psyduck's low overall stats still hold it back. Cloud Nine or Damp may be more generally useful outside weather teams.
+
+**Ability assessment:** undefined
+
+### Golduck
+
+**Standard ability rating:** B− regular / B shiny  
+**Hidden Ability rating:** B+ regular / A− shiny  
+**Type:** Water  
+**Base stats:** 80 / 82 / 78 / 95 / 80 / 85 — **500 BST**  
+**Standard ability pool (reference):** Damp / Cloud Nine  
+**Hidden Ability (reference):** Swift Swim  
+**Role:** Special Water attacker / rain sweeper
+
+Swift Swim doubles Speed in rain, turning Golduck's 85 base Speed into a strong sweeping stat while retaining 95 Special Attack. This is a real build-around upgrade if Tail Crew offers reliable rain setup; outside rain, standard abilities may be more useful.
+
+**Ability assessment:** undefined
+
+### Spearow
+
+**Standard ability rating:** C regular / C+ shiny  
+**Hidden Ability rating:** C+ regular / B− shiny  
+**Type:** Normal / Flying  
+**Base stats:** 40 / 60 / 30 / 31 / 31 / 70 — **262 BST**  
+**Standard ability pool (reference):** Keen Eye  
+**Hidden Ability (reference):** Sniper  
+**Role:** Early fast physical flier
+
+Sniper improves critical-hit damage, but Spearow's low bulk and stats keep the ceiling low. It is a small upgrade rather than a major new role.
+
+**Ability assessment:** undefined
+
+### Fearow
+
+**Standard ability rating:** B− regular / B shiny  
+**Hidden Ability rating:** B regular / B+ shiny  
+**Type:** Normal / Flying  
+**Base stats:** 65 / 90 / 65 / 61 / 61 / 100 — **442 BST**  
+**Standard ability pool (reference):** Keen Eye  
+**Hidden Ability (reference):** Sniper  
+**Role:** Fast physical flier
+
+Sniper can improve damage spikes if Fearow has access to high-critical-hit moves and the critical-hit rate is reliable. That move access is not yet verified, so the HA grade is provisional.
+
+**Ability assessment:** undefined
+
+### Pidgey
+
+**Standard ability rating:** D regular / D+ shiny  
+**Hidden Ability rating:** D regular / D+ shiny  
+**Type:** Normal / Flying  
+**Base stats:** 40 / 45 / 40 / 35 / 35 / 56 — **251 BST**  
+**Standard ability pool (reference):** Keen Eye  
+**Hidden Ability (reference):** Big Pecks  
+**Role:** Early physical flier
+
+Big Pecks prevents Defense drops but does not solve Pidgey's weak stats. There is no meaningful tier change.
+
+**Ability assessment:** undefined
+
+### Pidgeotto
+
+**Standard ability rating:** C− regular / C shiny  
+**Hidden Ability rating:** C− regular / C shiny  
+**Type:** Normal / Flying  
+**Base stats:** 63 / 60 / 55 / 50 / 50 / 71 — **349 BST**  
+**Standard ability pool (reference):** Keen Eye  
+**Hidden Ability (reference):** Big Pecks  
+**Role:** Middle-stage physical flier
+
+Big Pecks is modest defensive insurance; it does not improve damage or Speed. This remains a bridge to Pidgeot.
+
+**Ability assessment:** undefined
+
+### Pidgeot
+
+**Standard ability rating:** C+ regular / B− shiny  
+**Hidden Ability rating:** C+ regular / B− shiny  
+**Type:** Normal / Flying  
+**Base stats:** 83 / 80 / 75 / 70 / 70 / 91 — **469 BST**  
+**Standard ability pool (reference):** Keen Eye  
+**Hidden Ability (reference):** Big Pecks  
+**Role:** Balanced physical flier
+
+Big Pecks prevents Defense drops but does not solve Pidgeot's modest 80 Attack or its old-split STAB limitations. Keen Eye may be more generally helpful if accuracy drops are common.
+
+**Ability assessment:** undefined
+
+### Rattata
+
+**Standard ability rating:** C regular / C+ shiny  
+**Hidden Ability rating:** C+ regular / B− shiny  
+**Type:** Normal  
+**Base stats:** 30 / 56 / 35 / 25 / 35 / 72 — **253 BST**  
+**Standard ability pool (reference):** Run Away / Guts  
+**Hidden Ability (reference):** Hustle  
+**Role:** Early physical cleaner
+
+Hustle sharply boosts Attack but lowers move accuracy. That trade can give Rattata meaningful damage, especially with reliable high-accuracy moves, but its low stats and frailty remain.
+
+**Ability assessment:** undefined
+
+### Raticate
+
+**Standard ability rating:** C+ regular / B− shiny  
+**Hidden Ability rating:** B regular / B+ shiny  
+**Type:** Normal  
+**Base stats:** 55 / 81 / 60 / 50 / 70 / 97 — **413 BST**  
+**Standard ability pool (reference):** Run Away / Guts  
+**Hidden Ability (reference):** Hustle  
+**Role:** Fast physical cleaner
+
+Hustle raises Raticate's effective Attack substantially but makes attacks less accurate. This can create a stronger wallbreaker, though a missed move is costly. Guts is a strong alternative if a safe status-orb setup exists in Tail Crew.
+
+**Ability assessment:** undefined
+
+### Weedle
+
+**Standard ability rating:** D regular / D shiny  
+**Hidden Ability rating:** D regular / D shiny  
+**Type:** Bug / Poison  
+**Base stats:** 40 / 35 / 30 / 20 / 20 / 50 — **195 BST**  
+**Standard ability pool (reference):** Shield Dust  
+**Hidden Ability (reference):** Run Away  
+**Role:** Early route bug
+
+Run Away is an escape utility rather than a battle upgrade. The shiny bonus does not make Weedle a worthwhile long-term battler.
+
+**Ability assessment:** undefined
+
+### Kakuna
+
+**Standard ability rating:** D regular / D shiny  
+**Hidden Ability rating:** D regular / D shiny  
+**Type:** Bug / Poison  
+**Base stats:** 45 / 25 / 50 / 25 / 25 / 35 — **205 BST**  
+**Standard ability pool (reference):** Shed Skin  
+**Hidden Ability (reference):** Run Away  
+**Role:** Defensive cocoon stage
+
+Neither ability changes its low offensive stats and terrible Speed. Evolve it.
+
+**Ability assessment:** undefined
+
+### Beedrill
+
+**Standard ability rating:** C regular / C+ shiny  
+**Hidden Ability rating:** C+ regular / B− shiny  
+**Type:** Bug / Poison  
+**Base stats:** 65 / 80 / 40 / 45 / 80 / 75 — **385 BST**  
+**Standard ability pool (reference):** Swarm  
+**Hidden Ability (reference):** Sniper  
+**Role:** Physical attacker
+
+Sniper can raise the payoff of critical hits, but its usefulness depends on access to high-crit moves and the exact critical-hit mechanics. Swarm is more straightforward for Bug STAB at low HP.
+
+**Ability assessment:** undefined
+
+### Caterpie
+
+**Standard ability rating:** D regular / D shiny  
+**Hidden Ability rating:** D regular / D shiny  
+**Type:** Bug  
+**Base stats:** 45 / 30 / 35 / 20 / 20 / 45 — **195 BST**  
+**Standard ability pool (reference):** Shield Dust  
+**Hidden Ability (reference):** Run Away  
+**Role:** Early route bug
+
+Run Away does not help in battle; the shiny boost does not fix its very low stats.
+
+**Ability assessment:** undefined
+
+### Metapod
+
+**Standard ability rating:** D regular / D shiny  
+**Hidden Ability rating:** D regular / D shiny  
+**Type:** Bug  
+**Base stats:** 50 / 20 / 55 / 25 / 25 / 30 — **205 BST**  
+**Standard ability pool (reference):** Shed Skin  
+**Hidden Ability (reference):** Run Away  
+**Role:** Defensive cocoon stage
+
+Run Away has no meaningful battle payoff. This stage should be evolved rather than invested in.
+
+**Ability assessment:** undefined
+
+### Butterfree
+
+**Standard ability rating:** C regular / C shiny  
+**Hidden Ability rating:** C regular / C shiny  
+**Type:** Bug / Flying  
+**Base stats:** 60 / 45 / 50 / 80 / 80 / 70 — **385 BST**  
+**Standard ability pool (reference):** Compound Eyes  
+**Hidden Ability (reference):** Tinted Lens  
+**Role:** Status support / special coverage
+
+Compound Eyes supports accuracy-sensitive status moves, which is its clearest team role. Tinted Lens improves resisted damaging moves, but Bug and Flying are Physical while Butterfree has only 45 Attack. It still does not deserve a shiny tier bump.
+
+**Ability assessment:** undefined
+
+## Individual Mega analyses
+
+### Mega Slowbro
+
+**Mega ability:** Shell Armor  
+**Rating:** A−* regular / A* shiny  
+**Type:** Water / Psychic  
+**Base stats:** 95 / 75 / 180 / 130 / 80 / 30 — **590 BST**  
+**Role:** Physical wall / bulky special attacker
+
+180 Defense and 130 Special Attack make it a serious defensive Mega; both STAB types are Special. Shell Armor prevents critical hits. HA does not apply once Mega Evolved because the Mega ability replaces the base ability.
 
 ### Mega Raichu X
 
-**Regular: B* | Shiny: B+***  
-**Pokémon Champions Mega ability:** Electric Surge  
+**Mega ability:** Electric Surge  
+**Rating:** B* regular / B+* shiny  
 **Type:** Electric  
 **Base stats:** 60 / 135 / 95 / 90 / 95 / 110 — **585 BST**  
 **Role:** Electric Terrain support / mixed attacker
 
-Electric Surge sets Electric Terrain, potentially strengthening Electric attacks and supporting a dedicated Electric team. It gains excellent bulk and retains 110 Speed.
-
-**Assessment:** The 135 Attack is mismatched with Electric STAB, which is Special; its Electric attacks still use only 90 Special Attack. Better as a terrain-support Mega than as the direct-damage Raichu form. Terrain's exact Tail Crew effect needs testing.
+Electric Surge creates terrain support, but Electric STAB is Special and only uses 90 Special Attack. The 135 Attack is for coverage. HA does not apply once Mega Evolved.
 
 ### Mega Raichu Y
 
-**Regular: A−* | Shiny: A***  
-**Pokémon Champions Mega ability:** No Guard  
+**Mega ability:** No Guard  
+**Rating:** A−* regular / A* shiny  
 **Type:** Electric  
 **Base stats:** 60 / 100 / 55 / 160 / 80 / 130 — **585 BST**  
 **Role:** Fast special Electric sweeper
 
-160 Special Attack is perfectly aligned with Electric STAB, and 130 Speed is excellent. No Guard makes moves used by or against it unable to miss, giving it reliable access to inaccurate coverage.
-
-**Assessment:** The preferred direct-offense Raichu Mega under the old split. Its 55 Defense is a major weakness, and No Guard also makes incoming attacks more reliable.
-
-### Squirtle
-
-**Regular: C+ | Shiny: B−**  
-**Type:** Water  
-**Base stats:** 44 / 48 / 65 / 50 / 64 / 43 — **314 BST**  
-**Role:** Defensive early-game Water
-
-Balanced defenses are useful early, while Water STAB is Special and uses 50 Special Attack. Low Speed and middling offenses make it a progression Pokémon rather than a game-wide standout.
-
-**Assessment:** A solid starter stage, but the value is in evolving it.
-
-### Wartortle
-
-**Regular: C+ | Shiny: B−**  
-**Type:** Water  
-**Base stats:** 59 / 63 / 80 / 65 / 80 / 58 — **405 BST**  
-**Role:** Bulky middle-stage Water
-
-80 Defense and 80 Special Defense give it good middle-stage bulk, and Water uses its 65 Special Attack. It is slower and less threatening than many fully evolved alternatives.
-
-**Assessment:** Comfortable during progression, but its final evolution is a much better long-term investment.
-
-### Blastoise
-
-**Regular: B | Shiny: B+**  
-**Type:** Water  
-**Base stats:** 79 / 83 / 100 / 85 / 105 / 78 — **530 BST**  
-**Role:** Bulky special Water attacker
-
-530 BST with 100/105 defenses and usable 85 Special Attack. Water STAB matches Special Attack well. It is a dependable generalist.
-
-**Assessment:** Reliable but not especially fast or offensively explosive compared with stronger late-game attackers.
+160 Special Attack and 130 Speed align perfectly with Electric STAB. No Guard improves reliability but also lets opposing attacks hit it. HA does not apply once Mega Evolved.
 
 ### Mega Blastoise
 
-**Regular: A−* | Shiny: A***  
-**Pokémon Champions Mega ability:** Mega Launcher  
+**Mega ability:** Mega Launcher  
+**Rating:** A−* regular / A* shiny  
 **Type:** Water  
 **Base stats:** 79 / 103 / 120 / 135 / 115 / 78 — **630 BST**  
-**Role:** Bulky Mega special attacker / pulse specialist
+**Role:** Bulky special attacker / pulse specialist
 
-135 Special Attack is excellent and Water is Special, so its STAB uses the correct offensive stat. 120 Defense and 115 Special Defense provide substantial bulk. Mega Launcher boosts qualifying pulse moves by 50%, including Water Pulse and Dark Pulse.
-
-**Assessment:** A strong, well-rounded Mega whose stats and ability fit the old split. It is a bulky attacker rather than a fast sweeper. The rating depends on Tail Crew having useful pulse-move access.
-
-### Psyduck
-
-**Regular: C+ | Shiny: B−**  
-**Type:** Water  
-**Base stats:** 50 / 52 / 48 / 65 / 50 / 55 — **320 BST**  
-**Role:** Early special Water attacker
-
-65 Special Attack is respectable at this stage and Water STAB is Special. Its Speed and defenses are modest.
-
-**Assessment:** Useful early, but it is mainly a stepping stone to Golduck.
-
-### Golduck
-
-**Regular: B− | Shiny: B**  
-**Type:** Water  
-**Base stats:** 80 / 82 / 78 / 95 / 80 / 85 — **500 BST**  
-**Role:** Special Water attacker
-
-95 Special Attack and 85 Speed provide a balanced offensive profile. Water STAB fits its better attacking stat.
-
-**Assessment:** A solid general-purpose attacker, but it lacks an exceptional stat, secondary typing, or standout ability.
-
-### Spearow
-
-**Regular: C | Shiny: C+**  
-**Type:** Normal / Flying  
-**Base stats:** 40 / 60 / 30 / 31 / 31 / 70 — **262 BST**  
-**Role:** Early fast physical flier
-
-Both Normal and Flying are Physical, so its 60 Attack works for both STAB types. Its 30/31 defenses are extremely poor.
-
-**Assessment:** A temporary early route attacker that needs to win with Speed and damage before it takes a hit.
-
-### Fearow
-
-**Regular: B− | Shiny: B**  
-**Type:** Normal / Flying  
-**Base stats:** 65 / 90 / 65 / 61 / 61 / 100 — **442 BST**  
-**Role:** Fast physical flier
-
-90 Attack and 100 Speed pair well with Physical Normal/Flying STAB. Its bulk is average and 442 BST is modest in a full-game comparison.
-
-**Assessment:** A useful midgame physical flier, but not a top-end long-term option.
-
-### Pidgey
-
-**Regular: D | Shiny: D+**  
-**Type:** Normal / Flying  
-**Base stats:** 40 / 45 / 40 / 35 / 35 / 56 — **251 BST**  
-**Role:** Early physical flier
-
-Both STAB types are Physical, but its 45 Attack and 56 Speed are low even for an early attacker.
-
-**Assessment:** Temporary route Pokémon; evolve it if you want to keep the line.
-
-### Pidgeotto
-
-**Regular: C− | Shiny: C**  
-**Type:** Normal / Flying  
-**Base stats:** 63 / 60 / 55 / 50 / 50 / 71 — **349 BST**  
-**Role:** Middle-stage physical flier
-
-Its Attack and Speed improve but remain modest. Normal/Flying STAB uses Attack; its Special Attack is mostly wasted for STAB under the old split.
-
-**Assessment:** A bridge to Pidgeot, not a long-term investment.
-
-### Pidgeot
-
-**Regular: C+ | Shiny: B−**  
-**Type:** Normal / Flying  
-**Base stats:** 83 / 80 / 75 / 70 / 70 / 91 — **469 BST**  
-**Role:** Balanced physical flier
-
-Reasonable all-around stats and 91 Speed, but both STAB types are Physical and it only has 80 Attack.
-
-**Assessment:** A usable generalist, but several stronger Flying options should outperform it later.
+135 Special Attack fits Water STAB and Mega Launcher boosts qualifying pulse moves. Its bulk is excellent, but 78 Speed keeps it from sweeping naturally. HA does not apply once Mega Evolved.
 
 ### Mega Pidgeot
 
-**Regular: C+* | Shiny: B−***  
-**Pokémon Champions Mega ability:** No Guard  
+**Mega ability:** No Guard  
+**Rating:** C+* regular / C+* shiny  
 **Type:** Normal / Flying  
 **Base stats:** 83 / 80 / 80 / 135 / 80 / 121 — **579 BST**  
-**Role:** No Guard flier with old-split STAB mismatch
+**Role:** Fast Mega with old-split STAB mismatch
 
-135 Special Attack and 121 Speed look excellent, but Normal and Flying are Physical in this meta, so its STAB attacks still use only 80 Attack. No Guard can make powerful inaccurate moves such as Hurricane reliable, but Hurricane would still use Attack under the old type-based split.
-
-**Assessment:** A striking example of why BST is not enough. It is fast and has useful non-STAB Special coverage potential, but its strongest stats do not line up with its STAB types.
-
-### Rattata
-
-**Regular: C | Shiny: C+**  
-**Type:** Normal  
-**Base stats:** 30 / 56 / 35 / 25 / 35 / 72 — **253 BST**  
-**Role:** Early physical cleaner
-
-Normal is Physical, and 72 Speed is useful early. Its 56 Attack, 30 HP, and low defenses make it frail.
-
-**Assessment:** A temporary early-game attacker; little reason to invest long-term unless a strong ability/item strategy is verified.
-
-### Raticate
-
-**Regular: C+ | Shiny: B−**  
-**Type:** Normal  
-**Base stats:** 55 / 81 / 60 / 50 / 70 / 97 — **413 BST**  
-**Role:** Fast physical cleaner
-
-97 Speed and 81 Attack give it a clear physical role. Normal STAB uses its better attacking stat.
-
-**Assessment:** A usable niche attacker, but frail compared with stronger late-game options. Guts/Flame Orb or Hustle-style setups should not be assumed until Tail Crew support is confirmed.
-
-### Weedle
-
-**Regular: D | Shiny: D**  
-**Type:** Bug / Poison  
-**Base stats:** 40 / 35 / 30 / 20 / 20 / 50 — **195 BST**  
-**Role:** Early route bug
-
-Both STAB types are Physical, but 35 Attack and 195 BST are extremely low.
-
-**Assessment:** A temporary stage, not a battle investment.
-
-### Kakuna
-
-**Regular: D | Shiny: D**  
-**Type:** Bug / Poison  
-**Base stats:** 45 / 25 / 50 / 25 / 25 / 35 — **205 BST**  
-**Role:** Defensive cocoon stage
-
-50 Defense is not enough to compensate for 25 Attack, 35 Speed, and 205 BST.
-
-**Assessment:** Evolve it; it is not intended to be a standalone battler.
-
-### Beedrill
-
-**Regular: C | Shiny: C+**  
-**Type:** Bug / Poison  
-**Base stats:** 65 / 80 / 40 / 45 / 80 / 75 — **385 BST**  
-**Role:** Physical attacker
-
-Bug and Poison are both Physical, so 80 Attack supports both STAB types. However, 40 Defense, 75 Speed, and 385 BST make regular Beedrill underwhelming.
-
-**Assessment:** Regular Beedrill is a low-priority investment; its Mega is the significant payoff.
+135 Special Attack and 121 Speed are impressive, but Normal and Flying are Physical in this meta, so its STAB attacks still use 80 Attack. No Guard can make Hurricane accurate, but it remains Physical under the old split. HA does not apply after Mega Evolution.
 
 ### Mega Beedrill
 
-**Regular: A−* | Shiny: A***  
-**Pokémon Champions Mega ability:** Adaptability  
+**Mega ability:** Adaptability  
+**Rating:** A−* regular / A* shiny  
 **Type:** Bug / Poison  
 **Base stats:** 65 / 150 / 40 / 15 / 80 / 145 — **495 BST**  
 **Role:** Very fast physical Mega breaker
 
-150 Attack and 145 Speed are an excellent offensive profile; Bug and Poison are both Physical and both use its huge Attack. Adaptability further powers its STAB attacks.
+150 Attack and 145 Speed align well with both Physical STAB types, and Adaptability boosts those STAB attacks. Its 40 Defense is dangerous. HA does not apply after Mega Evolution.
 
-**Assessment:** One of the cleanest fits for the old-split meta among these Mega forms. It is extremely frail physically, so it must exploit its Speed and offensive pressure.
+## Mega forms included
 
-### Caterpie
+Tail Crew's Mega guide lists the following Mega forms for these owned lines, and each has a documented Pokémon Champions Mega ability: Mega Slowbro (Shell Armor), Mega Raichu X (Electric Surge), Mega Raichu Y (No Guard), Mega Blastoise (Mega Launcher), Mega Pidgeot (No Guard), and Mega Beedrill (Adaptability). They are all rated separately above. Do not merge alternate forms such as Raichu X/Y.
 
-**Regular: D | Shiny: D**  
-**Type:** Bug  
-**Base stats:** 45 / 30 / 35 / 20 / 20 / 45 — **195 BST**  
-**Role:** Early route bug
+## Ability confidence and next verification
 
-Very low stats and no useful offensive profile.
+- The standard and Hidden Ability names above are conventional species ability slots used as the working reference. The game's exact displayed slots must override this reference if different.
+- Tail Crew has been observed to omit some later-added ordinary ability slots (for example, Tangled Feet on Pidgey and Anger Point on Mankey) while providing Hidden Abilities.
+- Pikachu's Hidden Ability Lightning Rod was directly observed with a modern-style effect description: Electric moves are drawn to the Pokémon, deal no damage, and boost its Special Attack.
+- Other Hidden Ability effects and exact roll/access rules should be confirmed in Tail Crew before treating their grades as final.
+- The grade difference is conservative when an ability is matchup-dependent, weather-dependent, or depends on move access that has not been verified.
 
-**Assessment:** Temporary stage on the way to Butterfree.
+## Mega access and battle-mode limitation
 
-### Metapod
+Tail Crew's Mega guide says Mega Evolution unlocks after all eight Kanto Gym Badges. A Key Stone costs 50,000 coins and each species' Mega Stone costs 300,000 coins at a Poké Mart. Mega Evolution works once per battle in turn-based wild, trainer/story and ranked PvP battles, but not in open-world real-time fights or server-run boss battles. Check the current official guide before relying on these details after updates.
 
-**Regular: D | Shiny: D**  
-**Type:** Bug  
-**Base stats:** 50 / 20 / 55 / 25 / 25 / 30 — **205 BST**  
-**Role:** Defensive cocoon stage
+## Team-building note
 
-55 Defense does not compensate for 20 Attack, 30 Speed, and very low overall stats.
-
-**Assessment:** Evolve it; it is not a useful standalone battler.
-
-### Butterfree
-
-**Regular: C | Shiny: C**  
-**Type:** Bug / Flying  
-**Base stats:** 60 / 45 / 50 / 80 / 80 / 70 — **385 BST**  
-**Role:** Status support / special coverage
-
-Compound Eyes can make accuracy-sensitive status support attractive if its effect works in Tail Crew. However, Bug and Flying are Physical, while Butterfree's 80 Special Attack is its best attacking stat.
-
-**Assessment:** Its shiny +10% bonus improves every stat, but it does not fix the STAB/category mismatch or make Butterfree a top-tier game-wide attacker. Keep it for a possible status niche, not raw damage.
-
-
-## Mega inclusion policy and scope
-
-Tail Crew's current Mega guide lists six Mega forms for the player's owned evolutionary lines, and all six have a documented Pokémon Champions Mega ability:
-
-| Mega form | Champions ability | Why it is evaluated separately |
-|---|---|---|
-| Mega Slowbro | Shell Armor | Extreme physical bulk plus Special Water/Psychic STAB |
-| Mega Raichu X | Electric Surge | High Attack but Electric STAB is Special; terrain utility matters |
-| Mega Raichu Y | No Guard | 160 Special Attack and 130 Speed fit Electric STAB |
-| Mega Blastoise | Mega Launcher | 135 Special Attack, bulk, and pulse-move synergy |
-| Mega Pidgeot | No Guard | 135 Special Attack conflicts with old-split Normal/Flying STAB |
-| Mega Beedrill | Adaptability | 150 Attack and 145 Speed align perfectly with Physical Bug/Poison STAB |
-
-There are no Mega forms for the other owned lines at the time of this update. If a new Mega or Champions ability is announced later, add it as a new individual entry rather than merging it into the base Pokémon.
-
-## Mega availability and battle-mode limitation
-
-Tail Crew's official guide says Mega Evolution unlocks after all eight Kanto Gym Badges. A Key Stone costs 50,000 coins and the species' Mega Stone costs 300,000 coins at a Poké Mart. Mega Evolution can be used once per battle in turn-based wild, trainer/story and ranked PvP battles, but **not** in open-world real-time fights or server-run boss battles. This substantially limits where Mega-specific grades apply.
-
-## How to use these ratings
-
-The grades describe each species on its own across the wider game. For team building, consider role coverage and avoid stacking too many Pokémon with the same defensive weaknesses or offensive function. Do not lower a Pokémon's game-wide rating just because the player's current collection already has another Pokémon of its type.
-
-Do not release or discard a Pokémon solely because it has a D or C grade: early-stage Pokémon can still matter for evolution, collection progress, event requirements, or specific matchups.
-
-## What may change the grades
-
-- Confirmed Tail Crew learnsets and TM compatibility, especially high-power STAB and useful coverage.
-- Direct tests of whether every modern move follows the old type-based physical/special split.
-- Actual in-game ability options and effects; availability and effect generation may differ.
-- Confirmed held-item availability and synergies.
-- Whether Mega forms and their Champions abilities function as expected in Tail Crew.
-- How shiny +10% stats are rounded and whether the bonus persists through Mega Evolution.
-- More information about gym leaders, bosses, rival teams and later PvE content.
+These grades describe game-wide individual viability. For team building, combine roles, resistances, and coverage rather than selecting only the highest letter grade. A lower-rated early stage can still be useful while evolving, for collection progress, or in a niche matchup.
 
 ## Sources and assumptions
 
-- [Tail Crew Mega Evolution guide](https://tailcrew.com/articles/mega-evolution-guide) — current list of 64 Mega forms, Mega ability/stat transformation rules, unlock requirements and battle-mode limitations.
-- [Pokémon Champions Mega abilities](https://www.serebii.net/pokemonchampions/megaabilities.shtml) — reference for Champions Mega ability assignments.
-- [Mega Raichu X stats and ability](https://pokedaily.net/champions/pokemon/mega-raichu-x/) and [Mega Raichu Y stats and ability](https://pokedaily.net/champions/pokemon/mega-raichu-y/) — individual reference spreads.
-- [Mega Blastoise stats and Mega Launcher](https://www.championsdex.app/pokemon/mega-blastoise?format=Singles) — individual reference spread and ability.
-- [Pokémon base stats, Generations II–V](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_base_stats_%28Generation_III%29) — reference for older base stats.
-- [Generation III type-based move categories](https://bulbapedia.bulbagarden.net/wiki/Kind) — Physical/Special type mapping.
-- Tail Crew-specific observations and unresolved hypotheses are recorded in the adjacent [Tail Crew research notes](README.md).
+- [Tail Crew type matchups and old type-based damage categories](https://tailcrew.com/articles/type-matchups) — confirms the old type-based Physical/Special model and the relevant types.
+- [Tail Crew held items explained](https://tailcrew.com/articles/held-items-explained) — confirms Light Ball doubles both Pikachu's Attack and Special Attack.
+- [Tail Crew Mega Evolution guide](https://tailcrew.com/articles/mega-evolution-guide) — lists Mega forms and Mega rules.
+- [Pokémon Champions Mega abilities](https://www.serebii.net/pokemonchampions/megaabilities.shtml) — reference for Mega ability assignments.
+- [Pokémon base stats, Generations II–V](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_base_stats_%28Generation_III%29) — reference for old base stat spreads.
+- Hidden Ability names are listed as conventional reference data and are not all verified in Tail Crew's own UI.
+- Tail Crew-specific player observations and unresolved hypotheses are recorded in [README.md](README.md).
