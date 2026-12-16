@@ -256,3 +256,40 @@ See [Roster Viability.md](Roster%20Viability.md) for Smogon-style role analyses,
 - Include a Mega in the viability guide when it has a documented Pokémon Champions Mega ability; do not invent an ability for forms without one.
 - Tier conservatively. Tail Crew's +10% shiny stat bonus does **not** automatically increase a grade; raise it only when the extra stats materially improve the Pokémon's role or thresholds. Butterfree is the reference caution: C regular / C shiny because the boost does not repair its old-split STAB mismatch.
 - Keep conditional availability and unverified Tail Crew Mega implementation clearly marked.
+
+## Shiny acquisition and identification (official guide checked December 15, 2026)
+
+The current Tail Crew shiny guides (last updated December 15, 2026) clarify the following. These newer guides supersede older November 17 copy that still claimed catch chains multiplied shiny odds and used different base rates.
+
+### Wild shiny odds and visibility
+- Each wild Pokémon rolls for shiny **when it spawns**.
+- Odds depend on its catch-rate rarity tier: Common (catch rate 190+) 1/4,096; Easy (120–189) 1/5,120; Medium (75–119) 1/6,144; Hard (45–74) 1/8,192; Very Hard (25–44) 1/12,288; Rarest (under 25) 1/16,384.
+- The species' Pokédex entry displays its own shiny odds.
+- Wild shinies are supposed to **glow gold in the overworld**. Rare Pokémon glow violet instead.
+- On first coming within roughly 22 metres of a shiny, the player should get a directional alert. The alert is once per shiny.
+- **Player-reported discrepancy:** the player caught a Shiny Hunt event Mankey that did not visibly appear shiny in the overworld. Official guides say wild shinies should glow gold and trigger an alert, so this may have been a visual/event-specific bug; the cause is unknown. The catch's shiny status was confirmed after capture.
+
+### Current shiny odds boosts
+- The server-wide **Shiny Boost event** increases shiny odds.
+- Silver Shiny Lure: ×2 for 1 hour.
+- Gold Shiny Lure: ×3 for 30 minutes.
+- Golden Hook: at fishing level 7, hooked Pokémon have ×2 shiny odds.
+- Boosts multiply but the total is capped at **×3**. A Gold Lure during a Shiny Boost event does not stack to ×6.
+- **Catch chains no longer increase shiny odds** according to the current December 15 guide. This corrects the older November 17 article, which still claimed that chains gave ×2/×3/×4 boosts. Chains continue to count for missions and the Chain Master medal, but not shiny odds.
+
+### Guaranteed / alternate shiny routes
+- **Shiny Hunt:** once per day in each open region, a guaranteed shiny appears on a random route for the whole server, at a random time in the 11:00–01:00 UTC window. Players are told which Pokémon and route; there is a 15-minute window, and the first player to knock it out and catch it wins. The older guide used a fixed 15:00 UTC time; current guide says random time in this window.
+- **Lake of Rage Gyarados:** the red Gyarados is always shiny; one catch attempt.
+- **Day Care eggs:** 1/8,192 shiny odds.
+- **Shiny shards:** separate gold family-specific shards fill a shiny shard bar and unlock that family's shiny form. Shiny shards can come from guild missions, guild chest, guild boss (1/50 chance per shard; 1/20 for top 10% guild-boss damage), ranked season rewards, events and the player market. A full shiny bar unlocks the shiny without needing the regular form first.
+- **Boss Island:** rare shiny boss forms can also appear.
+
+### Important correction to previous notes
+- Do not repeat the old 1/512 base rate or the old claim that catch chains improve shiny odds. Use the December 15, 2026 shiny-odds guide as the current source.
+- The official shiny guides say the gold glow and directional alert should identify a wild shiny before catching it. The Shiny Hunt Mankey not showing a visible shiny effect remains an unresolved player-observed exception.
+
+Official references:
+- [Current shiny odds (updated Dec 15, 2026)](https://tailcrew.com/articles/shiny-odds-explained)
+- [Shiny hunting tips (updated Dec 15, 2026)](https://tailcrew.com/articles/shiny-hunting-tips)
+- [Shards explained (updated Dec 14, 2026)](https://tailcrew.com/articles/shards-explained)
+- [Older shiny guide (updated Nov 17, 2026; superseded on odds/chains)](https://tailcrew.com/articles/how-to-get-shiny-pokemon)
