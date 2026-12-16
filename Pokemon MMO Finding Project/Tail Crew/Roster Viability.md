@@ -48,11 +48,14 @@ A shiny grade does **not** automatically rise. A flat +10% stat increase may imp
 | **Raichu** | Lightning Rod | **B−** | **B** |
 | **Blastoise** | Torrent | **B** | **B+** |
 | **Golduck** | Swift Swim* | **C+** | **B−** |
+| **Golem** | Rock Head* | **C+** | **B−** |
 | **Fearow** | Sniper* | **C** | **C+** |
 | **Pidgeot** | Keen Eye* | **D+** | **D+** |
 | **Raticate** | Hustle* | **C** | **C+** |
 | **Beedrill** | Sniper* | **D** | **D+** |
 | **Butterfree** | Compound Eyes* | **E** | **E** |
+| **Crobat** | Infiltrator* | **B−** | **B** |
+| **Parasect** | Effect Spore* | **D+** | **C−** |
 
 * Best-ability choice is provisional where Tail Crew's exact ability slots, availability, or effect have not been fully verified. See each entry and the ability-confidence section.
 
@@ -218,6 +221,42 @@ Both Bug and Poison are Physical under the old split, so Beedrill's 80 Attack po
 **Role:** Limited accuracy-sensitive support
 
 Butterfree's central problem is its old-split STAB mismatch: Bug and Flying are Physical, but it has only 45 Attack. Its 80 Special Attack does not power those STAB types. Compound Eyes may help accuracy-sensitive support moves, so it is not automatically unusable, but its low BST, poor physical damage and mediocre Speed leave it with little long-term value. The shiny +10% boost does not repair the mismatch, so its grade stays E.
+
+### Crobat
+
+**Best ability:** Infiltrator*  
+**Rating:** B− regular / B shiny  
+**Type:** Poison / Flying  
+**Generation III base stats:** 85 / 90 / 80 / 70 / 80 / 130 — **535 BST**  
+**Role:** Extremely fast physical attacker / utility
+
+Both Poison and Flying are Physical under the old split, so Crobat's 90 Attack powers both STAB types. Its standout is 130 Speed, supported by solid 85 HP and 80 / 80 defenses. The main limitation is that 90 Attack is good rather than exceptional, so Crobat is better described as a fast, dependable attacker than a raw damage monster.
+
+Infiltrator is the Generation V Hidden Ability candidate and can bypass opposing screens and substitutes; its value depends on how often Tail Crew PvE opponents actually use those effects. Inner Focus is the Generation III regular ability and offers a more straightforward anti-flinch benefit. The best-ability choice and actual Tail Crew access remain provisional. The shiny boost strengthens Crobat's Attack, Speed and bulk, making an already well-rounded line more dependable.
+
+### Golem
+
+**Best ability:** Rock Head*  
+**Rating:** C+ regular / B− shiny  
+**Type:** Rock / Ground  
+**Generation III base stats:** 80 / 110 / 130 / 55 / 65 / 45 — **485 BST**  
+**Role:** Bulky physical attacker
+
+Rock and Ground are both Physical under the old split, so Golem's 110 Attack powers both STAB types. Its 130 Defense gives it a strong physical walling profile, and Ground typing provides an Electric immunity. The major drawbacks are 45 Speed, only 65 Special Defense, and severe 4× weaknesses to Water and Grass. It can hit hard and absorb physical attacks, but it is vulnerable to the special attacks that exploit its typing.
+
+Rock Head is the strongest candidate if Tail Crew retains Golem's Generation III access to Double-Edge: it removes that move's recoil and makes a high-power Physical Normal attack safer to use. That move/ability interaction has not yet been confirmed in Tail Crew. Sturdy is the other Generation III regular ability, while Sand Veil is the Generation V Hidden Ability; their actual availability and effects should be checked in the in-game Summary. The shiny bonus improves Attack and both defensive stats, but does not fix Golem's low Speed or 4× weaknesses.
+
+### Parasect
+
+**Best ability:** Effect Spore*  
+**Rating:** D+ regular / C− shiny  
+**Type:** Bug / Grass  
+**Generation III base stats:** 60 / 95 / 80 / 60 / 80 / 30 — **405 BST**  
+**Role:** Slow physical attacker / sleep support
+
+Parasect's 95 Attack gives it a solid Bug-side physical stat, but Grass is Special under the old split and therefore uses only its 60 Special Attack. Its 30 Speed is a serious liability, and its 405 BST leaves it well behind stronger attackers. Its main potential saving grace is utility: the Generation III learnset gives Parasect Spore, a 100%-accurate sleep move, as well as Aromatherapy. If Tail Crew retains Spore and allows it to affect the relevant PvE targets, Parasect can contribute useful control even when its damage is limited.
+
+Effect Spore is its Generation III regular ability candidate and can punish contact attacks with status, although that effect is inherently chance-based. Damp is its Generation V Hidden Ability alternative and may be more useful in encounters where Explosion or Self-Destruct is a threat. Tail Crew's actual ability availability, status rules and Parasect learnset should be verified before treating either choice as settled. The shiny bonus improves its Attack and bulk, but 30 Speed remains a major problem.
 
 ## Individual Mega analyses
 
