@@ -38,6 +38,9 @@ A shiny grade does **not** automatically rise. The +10% stat bonus does not fix 
 | Pokémon | Standard | Shiny std. | Hidden Ability | Shiny HA |
 |---|:---:|:---:|:---:|:---:|
 | **Mankey** | **C+** | **B−** | **C+** | **B−** |
+| **Nidoran♀** | **D** | **D** | **D+** | **D+** |
+| **Nidorina** | **C−** | **C** | **C** | **C+** |
+| **Nidoqueen** | **B** | **B+** | **A−** | **A** |
 | **Primeape** | **B−** | **B** | **B** | **B+** |
 | **Slowpoke** | **C+** | **B−** | **B−** | **B** |
 | **Slowbro** | **B+** | **A−** | **A−** | **A** |
@@ -95,6 +98,52 @@ Stat order is **HP / Attack / Defense / Sp. Atk / Sp. Def / Speed**. Ordinary sp
 Defiant is conditional on the opponent lowering a stat. It can swing a matchup, but ordinary progression fights may not trigger it often. Vital Spirit's sleep immunity is more consistent utility.
 
 **Ability assessment:** undefined
+
+### Nidoran♀
+
+**Standard ability rating:** D regular / D shiny  
+**Hidden Ability rating:** D+ regular / D+ shiny  
+**Type:** Poison  
+**Base stats:** 55 / 47 / 52 / 40 / 40 / 41 — **275 BST**  
+**Standard ability pool (reference):** Poison Point / Rivalry  
+**Hidden Ability (reference):** Hustle  
+**Role:** Early physical Poison attacker
+
+Poison is Physical under Tail Crew's observed old type-based split, so Nidoran♀ uses its 47 Attack for STAB. That is a better category match than some early Pokémon, but 275 BST and 41 Speed are low for long-term progression.
+
+**Ability assessment:** Hustle raises Attack substantially but reduces accuracy, which is a meaningful damage trade-off even at this stage. However, its low base Attack and overall stats keep the line's first stage weak. Shiny +10% does not move it into a strong game-wide tier.
+
+### Nidorina
+
+**Standard ability rating:** C− regular / C shiny  
+**Hidden Ability rating:** C regular / C+ shiny  
+**Type:** Poison  
+**Base stats:** 70 / 62 / 67 / 55 / 55 / 56 — **365 BST**  
+**Standard ability pool (reference):** Poison Point / Rivalry  
+**Hidden Ability (reference):** Hustle  
+**Role:** Middle-stage physical Poison attacker
+
+Nidorina's 62 Attack is still modest, but Poison STAB is Physical and uses that stat. Its HP and defenses are serviceable for a middle stage, while 56 Speed is unremarkable.
+
+**Ability assessment:** Hustle gives Nidorina a much more noticeable damage increase than it gives Nidoran♀, but the accuracy penalty is significant and its overall stats remain middle-stage. The shiny boost helps its Attack and bulk, but Nidorina is mainly a bridge to Nidoqueen.
+
+### Nidoqueen
+
+**Standard ability rating:** B regular / B+ shiny  
+**Hidden Ability rating:** A− regular / A shiny  
+**Type:** Poison / Ground  
+**Base stats:** 90 / 92 / 87 / 75 / 85 / 76 — **505 BST**  
+**Standard ability pool (reference):** Poison Point / Rivalry  
+**Hidden Ability (reference):** Sheer Force  
+**Role:** Bulky physical dual-STAB attacker / Sheer Force coverage breaker
+
+Nidoqueen is a substantial improvement over its pre-evolutions. Its 90 HP, 87 Defense and 85 Special Defense give it useful mixed bulk, while 92 Attack powers both of its STAB types under the old split: Poison and Ground are both Physical. It also has an Electric immunity from its Ground typing.
+
+**Ability assessment:** Standard abilities are matchup-dependent: Poison Point can punish contact attackers, while Rivalry can increase or reduce damage depending on the opponent's gender. Sheer Force is the standout Hidden Ability because it boosts damaging moves with secondary effects by 30% while removing those effects. This can create strong options from moves such as Sludge Bomb / Poison Jab or coverage moves such as Earth Power, provided Tail Crew makes those moves available and implements Sheer Force normally.
+
+**Why the shiny is worthwhile:** +10% raises its already-usable 92 Attack, both defenses and HP, making it a more durable attacker. Its shiny Hidden Ability version is particularly attractive because it combines improved stats with Sheer Force's damage boost.
+
+**Caveats:** 76 Speed is only moderate, and 75 Special Attack means special coverage moves do not hit as hard as its Physical STAB. The Sheer Force grade is provisional until the in-game move pool and effect are tested.
 
 ### Primeape
 
