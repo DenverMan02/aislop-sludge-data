@@ -9,7 +9,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 
 ## Current caught Pokémon
 
-**11 Pokémon caught.**
+**12 Pokémon caught.**
 
 | Pokémon | Current level / notes |
 |---|---|
@@ -360,7 +360,7 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 - **Player-observed:** Nidoran♀ was caught after using the dialogue-gate bypass to reach an early route.
 - The player reports the Nidoran line's base wild shiny odds as **1 in 4,096**.
 - Add the female line as three individual roster entries: Nidoran♀, Nidorina, and Nidoqueen. Keep all three separate in the viability guide and use four grades per species (standard regular, standard shiny, Hidden Ability regular, Hidden Ability shiny).
-- Reference stats (HP / Atk / Def / SpA / SpD / Spe): Nidoran♀ 55/47/52/40/40/41 (275 BST); Nidorina 70/62/67/55/55/56 (365 BST); Nidoqueen 90/92/87/75/85/76 (505 BST).
+- Reference stats (HP / Atk / Def / SpA / SpD / Spe): Nidoran♀ 55/47/52/40/40/41 (275 BST); Nidorina 70/62/67/55/55/56 (365 BST); Nidoqueen's **pre-Gen-VI** stats are 90/82/87/75/85/76 (495 BST). Nidoqueen's Attack was later raised from 82 to 92.
 - Reference abilities: Nidoran♀ and Nidorina — Poison Point / Rivalry, Hidden Ability Hustle. Nidoqueen — Poison Point / Rivalry, Hidden Ability Sheer Force. Verify the exact ability list in Tail Crew's Summary before treating all slots as confirmed.
-- Nidoqueen's Poison and Ground STAB types are both Physical under the current working old-split model, so both use its 92 Attack. Sheer Force may be a valuable Hidden Ability because it boosts eligible attacks with secondary effects, but its exact move compatibility and effect in Tail Crew are untested.
+- Nidoqueen's Poison and Ground STAB types are both Physical under the current working old-split model, so both use its pre-Gen-VI 82 Attack. Sheer Force may be a valuable Hidden Ability because it boosts eligible attacks with secondary effects, but its exact move compatibility and effect in Tail Crew are untested.
 - **Mega check:** The current Tail Crew Mega guide lists 64 forms and does not include Nidoqueen; the current Pokémon Champions Mega ability list also has no Mega Nidoqueen entry. Therefore do not create a Mega Nidoqueen viability entry unless a later update adds a documented Champions Mega ability.
