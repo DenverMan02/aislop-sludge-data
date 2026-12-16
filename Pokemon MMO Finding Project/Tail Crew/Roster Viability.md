@@ -207,7 +207,7 @@ Normal STAB is Physical, matching Raticate's 81 Attack, and 97 Speed is a useful
 **Generation III base stats:** 65 / 80 / 40 / 45 / 80 / 75 — **385 BST**  
 **Role:** Frail physical attacker
 
-Both Bug and Poison are Physical under the old split, so Beedrill's 90 Attack powers its STAB. Its 40 Defense, 75 Speed and 395 BST make it very fragile and underpowered next to stronger terminal evolutions. Sniper is only a major benefit when high-critical-hit moves are available and reliable. The shiny boost improves its Attack and Speed but does not remove its defensive weakness. Mega Beedrill is a separate and much stronger case.
+Both Bug and Poison are Physical under the old split, so Beedrill's 80 Attack powers its STAB. Its 40 Defense, 75 Speed and 385 BST make it very fragile and underpowered next to stronger terminal evolutions. Sniper is only a major benefit when high-critical-hit moves are available and reliable. The shiny boost improves its Attack and Speed but does not remove its defensive weakness. Mega Beedrill is a separate and much stronger case.
 
 ### Butterfree
 
