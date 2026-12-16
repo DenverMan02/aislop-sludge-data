@@ -1,4 +1,4 @@
-# Tail Crew
+÷# Tail Crew
 
 **Game:** [Tail Crew](https://tailcrew.com/)  
 **Tracking started:** December 15, 2026  
