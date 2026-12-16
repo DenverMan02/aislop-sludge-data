@@ -4,7 +4,7 @@
 **Scope:** Every Pokémon in the currently owned evolutionary lines, plus every eligible Mega form for those lines.  
 **Meta:** Tail Crew's observed old type-based Physical/Special split, pre-Gen-VI base stats, Gen III-like level-up learnsets, mixed-era ability implementation, and +10% shiny stat bonus.
 
-> **Rating philosophy:** Grades estimate game-wide Tail Crew PvE usefulness, not merely how a Pokémon compares with the player's current collection. Each species, each evolution, each Hidden Ability variant, and each eligible Mega form is evaluated separately. Shiny is also split out. This prevents a good Hidden Ability from being silently treated as the Pokémon's default performance.
+> **Rating philosophy:** Grades estimate game-wide Tail Crew PvE usefulness, not merely how a Pokémon compares with the player's current collection. Each species, each evolution, and each eligible Mega form is evaluated separately. For each species, the guide selects its strongest available ability and lists that ability explicitly. Regular and shiny ratings use that same best ability, with the shiny grade accounting for Tail Crew's +10% stat bonus.
 
 ## Rating scale
 
@@ -20,56 +20,54 @@ Grades are provisional PvE estimates, not official Smogon usage-based tiers. Tai
 
 ## How to read the ratings
 
-Every non-Mega species has **four separate grades**:
+Every non-Mega species has **one best-ability rating** and **one shiny rating**:
+- **Best ability:** the strongest ability option for that species in Tail Crew's current mechanics, with the ability named in the quick-reference table and individual entry.
+- **Regular:** game-wide viability with that best ability.
+- **Shiny:** viability with the same best ability and Tail Crew's +10% to all six stats.
 
-1. **Standard ability — regular:** the species using its ordinary ability pool.
-2. **Standard ability — shiny:** same ordinary ability pool with Tail Crew's +10% to all six stats.
-3. **Hidden Ability — regular:** the species using its Hidden Ability.
-4. **Hidden Ability — shiny:** Hidden Ability plus the +10% shiny stat bonus.
+This deliberately avoids separate standard-ability and Hidden Ability tiers. When the Hidden Ability is strongest, it is selected; when an ordinary ability is better or more reliable, that ability is selected instead. The selected ability is the best practical option, not a claim that every player can easily obtain it. Ability availability and exact effects must be checked against Tail Crew's in-game Summary.
 
-Where a species has more than one ordinary ability, the assessment considers the available standard ability options and calls out the role difference. The Hidden Ability grades assume the conventional species Hidden Ability listed below is actually present and works in Tail Crew. Ability availability is not inferred solely from the main-series Pokédex: the exact Tail Crew ability shown on the Pokémon's Summary should take priority.
+A shiny grade does **not** automatically rise. The +10% stat bonus does not fix a bad STAB/category match or a weak ability. Butterfree remains C: Tinted Lens does not repair its low Attack for Physical Bug/Flying STAB, while Compound Eyes remains its most useful practical ability.
 
-A shiny grade does **not** automatically rise. The +10% stat bonus does not fix a bad STAB/category match or a useless ability. Butterfree is deliberately C in all four variants: Tinted Lens does not repair its low Attack for Physical Bug/Flying STAB.
-
-**Mega forms are separate entries.** A Mega's ability replaces the base species' standard or Hidden Ability while Mega Evolved, so its table shows the Mega ability's regular and shiny grades. The pre-Mega Pokémon still has its four ability-dependent grades.
+**Mega forms are separate entries.** A Mega's ability replaces the base species' ability while Mega Evolved, so its table shows the Mega ability's regular and shiny grades.
 
 ## Quick reference — individual species
 
-| Pokémon | Standard | Shiny std. | Hidden Ability | Shiny HA |
-|---|:---:|:---:|:---:|:---:|
-| **Mankey** | **C+** | **B−** | **C+** | **B−** |
-| **Nidoran♀** | **D** | **D** | **D+** | **D+** |
-| **Nidorina** | **C−** | **C** | **C** | **C+** |
-| **Nidoqueen** | **B−** | **B** | **B+** | **A−** |
-| **Nidoran♂** | **D** | **D** | **D+** | **D+** |
-| **Nidorino** | **C−** | **C** | **C+** | **B−** |
-| **Nidoking** | **B** | **B+** | **A−** | **A** |
-| **Primeape** | **B−** | **B** | **B** | **B+** |
-| **Slowpoke** | **C+** | **B−** | **B−** | **B** |
-| **Slowbro** | **B+** | **A−** | **A−** | **A** |
-| **Slowking** | **B+** | **A−** | **A−** | **A** |
-| **Tentacool** | **C** | **C+** | **C** | **C+** |
-| **Tentacruel** | **B+** | **A−** | **B+** | **A−** |
-| **Pikachu** | **C+** | **B−** | **B** | **B+** |
-| **Raichu** | **B−** | **B** | **B** | **B+** |
-| **Squirtle** | **C+** | **B−** | **C+** | **B−** |
-| **Wartortle** | **C+** | **B−** | **C+** | **B−** |
-| **Blastoise** | **B** | **B+** | **B** | **B+** |
-| **Psyduck** | **C+** | **B−** | **B−** | **B** |
-| **Golduck** | **B−** | **B** | **B+** | **A−** |
-| **Spearow** | **C** | **C+** | **C+** | **B−** |
-| **Fearow** | **B−** | **B** | **B** | **B+** |
-| **Pidgey** | **D** | **D+** | **D** | **D+** |
-| **Pidgeotto** | **C−** | **C** | **C−** | **C** |
-| **Pidgeot** | **C+** | **B−** | **C+** | **B−** |
-| **Rattata** | **C** | **C+** | **C+** | **B−** |
-| **Raticate** | **C+** | **B−** | **B** | **B+** |
-| **Weedle** | **D** | **D** | **D** | **D** |
-| **Kakuna** | **D** | **D** | **D** | **D** |
-| **Beedrill** | **C** | **C+** | **C+** | **B−** |
-| **Caterpie** | **D** | **D** | **D** | **D** |
-| **Metapod** | **D** | **D** | **D** | **D** |
-| **Butterfree** | **C** | **C** | **C** | **C** |
+| Pokémon | Best ability | Regular | Shiny |
+|---|---|:---:|:---:|
+| **Mankey** | Defiant | **C+** | **B−** |
+| **Nidoran♀** | Hustle | **D+** | **D+** |
+| **Nidorina** | Hustle | **C** | **C+** |
+| **Nidoqueen** | Sheer Force | **B+** | **A−** |
+| **Nidoran♂** | Hustle | **D+** | **D+** |
+| **Nidorino** | Hustle | **C+** | **B−** |
+| **Nidoking** | Sheer Force | **A−** | **A** |
+| **Primeape** | Defiant | **B** | **B+** |
+| **Slowpoke** | Regenerator | **B−** | **B** |
+| **Slowbro** | Regenerator | **A−** | **A** |
+| **Slowking** | Regenerator | **A−** | **A** |
+| **Tentacool** | Clear Body | **C** | **C+** |
+| **Tentacruel** | Clear Body | **B+** | **A−** |
+| **Pikachu** | Lightning Rod | **B** | **B+** |
+| **Raichu** | Lightning Rod | **B** | **B+** |
+| **Squirtle** | Torrent | **C+** | **B−** |
+| **Wartortle** | Torrent | **C+** | **B−** |
+| **Blastoise** | Torrent | **B** | **B+** |
+| **Psyduck** | Swift Swim | **B−** | **B** |
+| **Golduck** | Swift Swim | **B+** | **A−** |
+| **Spearow** | Sniper | **C+** | **B−** |
+| **Fearow** | Sniper | **B** | **B+** |
+| **Pidgey** | Keen Eye | **D** | **D+** |
+| **Pidgeotto** | Keen Eye | **C−** | **C** |
+| **Pidgeot** | Keen Eye | **C+** | **B−** |
+| **Rattata** | Hustle | **C+** | **B−** |
+| **Raticate** | Hustle | **B** | **B+** |
+| **Weedle** | Shield Dust | **D** | **D** |
+| **Kakuna** | Shed Skin | **D** | **D** |
+| **Beedrill** | Sniper | **C+** | **B−** |
+| **Caterpie** | Shield Dust | **D** | **D** |
+| **Metapod** | Shed Skin | **D** | **D** |
+| **Butterfree** | Compound Eyes | **C** | **C** |
 
 ## Quick reference — Mega forms
 
@@ -90,8 +88,8 @@ Stat order is **HP / Attack / Defense / Sp. Atk / Sp. Def / Speed**. Ordinary sp
 
 ### Mankey
 
-**Standard ability rating:** C+ regular / B− shiny  
-**Hidden Ability rating:** C+ regular / B− shiny  
+**Best ability:** Defiant  
+**Rating:** C+ regular / B− shiny
 **Type:** Fighting  
 **Base stats:** 40 / 80 / 35 / 35 / 45 / 70 — **305 BST**  
 **Standard ability pool (reference):** Vital Spirit  
@@ -100,16 +98,15 @@ Stat order is **HP / Attack / Defense / Sp. Atk / Sp. Def / Speed**. Ordinary sp
 
 Defiant is conditional on the opponent lowering a stat. It can swing a matchup, but ordinary progression fights may not trigger it often. Vital Spirit's sleep immunity is more consistent utility.
 
-**Ability assessment:** undefined
+
 
 ### Nidoran♀
 
-**Standard ability rating:** D regular / D shiny  
-**Hidden Ability rating:** D+ regular / D+ shiny  
+**Best ability:** Hustle  
+**Rating:** D+ regular / D+ shiny
 **Type:** Poison  
 **Base stats:** 55 / 47 / 52 / 40 / 40 / 41 — **275 BST**  
-**Standard ability (Gen III-era reference):** Poison Point (Rivalry is a Gen IV addition and is not assumed available)  
-**Hidden Ability (reference):** Hustle  
+**Selected ability:** Hustle (best available option; confirm in Tail Crew's Summary)
 **Role:** Early physical Poison attacker
 
 Poison is Physical under Tail Crew's observed old type-based split, so Nidoran♀ uses its 47 Attack for STAB. That is a better category match than some early Pokémon, but 275 BST and 41 Speed are low for long-term progression.
@@ -118,12 +115,11 @@ Poison is Physical under Tail Crew's observed old type-based split, so Nidoran�
 
 ### Nidorina
 
-**Standard ability rating:** C− regular / C shiny  
-**Hidden Ability rating:** C regular / C+ shiny  
+**Best ability:** Hustle  
+**Rating:** C regular / C+ shiny
 **Type:** Poison  
 **Base stats:** 70 / 62 / 67 / 55 / 55 / 56 — **365 BST**  
-**Standard ability (Gen III-era reference):** Poison Point (Rivalry is a Gen IV addition and is not assumed available)  
-**Hidden Ability (reference):** Hustle  
+**Selected ability:** Hustle (best available option; confirm in Tail Crew's Summary)
 **Role:** Middle-stage physical Poison attacker
 
 Nidorina's 62 Attack is still modest, but Poison STAB is Physical and uses that stat. Its HP and defenses are serviceable for a middle stage, while 56 Speed is unremarkable.
@@ -132,30 +128,28 @@ Nidorina's 62 Attack is still modest, but Poison STAB is Physical and uses that 
 
 ### Nidoqueen
 
-**Standard ability rating:** B− regular / B shiny  
-**Hidden Ability rating:** B+ regular / A− shiny  
+**Best ability:** Sheer Force  
+**Rating:** B+ regular / A− shiny
 **Type:** Poison / Ground  
 **Pre-Generation VI base stats:** 90 / 82 / 87 / 75 / 85 / 76 — **495 BST**  
-**Standard ability (Gen III-era reference):** Poison Point (Rivalry is a Gen IV addition and is not assumed available)  
-**Hidden Ability (reference):** Sheer Force  
+**Selected ability:** Sheer Force (best available option; confirm in Tail Crew's Summary)
 **Role:** Bulky physical dual-STAB attacker / Sheer Force coverage breaker
 
 Nidoqueen is a substantial improvement over its pre-evolutions. Its 90 HP, 87 Defense and 85 Special Defense give it useful mixed bulk, while 82 Attack powers both of its STAB types under the old split: Poison and Ground are both Physical. It also has an Electric immunity from its Ground typing.
 
 **Ability assessment:** Poison Point can punish contact attackers. Rivalry is a later Gen IV ability and is not assumed to be in Tail Crew's older ordinary ability pool unless it appears in the in-game Summary. Sheer Force is the standout Hidden Ability because it boosts damaging moves with secondary effects by 30% while removing those effects. Under the old type-based split, Poison and Ground moves are Physical, so Sheer Force-boosted Sludge Bomb / Poison Jab and Earth Power would all use Nidoqueen's Attack rather than its 75 Special Attack, assuming those moves are available and the ability works normally.
 
-**Why the shiny is worthwhile:** +10% raises its 82 Attack, both defenses and HP, making it a more durable attacker. Its shiny Hidden Ability version is particularly attractive because it combines improved stats with Sheer Force's damage boost, though the 82 Attack base stat means it is a strong bulky attacker rather than a top-end sweeper.
+**Why the shiny is worthwhile:** +10% raises its 82 Attack, both defenses and HP, making it a more durable attacker. Its shiny version is particularly attractive because it combines improved stats with Sheer Force's damage boost, though the 82 Attack base stat means it is a strong bulky attacker rather than a top-end sweeper.
 
 **Caveats:** 76 Speed is only moderate, and 75 Special Attack means special coverage moves do not hit as hard as its Physical STAB. The Sheer Force grade is provisional until the in-game move pool and effect are tested.
 
 ### Nidoran♂
 
-**Standard ability rating:** D regular / D shiny  
-**Hidden Ability rating:** D+ regular / D+ shiny  
+**Best ability:** Hustle  
+**Rating:** D+ regular / D+ shiny
 **Type:** Poison  
 **Base stats:** 46 / 57 / 40 / 40 / 40 / 50 — **273 BST**  
-**Standard ability (Gen III-era reference):** Poison Point  
-**Hidden Ability (reference):** Hustle  
+**Selected ability:** Hustle (best available option; confirm in Tail Crew's Summary)
 **Role:** Early physical Poison attacker
 
 Poison is Physical under Tail Crew's observed old type-based split, so Nidoran♂ uses its 57 Attack for STAB. That is a better offensive-category match than many early Pokémon, but 273 BST, 40 defenses and only 50 Speed keep it firmly in early-route territory.
@@ -164,12 +158,11 @@ Poison is Physical under Tail Crew's observed old type-based split, so Nidoran�
 
 ### Nidorino
 
-**Standard ability rating:** C− regular / C shiny  
-**Hidden Ability rating:** C+ regular / B− shiny  
+**Best ability:** Hustle  
+**Rating:** C+ regular / B− shiny
 **Type:** Poison  
 **Base stats:** 61 / 72 / 57 / 55 / 55 / 65 — **365 BST**  
-**Standard ability (Gen III-era reference):** Poison Point  
-**Hidden Ability (reference):** Hustle  
+**Selected ability:** Hustle (best available option; confirm in Tail Crew's Summary)
 **Role:** Middle-stage physical Poison attacker
 
 Nidorino's 72 Attack is respectable for a middle stage, and Poison STAB is Physical under the old split. It is faster and stronger than Nidoran♂, but its 365 BST and mediocre defenses make it a stepping stone rather than a final investment.
@@ -178,12 +171,11 @@ Nidorino's 72 Attack is respectable for a middle stage, and Poison STAB is Physi
 
 ### Nidoking
 
-**Standard ability rating:** B regular / B+ shiny  
-**Hidden Ability rating:** A− regular / A shiny  
+**Best ability:** Sheer Force  
+**Rating:** A− regular / A shiny
 **Type:** Poison / Ground  
 **Pre-Generation VI base stats:** 81 / 92 / 77 / 85 / 75 / 85 — **495 BST**  
-**Standard ability (Gen III-era reference):** Poison Point  
-**Hidden Ability (reference):** Sheer Force  
+**Selected ability:** Sheer Force (best available option; confirm in Tail Crew's Summary)
 **Role:** Fast mixed attacker / Sheer Force coverage breaker
 
 Nidoking is the more offensive counterpart to Nidoqueen. Its 92 Attack and 85 Speed are higher than Nidoqueen's pre-Gen-VI 82 Attack and 76 Speed, while Nidoqueen has better HP and defensive stats. Both Poison and Ground are Physical under the old type-based split, so Nidoking's 92 Attack powers both STAB types.
@@ -196,8 +188,8 @@ Nidoking is the more offensive counterpart to Nidoqueen. Its 92 Attack and 85 Sp
 
 ### Primeape
 
-**Standard ability rating:** B− regular / B shiny  
-**Hidden Ability rating:** B regular / B+ shiny  
+**Best ability:** Defiant  
+**Rating:** B regular / B+ shiny
 **Type:** Fighting  
 **Base stats:** 65 / 105 / 60 / 60 / 70 / 95 — **455 BST**  
 **Standard ability pool (reference):** Vital Spirit  
@@ -206,12 +198,12 @@ Nidoking is the more offensive counterpart to Nidoqueen. Its 92 Attack and 85 Sp
 
 Defiant can turn Intimidate or other stat drops into a major Attack boost, making it the preferred ability when opponents actually lower stats. Without those triggers, Vital Spirit is more consistent but less explosive.
 
-**Ability assessment:** undefined
+
 
 ### Slowpoke
 
-**Standard ability rating:** C+ regular / B− shiny  
-**Hidden Ability rating:** B− regular / B shiny  
+**Best ability:** Regenerator  
+**Rating:** B− regular / B shiny
 **Type:** Water / Psychic  
 **Base stats:** 90 / 65 / 65 / 40 / 40 / 15 — **315 BST**  
 **Standard ability pool (reference):** Oblivious / Own Tempo  
@@ -220,12 +212,12 @@ Defiant can turn Intimidate or other stat drops into a major Attack boost, makin
 
 Regenerator makes switching more sustainable, but Slowpoke's 40 Special Attack and 15 Speed still limit its direct impact. It is a modest improvement, not a transformation.
 
-**Ability assessment:** undefined
+
 
 ### Slowbro
 
-**Standard ability rating:** B+ regular / A− shiny  
-**Hidden Ability rating:** A− regular / A shiny  
+**Best ability:** Regenerator  
+**Rating:** A− regular / A shiny
 **Type:** Water / Psychic  
 **Base stats:** 95 / 75 / 110 / 100 / 80 / 30 — **490 BST**  
 **Standard ability pool (reference):** Oblivious / Own Tempo  
@@ -234,12 +226,12 @@ Regenerator makes switching more sustainable, but Slowpoke's 40 Special Attack a
 
 Regenerator adds strong repeated-battle longevity to an already excellent defensive spread. It is particularly valuable in longer trainer fights where switching is practical.
 
-**Ability assessment:** undefined
+
 
 ### Slowking
 
-**Standard ability rating:** B+ regular / A− shiny  
-**Hidden Ability rating:** A− regular / A shiny  
+**Best ability:** Regenerator  
+**Rating:** A− regular / A shiny
 **Type:** Water / Psychic  
 **Base stats:** 95 / 75 / 80 / 100 / 110 / 30 — **490 BST**  
 **Standard ability pool (reference):** Oblivious / Own Tempo  
@@ -248,12 +240,12 @@ Regenerator adds strong repeated-battle longevity to an already excellent defens
 
 Regenerator helps it recover health while switching, complementing its 110 Special Defense. It can be a very durable special pivot.
 
-**Ability assessment:** undefined
+
 
 ### Tentacool
 
-**Standard ability rating:** C regular / C+ shiny  
-**Hidden Ability rating:** C regular / C+ shiny  
+**Best ability:** Clear Body  
+**Rating:** C regular / C+ shiny
 **Type:** Water / Poison  
 **Base stats:** 40 / 40 / 35 / 50 / 100 / 70 — **335 BST**  
 **Standard ability pool (reference):** Clear Body / Liquid Ooze  
@@ -262,12 +254,12 @@ Regenerator helps it recover health while switching, complementing its 110 Speci
 
 Rain Dish is weather-dependent and does not fix the low HP, Defense, or Attack. The shiny bonus improves its general bulk, but this remains a transition stage.
 
-**Ability assessment:** undefined
+
 
 ### Tentacruel
 
-**Standard ability rating:** B+ regular / A− shiny  
-**Hidden Ability rating:** B+ regular / A− shiny  
+**Best ability:** Clear Body  
+**Rating:** B+ regular / A− shiny
 **Type:** Water / Poison  
 **Base stats:** 80 / 70 / 65 / 80 / 120 / 100 — **515 BST**  
 **Standard ability pool (reference):** Clear Body / Liquid Ooze  
@@ -276,12 +268,12 @@ Rain Dish is weather-dependent and does not fix the low HP, Defense, or Attack. 
 
 Rain Dish can add sustain in a rain team, but Clear Body or Liquid Ooze may be more useful outside weather-specific setups. The hidden ability is a sidegrade, not a free upgrade.
 
-**Ability assessment:** undefined
+
 
 ### Pikachu
 
-**Standard ability rating:** C+ regular / B− shiny  
-**Hidden Ability rating:** B regular / B+ shiny  
+**Best ability:** Lightning Rod  
+**Rating:** B regular / B+ shiny
 **Type:** Electric  
 **Base stats:** 35 / 55 / 30 / 50 / 40 / 90 — **300 BST**  
 **Standard ability pool (reference):** Static  
@@ -290,12 +282,12 @@ Rain Dish can add sustain in a rain team, but Clear Body or Liquid Ooze may be m
 
 Lightning Rod grants Electric immunity and boosts Special Attack when struck by an Electric move, making it a meaningful defensive/offensive upgrade when Electric attacks are present. Light Ball is separately documented by Tail Crew to double both Attack and Special Attack, which makes Pikachu's item-dependent ceiling much higher.
 
-**Ability assessment:** undefined
+
 
 ### Raichu
 
-**Standard ability rating:** B− regular / B shiny  
-**Hidden Ability rating:** B regular / B+ shiny  
+**Best ability:** Lightning Rod  
+**Rating:** B regular / B+ shiny
 **Type:** Electric  
 **Base stats:** 60 / 90 / 55 / 90 / 80 / 100 — **475 BST**  
 **Standard ability pool (reference):** Static  
@@ -304,12 +296,12 @@ Lightning Rod grants Electric immunity and boosts Special Attack when struck by 
 
 Lightning Rod can turn Electric attacks into a Special Attack boost, which directly improves Raichu's Special Electric STAB. It is a useful upgrade in matchups with Electric moves, though Static remains broadly useful against contact attackers.
 
-**Ability assessment:** undefined
+
 
 ### Squirtle
 
-**Standard ability rating:** C+ regular / B− shiny  
-**Hidden Ability rating:** C+ regular / B− shiny  
+**Best ability:** Torrent  
+**Rating:** C+ regular / B− shiny
 **Type:** Water  
 **Base stats:** 44 / 48 / 65 / 50 / 64 / 43 — **314 BST**  
 **Standard ability pool (reference):** Torrent  
@@ -318,12 +310,12 @@ Lightning Rod can turn Electric attacks into a Special Attack boost, which direc
 
 Rain Dish is useful only while rain is active; Torrent can give Water attacks a clutch damage boost at low HP. Neither ability removes its early-stage stat limitations.
 
-**Ability assessment:** undefined
+
 
 ### Wartortle
 
-**Standard ability rating:** C+ regular / B− shiny  
-**Hidden Ability rating:** C+ regular / B− shiny  
+**Best ability:** Torrent  
+**Rating:** C+ regular / B− shiny
 **Type:** Water  
 **Base stats:** 59 / 63 / 80 / 65 / 80 / 58 — **405 BST**  
 **Standard ability pool (reference):** Torrent  
@@ -332,12 +324,12 @@ Rain Dish is useful only while rain is active; Torrent can give Water attacks a 
 
 Rain Dish adds passive recovery in rain but is weather-dependent. Torrent is usually the more direct solo-progression ability unless the team deliberately maintains rain.
 
-**Ability assessment:** undefined
+
 
 ### Blastoise
 
-**Standard ability rating:** B regular / B+ shiny  
-**Hidden Ability rating:** B regular / B+ shiny  
+**Best ability:** Torrent  
+**Rating:** B regular / B+ shiny
 **Type:** Water  
 **Base stats:** 79 / 83 / 100 / 85 / 105 / 78 — **530 BST**  
 **Standard ability pool (reference):** Torrent  
@@ -346,12 +338,12 @@ Rain Dish adds passive recovery in rain but is weather-dependent. Torrent is usu
 
 Rain Dish can improve longevity in a rain team, while Torrent offers a stronger Water attack at low HP. Choose according to weather support and the role needed; neither is categorically superior.
 
-**Ability assessment:** undefined
+
 
 ### Psyduck
 
-**Standard ability rating:** C+ regular / B− shiny  
-**Hidden Ability rating:** B− regular / B shiny  
+**Best ability:** Swift Swim  
+**Rating:** B− regular / B shiny
 **Type:** Water  
 **Base stats:** 50 / 52 / 48 / 65 / 50 / 55 — **320 BST**  
 **Standard ability pool (reference):** Damp / Cloud Nine  
@@ -360,12 +352,12 @@ Rain Dish can improve longevity in a rain team, while Torrent offers a stronger 
 
 Swift Swim can be a major Speed boost in rain, but Psyduck's low overall stats still hold it back. Cloud Nine or Damp may be more generally useful outside weather teams.
 
-**Ability assessment:** undefined
+
 
 ### Golduck
 
-**Standard ability rating:** B− regular / B shiny  
-**Hidden Ability rating:** B+ regular / A− shiny  
+**Best ability:** Swift Swim  
+**Rating:** B+ regular / A− shiny
 **Type:** Water  
 **Base stats:** 80 / 82 / 78 / 95 / 80 / 85 — **500 BST**  
 **Standard ability pool (reference):** Damp / Cloud Nine  
@@ -374,12 +366,12 @@ Swift Swim can be a major Speed boost in rain, but Psyduck's low overall stats s
 
 Swift Swim doubles Speed in rain, turning Golduck's 85 base Speed into a strong sweeping stat while retaining 95 Special Attack. This is a real build-around upgrade if Tail Crew offers reliable rain setup; outside rain, standard abilities may be more useful.
 
-**Ability assessment:** undefined
+
 
 ### Spearow
 
-**Standard ability rating:** C regular / C+ shiny  
-**Hidden Ability rating:** C+ regular / B− shiny  
+**Best ability:** Sniper  
+**Rating:** C+ regular / B− shiny
 **Type:** Normal / Flying  
 **Base stats:** 40 / 60 / 30 / 31 / 31 / 70 — **262 BST**  
 **Standard ability pool (reference):** Keen Eye  
@@ -388,26 +380,26 @@ Swift Swim doubles Speed in rain, turning Golduck's 85 base Speed into a strong 
 
 Sniper improves critical-hit damage, but Spearow's low bulk and stats keep the ceiling low. It is a small upgrade rather than a major new role.
 
-**Ability assessment:** undefined
+
 
 ### Fearow
 
-**Standard ability rating:** B− regular / B shiny  
-**Hidden Ability rating:** B regular / B+ shiny  
+**Best ability:** Sniper  
+**Rating:** B regular / B+ shiny
 **Type:** Normal / Flying  
 **Base stats:** 65 / 90 / 65 / 61 / 61 / 100 — **442 BST**  
 **Standard ability pool (reference):** Keen Eye  
 **Hidden Ability (reference):** Sniper  
 **Role:** Fast physical flier
 
-Sniper can improve damage spikes if Fearow has access to high-critical-hit moves and the critical-hit rate is reliable. That move access is not yet verified, so the HA grade is provisional.
+Sniper can improve damage spikes if Fearow has access to high-critical-hit moves and the critical-hit rate is reliable. That move access is not yet verified, so the best-ability grade is provisional.
 
-**Ability assessment:** undefined
+
 
 ### Pidgey
 
-**Standard ability rating:** D regular / D+ shiny  
-**Hidden Ability rating:** D regular / D+ shiny  
+**Best ability:** Keen Eye  
+**Rating:** D regular / D+ shiny
 **Type:** Normal / Flying  
 **Base stats:** 40 / 45 / 40 / 35 / 35 / 56 — **251 BST**  
 **Standard ability pool (reference):** Keen Eye  
@@ -416,12 +408,12 @@ Sniper can improve damage spikes if Fearow has access to high-critical-hit moves
 
 Big Pecks prevents Defense drops but does not solve Pidgey's weak stats. There is no meaningful tier change.
 
-**Ability assessment:** undefined
+
 
 ### Pidgeotto
 
-**Standard ability rating:** C− regular / C shiny  
-**Hidden Ability rating:** C− regular / C shiny  
+**Best ability:** Keen Eye  
+**Rating:** C− regular / C shiny
 **Type:** Normal / Flying  
 **Base stats:** 63 / 60 / 55 / 50 / 50 / 71 — **349 BST**  
 **Standard ability pool (reference):** Keen Eye  
@@ -430,12 +422,12 @@ Big Pecks prevents Defense drops but does not solve Pidgey's weak stats. There i
 
 Big Pecks is modest defensive insurance; it does not improve damage or Speed. This remains a bridge to Pidgeot.
 
-**Ability assessment:** undefined
+
 
 ### Pidgeot
 
-**Standard ability rating:** C+ regular / B− shiny  
-**Hidden Ability rating:** C+ regular / B− shiny  
+**Best ability:** Keen Eye  
+**Rating:** C+ regular / B− shiny
 **Type:** Normal / Flying  
 **Base stats:** 83 / 80 / 75 / 70 / 70 / 91 — **469 BST**  
 **Standard ability pool (reference):** Keen Eye  
@@ -444,12 +436,12 @@ Big Pecks is modest defensive insurance; it does not improve damage or Speed. Th
 
 Big Pecks prevents Defense drops but does not solve Pidgeot's modest 80 Attack or its old-split STAB limitations. Keen Eye may be more generally helpful if accuracy drops are common.
 
-**Ability assessment:** undefined
+
 
 ### Rattata
 
-**Standard ability rating:** C regular / C+ shiny  
-**Hidden Ability rating:** C+ regular / B− shiny  
+**Best ability:** Hustle  
+**Rating:** C+ regular / B− shiny
 **Type:** Normal  
 **Base stats:** 30 / 56 / 35 / 25 / 35 / 72 — **253 BST**  
 **Standard ability pool (reference):** Run Away / Guts  
@@ -458,12 +450,12 @@ Big Pecks prevents Defense drops but does not solve Pidgeot's modest 80 Attack o
 
 Hustle sharply boosts Attack but lowers move accuracy. That trade can give Rattata meaningful damage, especially with reliable high-accuracy moves, but its low stats and frailty remain.
 
-**Ability assessment:** undefined
+
 
 ### Raticate
 
-**Standard ability rating:** C+ regular / B− shiny  
-**Hidden Ability rating:** B regular / B+ shiny  
+**Best ability:** Hustle  
+**Rating:** B regular / B+ shiny
 **Type:** Normal  
 **Base stats:** 55 / 81 / 60 / 50 / 70 / 97 — **413 BST**  
 **Standard ability pool (reference):** Run Away / Guts  
@@ -472,12 +464,12 @@ Hustle sharply boosts Attack but lowers move accuracy. That trade can give Ratta
 
 Hustle raises Raticate's effective Attack substantially but makes attacks less accurate. This can create a stronger wallbreaker, though a missed move is costly. Guts is a strong alternative if a safe status-orb setup exists in Tail Crew.
 
-**Ability assessment:** undefined
+
 
 ### Weedle
 
-**Standard ability rating:** D regular / D shiny  
-**Hidden Ability rating:** D regular / D shiny  
+**Best ability:** Shield Dust  
+**Rating:** D regular / D shiny
 **Type:** Bug / Poison  
 **Base stats:** 40 / 35 / 30 / 20 / 20 / 50 — **195 BST**  
 **Standard ability pool (reference):** Shield Dust  
@@ -486,12 +478,12 @@ Hustle raises Raticate's effective Attack substantially but makes attacks less a
 
 Run Away is an escape utility rather than a battle upgrade. The shiny bonus does not make Weedle a worthwhile long-term battler.
 
-**Ability assessment:** undefined
+
 
 ### Kakuna
 
-**Standard ability rating:** D regular / D shiny  
-**Hidden Ability rating:** D regular / D shiny  
+**Best ability:** Shed Skin  
+**Rating:** D regular / D shiny
 **Type:** Bug / Poison  
 **Base stats:** 45 / 25 / 50 / 25 / 25 / 35 — **205 BST**  
 **Standard ability pool (reference):** Shed Skin  
@@ -500,12 +492,12 @@ Run Away is an escape utility rather than a battle upgrade. The shiny bonus does
 
 Neither ability changes its low offensive stats and terrible Speed. Evolve it.
 
-**Ability assessment:** undefined
+
 
 ### Beedrill
 
-**Standard ability rating:** C regular / C+ shiny  
-**Hidden Ability rating:** C+ regular / B− shiny  
+**Best ability:** Sniper  
+**Rating:** C+ regular / B− shiny
 **Type:** Bug / Poison  
 **Base stats:** 65 / 80 / 40 / 45 / 80 / 75 — **385 BST**  
 **Standard ability pool (reference):** Swarm  
@@ -514,12 +506,12 @@ Neither ability changes its low offensive stats and terrible Speed. Evolve it.
 
 Sniper can raise the payoff of critical hits, but its usefulness depends on access to high-crit moves and the exact critical-hit mechanics. Swarm is more straightforward for Bug STAB at low HP.
 
-**Ability assessment:** undefined
+
 
 ### Caterpie
 
-**Standard ability rating:** D regular / D shiny  
-**Hidden Ability rating:** D regular / D shiny  
+**Best ability:** Shield Dust  
+**Rating:** D regular / D shiny
 **Type:** Bug  
 **Base stats:** 45 / 30 / 35 / 20 / 20 / 45 — **195 BST**  
 **Standard ability pool (reference):** Shield Dust  
@@ -528,12 +520,12 @@ Sniper can raise the payoff of critical hits, but its usefulness depends on acce
 
 Run Away does not help in battle; the shiny boost does not fix its very low stats.
 
-**Ability assessment:** undefined
+
 
 ### Metapod
 
-**Standard ability rating:** D regular / D shiny  
-**Hidden Ability rating:** D regular / D shiny  
+**Best ability:** Shed Skin  
+**Rating:** D regular / D shiny
 **Type:** Bug  
 **Base stats:** 50 / 20 / 55 / 25 / 25 / 30 — **205 BST**  
 **Standard ability pool (reference):** Shed Skin  
@@ -542,12 +534,12 @@ Run Away does not help in battle; the shiny boost does not fix its very low stat
 
 Run Away has no meaningful battle payoff. This stage should be evolved rather than invested in.
 
-**Ability assessment:** undefined
+
 
 ### Butterfree
 
-**Standard ability rating:** C regular / C shiny  
-**Hidden Ability rating:** C regular / C shiny  
+**Best ability:** Compound Eyes  
+**Rating:** C regular / C shiny
 **Type:** Bug / Flying  
 **Base stats:** 60 / 45 / 50 / 80 / 80 / 70 — **385 BST**  
 **Standard ability pool (reference):** Compound Eyes  
@@ -556,7 +548,7 @@ Run Away has no meaningful battle payoff. This stage should be evolved rather th
 
 Compound Eyes supports accuracy-sensitive status moves, which is its clearest team role. Tinted Lens improves resisted damaging moves, but Bug and Flying are Physical while Butterfree has only 45 Attack. It still does not deserve a shiny tier bump.
 
-**Ability assessment:** undefined
+
 
 ## Individual Mega analyses
 
@@ -626,11 +618,11 @@ Tail Crew's Mega guide lists the following Mega forms for these owned lines, and
 
 ## Ability confidence and next verification
 
-- The standard and Hidden Ability names above are conventional species ability slots used as the working reference. The game's exact displayed slots must override this reference if different.
+- The selected best-ability names are provisional where Tail Crew's exact displayed ability slots or effects have not been confirmed. The in-game Summary must override conventional main-series references.
 - Tail Crew has been observed to omit some later-added ordinary ability slots (for example, Tangled Feet on Pidgey and Anger Point on Mankey) while providing Hidden Abilities.
 - Pikachu's Hidden Ability Lightning Rod was directly observed with a modern-style effect description: Electric moves are drawn to the Pokémon, deal no damage, and boost its Special Attack.
 - Other Hidden Ability effects and exact roll/access rules should be confirmed in Tail Crew before treating their grades as final.
-- The grade difference is conservative when an ability is matchup-dependent, weather-dependent, or depends on move access that has not been verified.
+- The selected ability and grades are conservative when an ability is matchup-dependent, weather-dependent, or depends on move access that has not been verified.
 
 ## Mega access and battle-mode limitation
 
