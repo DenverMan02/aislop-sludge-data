@@ -337,8 +337,10 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 
 - **Player-observed exploit:** A dialogue can be exited without triggering its associated effects by relogging while the dialogue is active.
 - The player used this to bypass a trainer/NPC gate that says Brock must be defeated first, then proceeded to the next route without beating Brock.
-- This indicates that at least this progression check is tied to a dialogue completion/effect rather than a hard map/route lock.
-- **Status:** Unintended-behavior / exploit report. It may be patched, may not work for other NPCs or gates, and should not be assumed to bypass every badge or progression requirement.
+- **Applicable gate type:** NPCs that block progress only through a dialogue interaction (the NPC tells the player "no" and/or pushes the player back as a dialogue effect), but are not physically positioned to obstruct the path.
+- **Not bypassable this way:** Physical obstacles and HM-required terrain/route barriers. The player expects anything requiring an HM to remain impossible to skip with this relog method.
+- **Possible challenge implication:** A no-Pokémon route may be possible through sections that rely only on soft NPC/dialogue gates. It cannot be assumed to work through HM gates or forced battles.
+- **Status:** Unintended-behavior / exploit report. The exact set of bypassable NPC gates is not yet mapped, and the exploit may be patched.
 
 ### Possible no-Pokémon progression challenge
 
