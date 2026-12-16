@@ -9,7 +9,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 
 ## Current caught Pokémon
 
-**12 Pokémon caught.**
+**13 Pokémon caught.**
 
 | Pokémon | Current level / notes |
 |---|---|
@@ -25,6 +25,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Slowpoke | Level 12; caught overleveled |
 | Psyduck | Level 12; caught overleveled |
 | Nidoran♀ | Level not recorded; caught on an early route using the dialogue-gate bypass |
+| Nidoran♂ | Level not recorded; caught before pausing early-route sneaking |
 
 Levels not listed above have not yet been recorded. Slowpoke and Psyduck were both found at level 12; Tentacool was caught at level 6 after returning to Pallet.
 
@@ -374,3 +375,14 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 - Its final evolution, Wigglytuff, has pre-Gen-VI base stats of 140 / 70 / 45 / 75 / 50 / 45 (425 BST). Under the current old type-based battle model, Normal STAB is Physical and uses its 70 Attack.
 - Shiny hunt assessment: provisional **C / low priority**. Wigglytuff's huge HP and reasonable offenses are useful, but its low Speed and weak defenses limit its long-term game-wide viability. A shiny's +10% bonus does not remove those weaknesses.
 - Do not assume Competitive is available as a standard Tail Crew ability; that ability slot was introduced later in the main series. Check the in-game ability screen before assigning ability-dependent grades.
+
+
+## New catch: Nidoran♂
+
+- **Player-observed:** Nidoran♂ has now been caught. The player says they are done using the early-route sneaking method for now.
+- The player previously reported both Nidoran lines have base wild shiny odds of **1 in 4,096**. Keep the male and female lines separate in shiny-hunt rankings because they evolve into different final Pokémon (Nidoking versus Nidoqueen) and have different stats/roles.
+- Add three individual viability entries for the male line: Nidoran♂, Nidorino and Nidoking.
+- Reference stats (HP / Atk / Def / SpA / SpD / Spe): Nidoran♂ 46/57/40/40/40/50 (273 BST); Nidorino 61/72/57/55/55/65 (365 BST); Nidoking's **pre-Gen-VI** stats are 81/92/77/85/75/85 (495 BST). Nidoking's Attack was later raised from 92 to 102.
+- Reference Gen III ability access: Poison Point was the ordinary ability; Rivalry was added in Gen IV, while Hustle (Nidoran♂/Nidorino) and Sheer Force (Nidoking) are Hidden Abilities. Given Tail Crew's apparently older ordinary ability pools with newer Hidden Abilities, do not assume Rivalry is available unless it appears on the in-game Summary.
+- Nidoking's Poison and Ground STAB types are both Physical in the current working old-split model, using 92 Attack. Sheer Force may be a strong Hidden Ability thanks to eligible coverage moves, but the exact Tail Crew move pool and effect need testing.
+- The male line has no Mega form in the current documented Mega set; do not add a Mega entry.
