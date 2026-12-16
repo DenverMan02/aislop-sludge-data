@@ -3,7 +3,7 @@
 **Last revised:** December 15, 2026  
 **Purpose:** Prioritize shiny hunts using both (1) the actual wild shiny odds for the line and (2) how valuable that Pokémon becomes with Tail Crew's +10% to all six stats. This is a game-wide usefulness ranking, not simply a rarity list.
 
-> **How to read this:** Hunt relevance is the practical priority. The shiny viability grade is the game-wide rating using the species' selected best ability. Mega forms are separate and listed individually. A strong Mega does not automatically make the line a top hunt if Mega battles are restricted or the odds are unusually low.
+> **How to read this:** Hunt relevance is the practical priority. The shiny viability grade is the game-wide rating using the species' selected best ability. The viability guide lists one best ability per species, plus regular and shiny grades; it no longer splits ordinary and Hidden Ability rankings. Mega forms are separate and listed individually. A strong Mega does not automatically make the line a top hunt if Mega battles are restricted or the odds are unusually low.
 
 ## Hunt priority scale
 
@@ -18,9 +18,9 @@
 **Hunt relevance: A — High priority**
 
 - **Final evolutions:** Slowbro or Slowking.
-- **Shiny ratings:** Slowbro — **A− standard / A Hidden Ability**. Slowking — **A− standard / A Hidden Ability**.
+- **Best ability and shiny ratings:** Slowbro — Regenerator, **A shiny**. Slowking — Regenerator, **A shiny**.
 - **Mega:** **Mega Slowbro — A shiny rating**, with Shell Armor. This is a separate Mega form; it does not retain Regenerator while Mega Evolved.
-- **Why hunt it:** Both Water and Psychic are Special under Tail Crew's observed old type-based damage split, matching the 100 Special Attack of both final evolutions. Regenerator gives the Hidden Ability version a valuable sustain role, and the shiny bonus improves already-good bulk and Special Attack.
+- **Why hunt it:** Both Water and Psychic are Special under Tail Crew's observed old type-based damage split, matching the 100 Special Attack of both final evolutions. Regenerator gives the line a valuable sustain role, and the shiny bonus improves already-good bulk and Special Attack.
 - **Caveat:** Slowbro and Slowking are distinct defensive choices. Slowbro has 110 Defense; Slowking has 110 Special Defense. Mega Slowbro is especially strong as a physical wall, but Mega Evolution is unavailable in open-world real-time fights and server-run boss battles.
 
 ### 2. Weedle line — 1 in 4,096
@@ -50,7 +50,7 @@
 - **Caveat:** Water STAB is Special, but Poison STAB is Physical and uses only 70 Attack. Rain Dish is weather-dependent and does not necessarily outperform Clear Body or Liquid Ooze in every matchup. The shiny is valuable for Tentacruel's overall stat profile, not because every ability is an upgrade.
 
 ### 5. Psyduck line — 1 in 4,096
-**Hunt relevance: B+ — Worthwhile, especially with Hidden Ability**
+**Hunt relevance: B+ — Worthwhile**
 
 - **Final evolution:** Golduck.
 - **Best ability and shiny rating:** Swift Swim, **A− shiny**.
@@ -61,8 +61,8 @@
 **Hunt relevance: B+ — Worthwhile**
 
 - **Owned species:** Nidoran♀; its line evolves through Nidorina into Nidoqueen.
-- **Nidoqueen's ratings:** **B− standard / B shiny standard / B+ Hidden Ability / A− shiny Hidden Ability**. See the Individual Pokémon Viability Guide for separate ratings for Nidoran♀, Nidorina, and Nidoqueen.
-- **Why hunt it:** Nidoqueen has 495 BST using pre-Generation-VI stats, useful mixed bulk and 82 Attack. Poison and Ground are both Physical in Tail Crew's observed old split, so both STAB types use its Attack. Its Hidden Ability Sheer Force may strengthen moves with secondary effects.
+- **Nidoqueen's best ability and ratings:** Sheer Force, **B+ regular / A− shiny**. See the Individual Pokémon Viability Guide for separate ratings for Nidoran♀, Nidorina, and Nidoqueen.
+- **Why hunt it:** Nidoqueen has 495 BST using pre-Generation-VI stats, useful mixed bulk and 82 Attack. Poison and Ground are both Physical in Tail Crew's observed old split, so both STAB types use its Attack. Sheer Force may strengthen moves with secondary effects.
 - **Shiny payoff:** The +10% to all six stats improves Nidoqueen's HP, Attack and defenses. The most attractive result is a shiny Nidoqueen with Sheer Force, but it is a strong bulky attacker rather than a top-end sweeper.
 - **Caveat:** Sheer Force's move synergy and the exact compatible moves need in-game confirmation.
 
@@ -70,8 +70,8 @@
 **Hunt relevance: B+ — Worthwhile**
 
 - **Owned species:** Nidoran♂; its line evolves into Nidorino and then Nidoking.
-- **Nidoking ratings:** **B standard / B+ shiny standard / A− Hidden Ability / A shiny Hidden Ability**. The individual species and ability grades are in the viability guide.
-- **Why hunt it:** Nidoking has 495 BST using pre-Generation-VI stats, 92 Attack and 85 Speed. Poison and Ground are both Physical in Tail Crew's observed old split, so its STAB attacks use its stronger Attack. Its Hidden Ability Sheer Force can turn compatible coverage moves into much stronger attacks.
+- **Nidoking's best ability and ratings:** Sheer Force, **A− regular / A shiny**. The individual species and ability grades are in the viability guide.
+- **Why hunt it:** Nidoking has 495 BST using pre-Generation-VI stats, 92 Attack and 85 Speed. Poison and Ground are both Physical in Tail Crew's observed old split, so its STAB attacks use its stronger Attack. Sheer Force can turn compatible coverage moves into much stronger attacks.
 - **Shiny payoff:** The +10% stat bonus improves its Attack, Speed and mixed bulk. A shiny Nidoking with Sheer Force could be a flexible offensive Pokémon rather than a one-type specialist.
 - **Caveat:** Sheer Force's exact move compatibility and implementation in Tail Crew still need confirmation. The hunt is worthwhile, but not yet an unquestionable top priority until its usable move pool is known.
 
@@ -79,7 +79,7 @@
 **Hunt relevance: B+ — Worthwhile, but twice as rare as the 1/4,096 lines**
 
 - **Final evolution:** Blastoise.
-- **Shiny ratings:** Blastoise — **B+ standard / B+ Hidden Ability**.
+- **Best ability and shiny rating:** Torrent, **B+ shiny**.
 - **Mega:** **Mega Blastoise — A shiny rating**, with Mega Launcher.
 - **Why hunt it:** Blastoise has 530 BST, strong mixed bulk and 85 Special Attack, which correctly powers Water STAB under the old split. Mega Blastoise has 135 Special Attack, 120 Defense and 115 Special Defense; Mega Launcher can make compatible pulse moves especially strong. This is a well-rounded shiny Mega target.
 - **Caveat:** The starter's 1-in-8,192 odds make this a substantially longer hunt than the other listed lines. Mega Blastoise is only usable in the battle modes that permit Mega Evolution, not open-world real-time fights or server-run bosses.
@@ -88,7 +88,7 @@
 **Hunt relevance: B — Worthwhile**
 
 - **Final evolution:** Raticate.
-- **Shiny ratings:** **B− standard / B+ Hidden Ability** (Hustle).
+- **Best ability and shiny rating:** Hustle, **B+ shiny**.
 - **Why hunt it:** Raticate has 97 Speed and 81 Attack, and Normal is Physical, so its STAB uses the right stat. Hustle can create a stronger physical attacker, while the shiny bonus adds useful Attack and Speed.
 - **Caveat:** Hustle reduces move accuracy. Its stronger damage is not free, and Raticate remains frail and modestly statted compared with the full game roster. Guts may be more consistent if Tail Crew supports a reliable status-orb setup.
 
@@ -96,7 +96,7 @@
 **Hunt relevance: B− — Moderate**
 
 - **Final evolution:** Fearow.
-- **Shiny ratings:** **B standard / B+ Hidden Ability** (Sniper).
+- **Best ability and shiny rating:** Sniper, **B+ shiny**.
 - **Why hunt it:** Fearow has 90 Attack and 100 Speed. Normal and Flying are both Physical under the old split, so both STAB types match its Attack. Shiny stats make it a more threatening fast attacker.
 - **Caveat:** Sniper only creates a meaningful upgrade if Tail Crew offers strong high-critical-hit moves and its critical-hit mechanics are reliable. Fearow's defenses and 442 BST leave it outclassed by stronger late-game options.
 
@@ -104,7 +104,7 @@
 **Hunt relevance: Already obtained — shiny Mankey caught**
 
 - **Final evolution:** Primeape.
-- **Shiny ratings:** **B standard / B+ Hidden Ability** (Defiant).
+- **Best ability and shiny rating:** Defiant, **B+ shiny**.
 - **Why it is a good shiny:** Primeape has 105 Attack and 95 Speed, and Fighting is Physical. The +10% shiny boost strengthens the exact stats that make it a good physical attacker. Defiant can be a strong answer to opposing stat drops.
 - **Caveat:** The player already caught a Shiny Mankey, so this line does not need to be a priority hunt again unless seeking a different ability, nature or duplicate. Defiant is most valuable when an opponent actually lowers stats.
 
@@ -112,7 +112,7 @@
 **Hunt relevance: C — Low priority**
 
 - **Final evolution:** Pidgeot.
-- **Shiny ratings:** **B− standard / B− Hidden Ability**.
+- **Best ability and shiny rating:** See the individual viability guide's selected best ability and shiny grade.
 - **Mega:** **Mega Pidgeot — C+ shiny rating**, with No Guard.
 - **Why it has some value:** Pidgeot gets a respectable 10% increase to its HP, Attack, defenses and Speed. Mega Pidgeot's 121 Speed and No Guard can make certain inaccurate moves reliable.
 - **Why it is low priority here:** Normal and Flying are Physical in the old split, but Mega Pidgeot's huge 135 Special Attack does not power either STAB type. No Guard fixes accuracy, not the damage category. Its 80 Attack remains the limiting stat.
@@ -121,7 +121,7 @@
 **Hunt relevance: C — Low priority**
 
 - **Final evolution:** Butterfree.
-- **Shiny ratings:** **C standard / C Hidden Ability** (Tinted Lens).
+- **Best ability and shiny rating:** Compound Eyes, **C shiny**.
 - **Why it has a niche:** Compound Eyes can help accuracy-sensitive status support; Tinted Lens can improve resisted damaging attacks.
 - **Why it is low priority:** Bug and Flying are Physical under the old split, while Butterfree has only 45 Attack and 80 Special Attack. The shiny +10% improves its numbers but does not solve that central mismatch. This is deliberately rated **C/C**, not promoted simply for being shiny.
 
@@ -140,7 +140,7 @@
 - The odds shown are the exact line-specific wild odds supplied by the player for this ranking. The list intentionally shows each line's odds beside its own entry rather than grouping species by rate.
 - The hunt relevance combines odds and the final shiny form's practical strength. It is not just a ranking by shiny viability.
 - A line's Mega is included as a separate payoff, but Mega Evolution is restricted in Tail Crew: the official guide says it can be used in turn-based wild, trainer/story and ranked PvP battles, not open-world real-time fights or server-run boss battles.
-- Standard and Hidden Ability shiny ratings remain separate. Hidden Ability benefits may depend on rain, critical hits, opponent stat drops, or exact item availability.
+- Each species uses one selected best ability in the viability guide, with one regular and one shiny grade. The best ability may be a Hidden Ability or an ordinary ability depending on its actual value in Tail Crew. Ability effects may depend on rain, critical hits, opponent stat drops, or exact item availability.
 - The shiny +10% stat bonus does not automatically justify a higher tier. Butterfree is the explicit example: shiny C remains C because the old split still makes its STAB attacks use its poor Attack.
 - Shiny odds can be affected by the current Shiny Boost event and lures; the numbers here are the base wild odds provided for the species, before boosts.
 
