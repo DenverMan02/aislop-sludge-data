@@ -247,3 +247,12 @@ Sources checked: Bulbapedia's [List of modified Ability access](https://bulbaped
 ## Roster guide
 
 See [Roster Viability.md](Roster%20Viability.md) for Smogon-style role analyses, provisional grades, stat spreads, and team-building advice for the currently caught Pokémon.
+
+## Roster viability rating policy
+
+- Rate Pokémon against the **entire Tail Crew PvE roster/meta**, not only against the player's current collection.
+- Give **every individual species** a separate entry and separate regular/shiny grades; do not bundle different final evolutions.
+- Include **every Mega form available for an owned evolutionary line** as a separate entry, including X/Y or other alternate variants.
+- Include a Mega in the viability guide when it has a documented Pokémon Champions Mega ability; do not invent an ability for forms without one.
+- Tier conservatively. Tail Crew's +10% shiny stat bonus does **not** automatically increase a grade; raise it only when the extra stats materially improve the Pokémon's role or thresholds. Butterfree is the reference caution: C regular / C shiny because the boost does not repair its old-split STAB mismatch.
+- Keep conditional availability and unverified Tail Crew Mega implementation clearly marked.
