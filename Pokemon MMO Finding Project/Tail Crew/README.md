@@ -2,14 +2,14 @@
 
 **Game:** [Tail Crew](https://tailcrew.com/)  
 **Tracking started:** December 15, 2026  
-**Last updated:** December 15, 2026  
+**Last updated:** December 16, 2026  
 **Status:** Actively played; early Kanto progression
 
 This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, progression, mechanics, events, bugs, and open questions. Distinguish **player-observed facts** from **guide-reported information** and **working hypotheses**; the game has inconsistent documentation/UI and several mechanics are still being reverse-engineered.
 
 ## Current caught Pokémon
 
-**13 Pokémon caught.**
+**16 Pokémon caught.**
 
 | Pokémon | Current level / notes |
 |---|---|
@@ -26,6 +26,9 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Psyduck | Level 12; caught overleveled |
 | Nidoran♀ | Level not recorded; caught on an early route using the dialogue-gate bypass |
 | Nidoran♂ | Level not recorded; caught before pausing early-route sneaking |
+| Geodude | Recently caught; level not recorded |
+| Paras | Recently caught; level not recorded |
+| Zubat | Recently caught; level not recorded |
 
 Levels not listed above have not yet been recorded. Slowpoke and Psyduck were both found at level 12; Tentacool was caught at level 6 after returning to Pallet.
 
@@ -96,7 +99,7 @@ These are predictions from the Gen III model, **not yet confirmed Tail Crew dama
   - Level 40 — Skull Bash
   - Level 47 — Hydro Pump
 - The sequence matches the Gen II/III learnset, but that alone does not identify which of those two generations the game uses.
-- Crobat and Steelix were checked in the guide after the player worried they might not be implemented. The guide reportedly lists Golbat → Crobat by friendship and Onix → Steelix using a Metal Coat with a Link Stone / trade-style evolution. These methods have not yet been personally tested by the player.
+- Crobat and Steelix were checked in the guide after the player worried they might not be implemented. The guide reportedly lists Golbat → Crobat by friendship and Onix → Steelix using a Metal Coat with a Link Stone / trade-style evolution. These methods have not yet been personally tested by the player. The Tail Crew evolution guide also lists Graveler → Golem using a Link Stone; this method has not yet been personally tested by the player.
 
 ## Pokédex and regional content
 
