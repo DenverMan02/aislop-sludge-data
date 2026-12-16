@@ -323,3 +323,12 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 - The active battler also receives only half of the battle's original EXP while Exp. Share is distributing the other half, so the total party EXP is conserved across the group.
 - Tail Crew's guide also says trainer battles and Gym Leaders give 1.5× normal EXP, while wild Pokémon give half normal EXP because real-time encounters happen more quickly. The EXP Pass gives 1.5× EXP from wild and trainer battles for up to four hours daily; event boosts and the pass together are capped at 2×.
 - This split explains why leveling all six at once can make each bench Pokémon feel extremely slow. To power-level one specific Pokémon, having it fight directly avoids receiving only a 10% share in a full party.
+
+## Brock / Kanto Gym team reference (official guide checked December 15, 2026)
+
+- Tail Crew's official [Kanto Gym Leaders guide](https://tailcrew.com/articles/kanto-gym-leaders) lists all eight Kanto leaders, their Pokémon and levels, type advice, and badge/TM rewards.
+- **Brock's Tail Crew team:** Geodude Lv. 12 and Onix Lv. 14. He awards the Boulder Badge and TM39 Rock Tomb.
+- The species and levels match the classic FireRed/LeafGreen Brock lineup exactly.
+- The Tail Crew online guide does **not** publish Brock's exact movesets, held items, natures, EVs or IVs. Do not claim these match FRLG without inspecting the in-game battle or another primary source.
+- FireRed/LeafGreen reference moves: Geodude (Tackle, Defense Curl); Onix (Tackle, Bind, Rock Tomb). In the original Red/Blue games, Onix instead has Tackle, Screech and Bide. This distinction may help identify whether Tail Crew's move choices lean FRLG/Gen III or Gen I.
+- For planning, both Brock Pokémon are Rock/Ground and take 4× damage from Water and Grass attacks. Electric attacks do not affect them.
