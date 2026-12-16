@@ -248,16 +248,17 @@ Sources checked: Bulbapedia's [List of modified Ability access](https://bulbaped
 
 ## Roster guide
 
-See [Roster Viability.md](Roster%20Viability.md) for Smogon-style role analyses, provisional grades, stat spreads, and team-building advice for the currently caught Pokémon.
+See [Roster Viability.md](Roster%20Viability.md) for game-wide PvE ratings, one best ability per terminal evolution, regular/shiny grades, Mega analyses, stat spreads and team-building advice.
 
 ## Roster viability rating policy
 
-- Rate Pokémon against the **entire Tail Crew PvE roster/meta**, not only against the player's current collection.
-- Give **every individual species** a separate entry and separate regular/shiny grades; do not bundle different final evolutions.
-- Include **every Mega form available for an owned evolutionary line** as a separate entry, including X/Y or other alternate variants.
-- Include a Mega in the viability guide when it has a documented Pokémon Champions Mega ability; do not invent an ability for forms without one.
-- Tier conservatively. Tail Crew's +10% shiny stat bonus does **not** automatically increase a grade; raise it only when the extra stats materially improve the Pokémon's role or thresholds. Butterfree is the reference caution: C regular / C shiny because the boost does not repair its old-split STAB mismatch.
-- Keep conditional availability and unverified Tail Crew Mega implementation clearly marked.
+- Rate terminal evolutions against the **entire Tail Crew PvE roster/meta**, not only against the player's current collection. Split final branches such as Slowbro and Slowking remain separate.
+- Do **not** assign individual viability grades to every pre-evolution or middle stage. The guide focuses on the forms a player would realistically invest in long-term; early stages remain documented in the Pokédex/research notes where relevant.
+- Include each eligible Mega form as a separate entry, including alternate variants such as Raichu X and Raichu Y.
+- Use one selected best ability per ranked species, with one regular grade and one shiny grade. The best ability may be an ordinary ability or a Hidden Ability; access and unverified effects must be labelled honestly.
+- Use the expanded **S / A / B / C / D / E / F** scale with plus/minus modifiers. Grades are not forced into a distribution; F is reserved for a species with no dependable role.
+- Tier conservatively. Tail Crew's +10% shiny stat bonus does **not** automatically increase a grade; raise it only when the extra stats materially improve the Pokémon's role or thresholds.
+- Keep conditional availability, uncertain ability effects and unverified Mega implementation clearly marked.
 
 ## Shiny acquisition and identification (official guide checked December 15, 2026)
 
@@ -296,24 +297,16 @@ Official references:
 - [Shards explained (updated Dec 14, 2026)](https://tailcrew.com/articles/shards-explained)
 - [Older shiny guide (updated Nov 17, 2026; superseded on odds/chains)](https://tailcrew.com/articles/how-to-get-shiny-pokemon)
 
-## Expanded viability rating format (standard abilities vs Hidden Abilities)
+## Current viability guide format
 
-The Roster Viability guide now keeps ability-dependent performance separate. For every non-Mega species, track four independent grades:
-1. Standard ability, regular Pokémon.
-2. Standard ability, shiny Pokémon.
-3. Hidden Ability, regular Pokémon.
-4. Hidden Ability, shiny Pokémon.
+The Roster Viability guide ranks terminal evolutionary forms and eligible Mega forms only. It excludes routine pre-evolution and middle-stage entries such as Kakuna, Metapod, Nidorina and Wartortle. Each ranked species has one selected best ability and one regular/shiny grade pair using the S–F scale. Mega variants retain separate entries and use their own Mega ability.
 
-Do not combine standard and Hidden Ability performance into a single grade. Use the actual ability shown in Tail Crew as the authority; conventional species ability lists are reference material only until confirmed in-game. Rate the ability's real PvE value, including whether its effect is consistent, conditional, weather-dependent, or reliant on specific move/item access.
-
-Every Mega form remains a separate species/form entry. Since the Mega ability replaces the base Pokémon's standard or Hidden Ability during Mega Evolution, rate each Mega separately with its fixed Mega ability (regular and shiny), and do not invent an HA Mega rating. Keep alternate Mega variants (such as Raichu X and Raichu Y) separate.
-
-Shiny grades must remain conservative. Tail Crew's +10% to all stats does not automatically promote a Pokémon: only change the tier when the bonus meaningfully changes its game-wide role or performance. Butterfree remains the cautionary example: regular and shiny grades stay the same because the stat boost does not fix the mismatch between its low Attack and Physical Bug/Flying STAB.
+The shiny +10% stat bonus is considered, but it does not automatically raise a grade. The current guide is intentionally conservative; no species is assigned F merely to fill the bottom tier.
 
 
 ## Shiny hunt priority rankings
 
-See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-line ranked shiny hunt list. Each entry carries its own base shiny odds and practical hunt relevance, taking regular/Hidden Ability shiny grades and eligible Mega forms into account. The starter odds differ from the standard owned species; the file lists odds beside each individual line and does not group the odds into generic species lists.
+See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-line ranked shiny hunt list. Each entry carries its own base shiny odds and practical hunt relevance, taking the terminal form's current shiny grade and eligible Mega payoff into account. The starter odds differ from the standard owned species; the file lists odds beside each individual line and does not group the odds into generic species lists.
 
 ## EXP Share distribution (official guide checked December 15, 2026)
 
@@ -360,7 +353,7 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 
 - **Player-observed:** Nidoran♀ was caught after using the dialogue-gate bypass to reach an early route.
 - The player reports the Nidoran line's base wild shiny odds as **1 in 4,096**.
-- Add the female line as three individual roster entries: Nidoran♀, Nidorina, and Nidoqueen. Keep all three separate in the viability guide and use four grades per species (standard regular, standard shiny, Hidden Ability regular, Hidden Ability shiny).
+- Record all three evolution stages in the research notes, but only rank Nidoqueen in the viability guide; the guide intentionally excludes routine pre-evolution and middle-stage grades.
 - Reference stats (HP / Atk / Def / SpA / SpD / Spe): Nidoran♀ 55/47/52/40/40/41 (275 BST); Nidorina 70/62/67/55/55/56 (365 BST); Nidoqueen's **pre-Gen-VI** stats are 90/82/87/75/85/76 (495 BST). Nidoqueen's Attack was later raised from 82 to 92.
 - Reference abilities: Nidoran♀ and Nidorina — Poison Point / Rivalry, Hidden Ability Hustle. Nidoqueen — Poison Point / Rivalry, Hidden Ability Sheer Force. Verify the exact ability list in Tail Crew's Summary before treating all slots as confirmed.
 - Nidoqueen's Poison and Ground STAB types are both Physical under the current working old-split model, so both use its pre-Gen-VI 82 Attack. Sheer Force may be a valuable Hidden Ability because it boosts eligible attacks with secondary effects, but its exact move compatibility and effect in Tail Crew are untested.
@@ -381,7 +374,7 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 
 - **Player-observed:** Nidoran♂ has now been caught. The player says they are done using the early-route sneaking method for now.
 - The player previously reported both Nidoran lines have base wild shiny odds of **1 in 4,096**. Keep the male and female lines separate in shiny-hunt rankings because they evolve into different final Pokémon (Nidoking versus Nidoqueen) and have different stats/roles.
-- Add three individual viability entries for the male line: Nidoran♂, Nidorino and Nidoking.
+- Record the full evolution line in the research notes, but only rank Nidoking in the viability guide; the guide intentionally excludes routine pre-evolution and middle-stage grades.
 - Reference stats (HP / Atk / Def / SpA / SpD / Spe): Nidoran♂ 46/57/40/40/40/50 (273 BST); Nidorino 61/72/57/55/55/65 (365 BST); Nidoking's **pre-Gen-VI** stats are 81/92/77/85/75/85 (495 BST). Nidoking's Attack was later raised from 92 to 102.
 - Reference Gen III ability access: Poison Point was the ordinary ability; Rivalry was added in Gen IV, while Hustle (Nidoran♂/Nidorino) and Sheer Force (Nidoking) are Hidden Abilities. Given Tail Crew's apparently older ordinary ability pools with newer Hidden Abilities, do not assume Rivalry is available unless it appears on the in-game Summary.
 - Nidoking's Poison and Ground STAB types are both Physical in the current working old-split model, using 92 Attack. Sheer Force may be a strong Hidden Ability thanks to eligible coverage moves, but the exact Tail Crew move pool and effect need testing.
