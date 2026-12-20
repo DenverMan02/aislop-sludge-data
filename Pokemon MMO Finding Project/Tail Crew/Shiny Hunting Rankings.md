@@ -1,7 +1,8 @@
 # Tail Crew — Shiny Hunting Rankings
 
 **Last revised:** December 20, 2026  
-Physical categories use Attack and special categories use Special Attack; the standard Generation III defensive pairing is Defense versus physical moves and Special Defense versus special moves, but Tail Crew's defensive-side formula still needs testing,
+**Purpose:** Prioritize shiny hunts using both the actual wild shiny odds for each line and the practical value of its terminal shiny form. This is a hunt-priority list, not a second per-stage viability ranking.  
+**Combat model:** Tail Crew uses Generation III type-based categories (not the later move-by-move split): Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost and Steel use Attack; Fire, Water, Grass, Electric, Psychic, Ice, Dragon and Dark use Special Attack. Tail Crew documents 1.5× STAB. Fairy was added later; its attacking category should only be assigned from Tail Crew-specific evidence.
 
 > **How to read this:** The viability grade is the game-wide regular/shiny grade from [Roster Viability.md](Roster%20Viability.md), using one selected best ability per species. This list ranks evolutionary lines, not every individual stage. Mega forms are listed separately because they can change a line's payoff, but their availability is limited to supported battle modes.
 
@@ -13,6 +14,14 @@ Physical categories use Attack and special categories use Special Attack; the st
 - **D — Low priority:** Poor payoff relative to the odds; catch one if convenient.
 - **E — Collection-only:** Very weak battle payoff; do not prioritize as a serious hunt.
 - **Already obtained:** The player already has a shiny in this line; repeat hunting is mainly for a different nature, ability or duplicate.
+
+## Newly acquired lines awaiting odds and ranking
+
+- **Clefairy → Clefable** — caught; base shiny odds not yet recorded from Tail Crew's Pokédex.
+- **Sandshrew → Sandslash** — caught; base shiny odds not yet recorded from Tail Crew's Pokédex.
+- **Ekans → Arbok** — caught; base shiny odds not yet recorded from Tail Crew's Pokédex.
+
+These lines are not assigned hunt priorities until their in-game odds and viability have been checked.
 
 ## Ranked shiny hunts
 
