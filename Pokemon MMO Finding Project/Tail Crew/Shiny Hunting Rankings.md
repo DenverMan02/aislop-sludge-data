@@ -1,6 +1,6 @@
 # Tail Crew — Shiny Hunting Rankings
 
-**Last revised:** December 16, 2026  
+**Last revised:** December 20, 2026  
 **Purpose:** Prioritize shiny hunts using both the actual wild shiny odds for the line and the practical value of its terminal shiny form. This is a hunt-priority list, not a second per-stage viability ranking.
 
 > **How to read this:** The viability grade is the game-wide regular/shiny grade from [Roster Viability.md](Roster%20Viability.md), using one selected best ability per species. This list ranks evolutionary lines, not every individual stage. Mega forms are listed separately because they can change a line's payoff, but their availability is limited to supported battle modes.
@@ -153,14 +153,16 @@
 - **Why it is a poor hunt:** Bug and Flying are Physical under the old split, while Butterfree has only 45 Attack and 80 Special Attack. The shiny +10% improves its stats but does not fix the STAB mismatch. This is deliberately rated **E/E**, not promoted for being shiny.
 
 ### 17. Jigglypuff line — 1 in 5,120
-**Hunt relevance: E — Collection-only (not yet caught)**
+**Hunt relevance: D — Low priority (not yet caught)**
 
-- **Observed species:** Jigglypuff. Tail Crew displays it as **pure Normal-type**.
+- **Observed species:** Jigglypuff. Following Tail Crew's Fairy-type addition, it is now displayed as **Normal/Fairy**.
 - **Terminal evolution:** Wigglytuff.
-- **Reference Wigglytuff stats:** 140 / 70 / 45 / 75 / 50 / 45 — **425 BST** using pre-Gen-VI stats.
-- **Why it has a niche:** Wigglytuff has enormous HP and reasonable Attack/Special Attack. Normal STAB is Physical under Tail Crew's old type-based split, using 70 Attack.
-- **Why it is a poor hunt:** It is slow (45 Speed), its defenses are weak (45 Defense / 50 Special Defense), and its 425 BST is modest for a terminal evolution. Its ability and move set have not been confirmed well enough to assign a viability grade.
-- **Shiny odds:** 1 in 5,120, matching Tail Crew's official Easy rarity tier. At these odds and with this payoff, the line is not worth actively targeting for battle strength.
+- **Reference Wigglytuff stats:** 140 / 70 / 45 / 75 / 50 / 45 — **425 BST** using the Generation III data baseline.
+- **Defensive update:** Normal/Fairy removes the old Fighting weakness (Fighting is now neutral), resists Bug and Dark, and is immune to Ghost and Dragon. It is newly weak to Poison and Steel. Wigglytuff's enormous 140 HP makes those immunities and resistances useful, so its defensive profile is meaningfully better than the old pure-Normal assessment.
+- **Remaining limitations:** Its 45 Defense, 50 Special Defense and 45 Speed are unchanged. Normal STAB remains Physical under Tail Crew's observed old type-based split and uses 70 Attack. The Fairy-type addition does not itself add later-generation moves: keep its movepool on the Generation III baseline and do not assume new Fairy coverage.
+- **Ability caveat:** Do not assign a later-generation standard ability such as Competitive. Use the established Generation III regular-ability / Generation V Hidden Ability data rule, and leave the best ability ungraded until its in-game ability is confirmed.
+- **Why it remains low priority:** The defensive upgrade gives Wigglytuff a real niche and lifts the line out of collection-only status, but its low Speed, weak raw defenses, modest 425 BST and unconfirmed practical moveset still make it a low-priority hunt rather than an active target.
+- **Shiny odds:** 1 in 5,120, matching Tail Crew's official Easy rarity tier.
 
 ## Practical hunting priorities
 
@@ -170,7 +172,7 @@
 
 **Opportunistic targets:** Squirtle, Tentacool, Psyduck, Geodude, Rattata and Spearow. These can become useful shiny additions, but their limitations or lower overall grades make them secondary.
 
-**Low-priority targets:** Paras and Pidgey. **Collection-only:** Caterpie and Jigglypuff. Their battle payoffs do not justify prioritizing them over the stronger lines.
+**Low-priority targets:** Paras, Pidgey and Jigglypuff. **Collection-only:** Caterpie. Jigglypuff's new Fairy typing improves its defensive utility, but its unchanged Generation III movepool and modest stats keep it out of the higher-priority group.
 
 **Already completed:** Mankey. The player already has a Shiny Mankey; only seek another if chasing a specific ability/nature or another copy.
 
