@@ -7,9 +7,9 @@
 
 This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, progression, mechanics, events, bugs, and open questions. Distinguish **player-observed facts** from **guide-reported information** and **working hypotheses**; the game has inconsistent documentation/UI and several mechanics are still being reverse-engineered.
 
-## Current caught Pokémon
+## Current Pokémon roster
 
-**16 Pokémon caught.**
+**17 Pokémon owned (16 caught + 1 purchased).**
 
 | Pokémon | Current level / notes |
 |---|---|
@@ -29,6 +29,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Geodude | Recently caught; level not recorded |
 | Paras | Recently caught; level not recorded |
 | Zubat | Recently caught; level not recorded |
+| Magikarp | Purchased; level not recorded; planned evolution target: Gyarados |
 
 Levels not listed above have not yet been recorded. Slowpoke and Psyduck were both found at level 12; Tentacool was caught at level 6 after returning to Pallet.
 
@@ -36,6 +37,7 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 
 - The player reached **Rival 1.5** and barely won while underleveled.
 - Defeated **Super Nerd Miguel in Mt. Moon**.
+- Purchased **Magikarp**; its eventual evolution, **Gyarados**, has been added to the viability guide.
 - Chose the **Helix Fossil** over the Dome Fossil, expecting Omastar to be the more viable revival. This is the player's strategic choice, not yet a tested Tail Crew viability conclusion.
 - Player's team was around **levels 4–7**; the rival used two Pokémon at **level 9**. The player won using a full six-Pokémon team.
 - Wild battles are reported to use real-time combat, while rival battles use turn-based combat.
