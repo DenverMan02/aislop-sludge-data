@@ -44,11 +44,18 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 - Surf encounters can appear early because of how overworld encounters are calculated; the player encountered Surf-accessible Pokémon before normal Surf progression.
 - After Rival 1.5, the trainer-battle camera reportedly failed to return to its normal overworld orientation. This also rotated the effective movement directions and made movement difficult. Whether a reload fully fixes this is not yet confirmed.
 
-## Battle mechanics: no physical/special split
+## Battle mechanics: Generation III type-based categories
 
-Tail Crew does **not** use a physical/special move-category split. Do not classify moves as Physical or Special by type, and do not infer that a move uses Attack or Special Attack from the Generation III type-based category rules. The same caution applies when interpreting incoming damage against Defense versus Special Defense: do not import a main-series category model without direct Tail Crew evidence.
+Tail Crew does **not** use the Generation IV move-by-move physical/special split. It uses the older **Generation III type-based category system**: a move's type determines whether it is physical or special. This distinction matters: "no physical/special split" does **not** mean Attack and Special Attack are interchangeable or that move type is irrelevant.
 
-Keep the six displayed base stats as source data, but assess actual damage and defensive-stat usage only from Tail Crew-specific observations or reliable game-specific documentation. Earlier notes that assigned move categories by type were incorrect and are superseded by this section.
+Tail Crew's [type-matchups guide](https://tailcrew.com/articles/type-matchups) explicitly documents the legacy categories and a **1.5× same-type attack bonus (STAB)**. For the original 17 types:
+
+- **Physical:** Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost, and Steel. These moves use Attack against Defense.
+- **Special:** Fire, Water, Grass, Electric, Psychic, Ice, Dragon, and Dark. These moves use Special Attack against Special Defense.
+
+The game has since added Fairy typing, which was not included in that 17-type guide. Do not assume Fairy's category or the availability of Fairy moves from later main-series games without Tail Crew-specific confirmation.
+
+Use these Generation III category rules when assessing the legacy Kanto movepools. Do not apply Generation IV-or-later move-by-move categories. The complete Tail Crew damage formula and any deviations from the documented rules still warrant direct battle testing.
 
 ### Kanto Pokémon data baseline
 
@@ -66,7 +73,7 @@ Keep the six displayed base stats as source data, but assess actual damage and d
 
 ### Damage-model verification
 
-The actual damage formula and the way Tail Crew uses Attack, Defense, Special Attack, and Special Defense still require game-specific testing. Do not label a move Physical/Special or infer its damage stat from its type. Record observed damage, attacker stats, defender stats, move power, type effectiveness, and ability effects separately.
+The full damage formula still needs game-specific testing, but the category mapping is documented: physical-type moves use Attack versus Defense, and special-type moves use Special Attack versus Special Defense. Record observed damage, attacker stats, defender stats, move power, STAB, type effectiveness, and ability effects separately.
 
 ## Abilities and stat display
 
@@ -189,7 +196,7 @@ Sources checked: Bulbapedia's [List of modified Ability access](https://bulbaped
 - **Player-observed:** Mega Beedrill gains **110 total base-stat points** over Tail Crew's regular Beedrill.
 - This matches the pre-Generation VI Beedrill base stats: **65 / 80 / 40 / 45 / 80 / 75 = 385 BST**. Mega Beedrill has **65 / 150 / 40 / 15 / 80 / 145 = 495 BST**, a +110 increase.
 - In Generation VI, regular Beedrill's Attack was increased from 80 to 90, raising its BST to 395. Against that modern base form, Mega Beedrill's 495 BST is only +100.
-- **Interpretation:** This is strong evidence that Tail Crew uses Beedrill's pre-Gen-VI base stats, while still including its later-introduced Mega Evolution. Do not conclude the entire Pokédex uses one uniform stat generation from this single species; use other Pokémon with known historical stat changes to test consistency.
+**Interpretation:** This is strong evidence that Tail Crew uses Beedrill's pre-Gen-VI base stats while using the official Generation VI Mega Beedrill spread for its Mega form. The Mega's 495 BST is therefore **110 points above** Tail Crew's 385-BST base Beedrill; do not force the Mega increase down to +100. Mega Pidgeot is another example: its Generation VI Mega spread totals 579, which is 110 above Tail Crew's Generation III Pidgeot baseline of 469. Keep base-form and Mega-form stat eras separate rather than normalizing every Mega to a fixed +100.
 
 ## TM moves and Blizzard observation
 
@@ -346,7 +353,7 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 - Record all three evolution stages in the research notes, but only rank Nidoqueen in the viability guide; the guide intentionally excludes routine pre-evolution and middle-stage grades.
 - Reference stats (HP / Atk / Def / SpA / SpD / Spe): Nidoran♀ 55/47/52/40/40/41 (275 BST); Nidorina 70/62/67/55/55/56 (365 BST); Nidoqueen's **pre-Gen-VI** stats are 90/82/87/75/85/76 (495 BST). Nidoqueen's Attack was later raised from 82 to 92.
 - Reference abilities: Nidoran♀ and Nidorina — Poison Point / Rivalry, Hidden Ability Hustle. Nidoqueen — Poison Point / Rivalry, Hidden Ability Sheer Force. Verify the exact ability list in Tail Crew's Summary before treating all slots as confirmed.
-- Nidoqueen's Generation III stats are 90 / 82 / 87 / 75 / 85 / 76 (495 BST). Do not infer which offensive stat its Poison- or Ground-type moves use from their types; Tail Crew has no physical/special split. Sheer Force may be a valuable Hidden Ability because it boosts eligible moves with secondary effects, but its exact move compatibility and effect in Tail Crew are untested.
+- Nidoqueen's Generation III stats are 90 / 82 / 87 / 75 / 85 / 76 (495 BST). Poison and Ground are physical types under the Generation III category rules, so its STAB moves use 82 Attack; its 75 Special Attack supports special coverage. Sheer Force may be a valuable Hidden Ability because it boosts eligible moves with secondary effects, but its exact move compatibility and effect in Tail Crew are untested.
 
 
 
@@ -357,7 +364,7 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 - Jigglypuff has not been added to the caught roster; treat it as a discovered shiny-hunt candidate only.
 - Its final evolution, Wigglytuff, retains the Generation III base stats of 140 / 70 / 45 / 75 / 50 / 45 (425 BST).
 - **Defensive typing:** Normal/Fairy makes Fighting neutral, resists Bug and Dark, and grants immunities to Ghost and Dragon. Poison and Steel become weaknesses. This is a meaningful defensive improvement, especially alongside Wigglytuff's 140 HP; however, its 45 Defense, 50 Special Defense and 45 Speed remain unchanged.
-- Keep the Kanto data baseline intact: Generation III stats, regular abilities and movepools, plus Generation V Hidden Abilities. The Fairy-type addition does not imply later-generation move or ability additions. Tail Crew has no physical/special split, so do not infer which stat Wigglytuff's Normal- or Fairy-type moves use; check its actual in-game moves and damage.
+- Keep the Kanto data baseline intact: Generation III stats, regular abilities and movepools, plus Generation V Hidden Abilities. The Fairy-type addition does not imply later-generation move or ability additions. Normal is a physical type under the Generation III category rules, so Normal-type moves use Attack; Fairy's category and any Fairy move access need Tail Crew-specific confirmation.
 - Shiny hunt assessment: provisional **D / low priority**. The defensive upgrade gives Wigglytuff a genuine niche and moves it above collection-only status, but its slow Speed, low raw defenses, modest BST and unconfirmed practical moveset still limit its overall payoff.
 - Do not assume Competitive is available as a regular ability; it is a later-generation ability. Use only the Generation III regular-ability / Generation V Hidden Ability baseline unless in-game data proves otherwise.
 
@@ -369,5 +376,5 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 - Record the full evolution line in the research notes, but only rank Nidoking in the viability guide; the guide intentionally excludes routine pre-evolution and middle-stage grades.
 - Reference stats (HP / Atk / Def / SpA / SpD / Spe): Nidoran♂ 46/57/40/40/40/50 (273 BST); Nidorino 61/72/57/55/55/65 (365 BST); Nidoking's **pre-Gen-VI** stats are 81/92/77/85/75/85 (495 BST). Nidoking's Attack was later raised from 92 to 102.
 - Reference Gen III ability access: Poison Point was the ordinary ability; Rivalry was added in Gen IV, while Hustle (Nidoran♂/Nidorino) and Sheer Force (Nidoking) are Hidden Abilities. Given Tail Crew's apparently older ordinary ability pools with newer Hidden Abilities, do not assume Rivalry is available unless it appears on the in-game Summary.
-- Nidoking's Generation III stats include 92 Attack, 85 Special Attack, and 85 Speed. Tail Crew has no physical/special split, so do not infer which offensive stat its Poison- or Ground-type moves use from their types. Sheer Force may be a strong Hidden Ability thanks to eligible coverage moves, but the exact Tail Crew move pool and effect need testing.
+- Nidoking's Generation III stats include 92 Attack, 85 Special Attack, and 85 Speed. Poison and Ground are physical types under the Generation III category rules, so its STAB moves use Attack; its 85 Special Attack supports special coverage. Sheer Force may be a strong Hidden Ability thanks to eligible coverage moves, but the exact Tail Crew move pool and effect need testing.
 - The male line has no Mega form in the current documented Mega set; do not add a Mega entry.
