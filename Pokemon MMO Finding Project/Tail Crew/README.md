@@ -9,7 +9,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 
 ## Current Pokémon roster
 
-**26 Pokémon owned.**
+**28 Pokémon owned.**
 
 | Pokémon | Current level / notes |
 |---|---|
@@ -34,6 +34,8 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Sandshrew | Newly caught; level not recorded |
 | Ekans | Newly caught; level not recorded |
 | Bellsprout | Newly caught; level not recorded; eventual evolution: Victreebel |
+| Growlithe | Newly caught; level not recorded; eventual evolution: Arcanine |
+| Vulpix | Newly caught; level not recorded; eventual evolution: Ninetales |
 | Meowth | Newly caught; level not recorded; eventual evolution: Persian |
 | Magikarp | Purchased; level not recorded; planned evolution target: Gyarados |
 | Oddish | Newly caught on Route 24; level not recorded; eventual branches: Vileplume or Bellossom |
@@ -49,6 +51,7 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 - Newly caught **Clefairy, Sandshrew and Ekans**; their levels have not yet been recorded.
 - After defeating one Nugget Bridge trainer to improve the view of Route 24's grass, the player spotted and caught **Oddish and Abra** early; their levels have not yet been recorded.
 - Later route exploration added **Bellsprout and Meowth**; their levels have not yet been recorded.
+- Further exploration added **Growlithe and Vulpix**; their levels have not yet been recorded. Their terminal forms, Arcanine and Ninetales, are now included in the viability guide.
 - A **level 18 Doduo** was obtained after reaching the Christmas-present area beyond a Cut tree. Spearow is retired from the active team but remains owned.
 - Chose the **Helix Fossil** over the Dome Fossil, expecting Omastar to be the more viable revival. This is the player's strategic choice, not yet a tested Tail Crew viability conclusion.
 - Player's team was around **levels 4–7**; the rival used two Pokémon at **level 9**. The player won using a full six-Pokémon team.
@@ -59,6 +62,8 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 - **Celadon Department Store:** floor 2 has a TM shop and basic shop (including Brick Break and Dig); floor 3 has a Counter tutor; floor 4 sells Link Stones and Poké Dolls; floor 5 sells vitamins and X items. Floor 6 had collision issues and unusable vending machines. The player purchased **Brick Break** and a **Link Stone**.
 - **Coin Case correction:** in Tail Crew, the Coin Case is in the building immediately to the **left of the Celadon Restaurant**, not inside the restaurant.
 - **Game Corner:** eggs and Pokémon can be purchased through shard exchanges. The player spent 10,800 Pokédollars on 12 Abra shards (900 each) and received a second Abra. Porygon and Dratini were among the familiar prize Pokémon observed.
+- **Trainer ambush / respawn:** the player was defeated by an old-man trainer with a level 20 Pokémon and a little-girl trainer with level 24 Pokémon; the defeat sent the player back to **Saffron City**.
+- **TM acquisition:** the player obtained **TM Return**. Its exact source and purchase cost have not yet been recorded.
 - After Rival 1.5, the trainer-battle camera reportedly failed to return to its normal overworld orientation. This also rotated the effective movement directions and made movement difficult. Whether a reload fully fixes this is not yet confirmed.
 
 ## Player-observed upgrade and utility prices
@@ -110,6 +115,7 @@ Use these Generation III category rules when assessing the legacy Kanto movepool
 - **Player-confirmed battle category:** Fairy-type attacks use Special Attack in Tail Crew. This is now a Tail Crew-specific observation, not an assumption imported from later main-series mechanics.
 - **Generation III reference:** Clefairy learns Moonlight at level 37 and Meteor Mash at level 45. Meteor Mash is Steel-type and physical; the Gen III reference values are 100 BP / 85% accuracy. So yes, the cosmic pink puff legitimately gets Meteor Mash in the Gen III level-up data. Check Tail Crew's displayed BP and level access before assuming the older move values are unchanged.
 - **Player-observed move availability changes:** Mega Punch is now listed/available for the player's **Shiny Mankey**, and Mega Kick for **Pikachu**. The exact in-game unlock method has not been established. Both moves are Normal-type physical attacks; they are non-STAB for Mankey and Pikachu respectively.
+- **Player-observed TM:** Return has been acquired. Under the Generation III type-based categories, Normal is physical and Return uses Attack; its exact Tail Crew move power/availability should be checked in-game.
 - These observations help identify the underlying data generation and type updates, but do not establish every detail of Tail Crew's damage formula.
 
 ### Fairy typing update (official Tail Crew announcement)
@@ -131,6 +137,7 @@ The attacking-stat category mapping and 1.5× STAB are documented by Tail Crew. 
 - Mega Evolution may change a Pokémon's ability; do not assume this means abilities are exclusive to Megas.
 - A displayed stat total of **88** for Squirtle was initially mistaken for its base stat total. The player realized this number is a level-/evolution-adjusted stat total used to compare stat differences between evolutionary stages; it is **not** Squirtle's actual BST.
 - **Player clarification (December 20, 2026): friendship gain is limited separately for each individual Pokémon per day**, not by one shared party-wide cap. This means multiple friendship evolutions can each progress against their own daily limit. The exact amount and reset time remain unconfirmed.
+- **Player-observed status interaction:** Static can paralyze an Electric-type Pokémon in Tail Crew. This matches the pre-Generation VI rule set; modern main-series games made Electric-types immune to paralysis from Static and some other sources starting in Generation VI. Treat the observation as confirmation of this specific interaction, not proof that every status immunity is implemented using Generation III rules.
 
 ## Evolutions and learnsets
 
