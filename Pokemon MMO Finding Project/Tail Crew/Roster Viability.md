@@ -1,8 +1,9 @@
 # Tail Crew — Individual Pokémon Viability Guide
 
-**Last revised:** December 16, 2026  
+**Last revised:** December 20, 2026  
 **Scope:** The terminal evolution(s) of the currently tracked owned lines, plus eligible Mega forms. Pre-evolutions and middle stages are deliberately excluded from the viability rankings.  
-**Meta:** Tail Crew's observed old type-based Physical/Special split, Generation III base stats for non-Mega species, Generation III regular ability pools, Generation V Hidden Ability pools, Generation VI Mega-era stats and abilities, and +10% shiny stat bonus.
+**Data baseline:** Generation III base stats, regular abilities and movepools for Kanto species; Generation V Hidden Abilities; Generation VI Mega-era stats and abilities; and Tail Crew's +10% shiny stat bonus.  
+**Combat-model caution:** Tail Crew has no physical/special split. Do not assign moves to Attack or Special Attack based on type. Existing grades that relied on the previous type-based assumption remain provisional pending actual Tail Crew damage testing.
 
 > **Rating philosophy:** Grades estimate game-wide Tail Crew PvE usefulness, not merely how a Pokémon compares with the player's current collection. The guide ranks the Pokémon a player would realistically invest in long-term: terminal evolutions and their eligible Mega forms. Branch evolutions such as Slowbro and Slowking remain separate. Each entry lists one best ability and one regular/shiny grade pair.
 
@@ -31,7 +32,7 @@ Every entry has:
 
 This deliberately avoids separate ordinary-ability and Hidden Ability rankings. The selected ability may be a Hidden Ability; naming it does not mean it is easy to obtain. Where Tail Crew's actual ability display or effect has not been confirmed, the selection is provisional and is labelled accordingly.
 
-A shiny grade does **not** automatically rise. A flat +10% stat increase may improve a Pokémon without changing its matchup range or fixing a fundamental flaw. Butterfree remains E/E because its poor Attack makes its Physical Bug/Flying STAB weak under the observed old type-based split.
+A shiny grade does **not** automatically rise. A flat +10% stat increase may improve a Pokémon without changing its matchup range or fixing a fundamental flaw. Butterfree remains provisionally E/E because its low overall stats, limited bulk and mediocre Speed constrain its value; do not use an assumed Bug/Flying-to-Attack mapping as evidence.
 
 **Mega forms are separate entries.** A Mega's ability replaces the base species' ability while Mega Evolved, so its table shows the Mega ability's regular and shiny grades. Mega grades are conditional on the form and ability functioning as documented, and on Mega Evolution being available in that battle mode.
 
@@ -74,7 +75,7 @@ Mega grades are conditional (*) on the Tail Crew transformation, stats and abili
 
 ## Individual terminal-evolution analyses
 
-Stat order is **HP / Attack / Defense / Sp. Atk / Sp. Def / Speed**. Ordinary species use pre-Gen-VI stats where later generations changed them. Under the working old-split model, a move's type determines whether it uses Attack or Special Attack.
+Stat order is **HP / Attack / Defense / Sp. Atk / Sp. Def / Speed**. Ordinary species use Generation III stats where later generations changed them. Tail Crew has no physical/special split: do not infer which offensive or defensive stat a move uses from its type. Role descriptions below use raw stat spreads and known ability effects; offensive ratings remain provisional until move damage is tested in Tail Crew.
 
 ### Nidoqueen
 
@@ -82,11 +83,11 @@ Stat order is **HP / Attack / Defense / Sp. Atk / Sp. Def / Speed**. Ordinary sp
 **Rating:** B regular / B+ shiny  
 **Type:** Poison / Ground  
 **Pre-Generation VI base stats:** 90 / 82 / 87 / 75 / 85 / 76 — **495 BST**  
-**Role:** Bulky physical dual-STAB attacker
+**Role:** Bulky attacker / mixed utility
 
-Nidoqueen's 90 HP, 87 Defense and 85 Special Defense give it useful mixed bulk. Its 82 Attack powers both STAB types under the old split because Poison and Ground are Physical. Ground typing also grants an Electric immunity.
+Nidoqueen's 90 HP, 87 Defense and 85 Special Defense give it useful mixed bulk. Its 82 Attack and 75 Special Attack are its raw offensive stats; Tail Crew has no physical/special split, so Poison- and Ground-type moves cannot be assigned to either stat by type alone. Ground typing also grants an Electric immunity.
 
-Sheer Force is the standout candidate if it is obtainable and works normally: it boosts eligible damaging moves with secondary effects while removing those effects. The actual Tail Crew move pool and compatible moves still need testing. Nidoqueen is a useful bulky attacker, but its 76 Speed and merely solid Attack keep it below the top offensive tier. The shiny boost improves its bulk and damage without making it a fast sweeper.
+Sheer Force is the standout candidate if it is obtainable and works normally: it boosts eligible damaging moves with secondary effects while removing those effects. The actual Tail Crew move pool and compatible moves still need testing. Nidoqueen is a useful bulky attacker, but its 76 Speed and overall stat profile keep it below the top offensive tier. The shiny boost improves its stats without making it a fast sweeper.
 
 ### Nidoking
 
@@ -96,7 +97,7 @@ Sheer Force is the standout candidate if it is obtainable and works normally: it
 **Pre-Generation VI base stats:** 81 / 92 / 77 / 85 / 75 / 85 — **495 BST**  
 **Role:** Fast mixed attacker / coverage breaker
 
-Nidoking is the more offensive counterpart to Nidoqueen. Its 92 Attack and 85 Speed are better suited to attacking, and both Poison and Ground STAB use its stronger Attack under the old split. Its broad coverage potential is a major part of its value.
+Nidoking is the more offensive counterpart to Nidoqueen. Its 92 Attack, 85 Special Attack and 85 Speed give it a stronger overall offensive spread. Tail Crew has no physical/special split, so do not assume its Poison- or Ground-type moves use Attack based on their types. Its broad Generation III coverage potential is a major part of its value.
 
 Sheer Force may turn compatible coverage moves into strong attacks, but that ceiling depends on move availability and correct ability implementation in Tail Crew. The shiny boost improves the Attack, Speed and mixed bulk that matter most. This is one of the better investments in the currently ranked roster, but its A− shiny grade remains provisional until the usable move pool is established.
 
@@ -106,9 +107,9 @@ Sheer Force may turn compatible coverage moves into strong attacks, but that cei
 **Rating:** C+ regular / B− shiny  
 **Type:** Fighting  
 **Base stats:** 65 / 105 / 60 / 60 / 70 / 95 — **455 BST**  
-**Role:** Fast physical attacker
+**Role:** Fast attacker
 
-Primeape has a strong 105 Attack and 95 Speed for a physical Fighting type. Defiant can punish opposing stat drops, but that benefit is conditional; if enemies rarely lower stats, its practical value falls. Its 455 BST and relatively ordinary bulk keep it below the more complete final forms. The shiny bonus improves the Attack and Speed that define its role.
+Primeape has a strong 105 Attack and 95 Speed, giving it an appealing raw offensive stat and speed profile. Tail Crew has no physical/special split, so do not assume its Fighting-type moves use Attack. Defiant can punish opposing stat drops, but that benefit is conditional; if enemies rarely lower stats, its practical value falls. Its 455 BST and relatively ordinary bulk keep it below the more complete final forms.
 
 Primeape is treated as the terminal form currently tracked in this Tail Crew line; do not assume a later evolution is implemented without checking the in-game evolution data.
 
@@ -118,9 +119,9 @@ Primeape is treated as the terminal form currently tracked in this Tail Crew lin
 **Rating:** B+ regular / A− shiny  
 **Type:** Water / Psychic  
 **Base stats:** 95 / 75 / 110 / 100 / 80 / 30 — **490 BST**  
-**Role:** Physical wall / bulky special attacker
+**Role:** Bulky pivot / defensive utility
 
-Water and Psychic are both Special under the old split, matching Slowbro's 100 Special Attack. Its 110 Defense gives it a strong physical-wall profile, while Regenerator adds valuable sustain when switching is practical. The 30 Speed is a major limitation, so this is a durable pivot rather than a sweeper. The shiny boost improves its bulk and offensive stat enough to make the role more dependable, but it does not fix the low Speed.
+Slowbro has 110 Defense, 80 Special Defense and 100 Special Attack. Its 110 Defense is a notable raw stat advantage, while Regenerator adds valuable sustain when switching is practical. Tail Crew has no physical/special split, so do not translate its Defense value into a specific incoming-move category without testing. The 30 Speed is a major limitation, so this is a durable pivot rather than a sweeper.
 
 ### Slowking
 
@@ -128,9 +129,9 @@ Water and Psychic are both Special under the old split, matching Slowbro's 100 S
 **Rating:** B+ regular / A− shiny  
 **Type:** Water / Psychic  
 **Base stats:** 95 / 75 / 80 / 100 / 110 / 30 — **490 BST**  
-**Role:** Special wall / bulky special attacker
+**Role:** Bulky pivot / defensive utility
 
-Slowking shares Slowbro's strong Special Attack and typing, but shifts its bulk toward 110 Special Defense rather than 110 Defense. Regenerator supports repeated switching and makes it a durable special pivot. Like Slowbro, its very low Speed means it should be valued for staying power and role compression, not sweeping. The shiny boost improves its bulk and Special Attack.
+Slowking shares Slowbro's 100 Special Attack, but shifts its defensive stat spread toward 110 Special Defense rather than 110 Defense. Regenerator supports repeated switching and makes it a durable pivot. Tail Crew has no physical/special split, so do not label this a special wall or assume which incoming moves are checked by Special Defense without testing. Like Slowbro, its very low Speed means it should be valued for staying power and role compression, not sweeping.
 
 ### Tentacruel
 
@@ -138,9 +139,9 @@ Slowking shares Slowbro's strong Special Attack and typing, but shifts its bulk 
 **Rating:** C+ regular / B− shiny  
 **Type:** Water / Poison  
 **Base stats:** 80 / 70 / 65 / 80 / 120 / 100 — **515 BST**  
-**Role:** Fast special tank / utility
+**Role:** Fast defensive utility
 
-Tentacruel has a useful 120 Special Defense and 100 Speed, plus 80 Special Attack for Special Water STAB. Poison is Physical under the old split, however, and its 70 Attack makes that STAB noticeably weaker. Clear Body offers consistent protection from stat reductions; Liquid Ooze may be a matchup-specific alternative, while Rain Dish depends on weather. The shiny boost helps its bulk and Speed, but its mixed offensive alignment and modest damage prevent a higher grade.
+Tentacruel has a useful 120 Special Defense and 100 Speed. Its 70 Attack and 80 Special Attack are both modest, and Tail Crew has no physical/special split, so the practical effect of that difference on Water- and Poison-type moves must be tested rather than inferred. Clear Body offers consistent protection from stat reductions; Liquid Ooze may be a matchup-specific alternative, while Rain Dish depends on weather. The shiny boost helps its bulk and Speed, but its overall damage potential remains unconfirmed.
 
 ### Raichu
 
@@ -148,9 +149,9 @@ Tentacruel has a useful 120 Special Defense and 100 Speed, plus 80 Special Attac
 **Rating:** B− regular / B shiny  
 **Type:** Electric  
 **Base stats:** 60 / 90 / 55 / 90 / 80 / 100 — **475 BST**  
-**Role:** Fast special attacker
+**Role:** Fast attacker / Electric utility
 
-Electric is Special under the old split, matching Raichu's 90 Special Attack, and 100 Speed gives it a useful offensive profile. Lightning Rod is especially valuable in matchups with Electric attacks: Tail Crew's in-game description was observed to say that Electric moves are drawn to the Pokémon, deal no damage, and raise its Special Attack. Raichu remains relatively frail and its overall BST is modest compared with stronger late-game options. The shiny boost improves its speed, damage and survivability without removing that fragility.
+Raichu has 90 Attack, 90 Special Attack and 100 Speed, giving it a balanced offensive spread and useful speed. Lightning Rod is especially valuable in matchups with Electric attacks: Tail Crew's in-game description was observed to say that Electric moves are drawn to the Pokémon, deal no damage, and raise its Special Attack. Tail Crew has no physical/special split, so the practical offensive value of that boost depends on its damage formula and should not be inferred from move type. Raichu remains relatively frail and its overall BST is modest compared with stronger late-game options.
 
 ### Blastoise
 
@@ -158,9 +159,9 @@ Electric is Special under the old split, matching Raichu's 90 Special Attack, an
 **Rating:** B regular / B+ shiny  
 **Type:** Water  
 **Base stats:** 79 / 83 / 100 / 85 / 105 / 78 — **530 BST**  
-**Role:** Bulky special Water attacker
+**Role:** Bulky all-rounder
 
-Blastoise has reliable mixed bulk and 85 Special Attack for Water STAB. Its 78 Speed is mediocre, but it can take hits and contribute consistent damage. Torrent can strengthen Water attacks at low HP; Rain Dish is a weather-dependent alternative, not an automatic improvement. Blastoise is a dependable all-rounder rather than a specialist that dominates difficult fights. Its shiny form gets a modest improvement across offense and bulk.
+Blastoise has reliable mixed bulk, 83 Attack and 85 Special Attack. Its 78 Speed is mediocre, but it can take hits and contribute consistent damage. Tail Crew has no physical/special split, so do not assume Water moves use Special Attack based on type. Torrent can strengthen Water attacks at low HP; Rain Dish is a weather-dependent alternative, not an automatic improvement. Blastoise is a dependable all-rounder rather than a specialist that dominates difficult fights.
 
 ### Golduck
 
@@ -168,9 +169,9 @@ Blastoise has reliable mixed bulk and 85 Special Attack for Water STAB. Its 78 S
 **Rating:** C+ regular / B− shiny  
 **Type:** Water  
 **Base stats:** 80 / 82 / 78 / 95 / 80 / 85 — **500 BST**  
-**Role:** Special Water attacker / conditional rain sweeper
+**Role:** Attacker / conditional rain sweeper
 
-Golduck's 95 Special Attack matches its Water STAB, and 85 Speed is serviceable. Swift Swim can double Speed in rain, but its higher grade depends on Tail Crew offering reliable rain setup and the ability working as expected. Outside rain it is a fairly ordinary 500-BST attacker. The shiny bonus helps its offenses and average bulk, but this is not a high-priority investment unless rain support is available.
+Golduck has 95 Special Attack, 82 Attack and 85 Speed. Swift Swim can double Speed in rain, but its higher grade depends on Tail Crew offering reliable rain setup and the ability working as expected. Tail Crew has no physical/special split, so Water typing alone does not establish which offensive stat its moves use. Outside rain it is a fairly ordinary 500-BST attacker.
 
 ### Fearow
 
@@ -178,9 +179,9 @@ Golduck's 95 Special Attack matches its Water STAB, and 85 Speed is serviceable.
 **Rating:** C regular / C+ shiny  
 **Type:** Normal / Flying  
 **Base stats:** 65 / 90 / 65 / 61 / 61 / 100 — **442 BST**  
-**Role:** Fast physical attacker
+**Role:** Fast attacker
 
-Normal and Flying are both Physical under the old split, so Fearow's 90 Attack correctly powers both STAB types. Its 100 Speed is useful, but 442 BST and mediocre defenses leave it outclassed by more complete attackers. Sniper only adds meaningful value if Tail Crew provides strong high-critical-hit moves and reliable critical-hit mechanics. The shiny boost improves its Attack and Speed, but does not repair its low bulk.
+Fearow has 90 Attack, 61 Special Attack and 100 Speed. Its 100 Speed is useful, but 442 BST and mediocre defenses leave it outclassed by more complete attackers. Tail Crew has no physical/special split, so Normal- and Flying-type moves cannot be assigned to Attack by type alone. Sniper only adds meaningful value if Tail Crew provides strong high-critical-hit moves and reliable critical-hit mechanics.
 
 ### Pidgeot
 
@@ -188,9 +189,9 @@ Normal and Flying are both Physical under the old split, so Fearow's 90 Attack c
 **Rating:** D+ regular / D+ shiny  
 **Type:** Normal / Flying  
 **Pre-Generation VI base stats:** 83 / 80 / 75 / 70 / 70 / 91 — **469 BST**  
-**Role:** Modest fast physical attacker
+**Role:** Modest fast attacker
 
-Pidgeot's Normal and Flying STAB are Physical, so they use its 80 Attack rather than its 70 Special Attack. Its 91 Speed is decent, but its offenses and bulk are unremarkable for a fully evolved Pokémon. Keen Eye prevents accuracy loss but does not give it a meaningful offensive edge. The shiny increase is not large enough to change its role or move it out of the low tier.
+Pidgeot has 80 Attack, 70 Special Attack and 91 Speed. Its offenses and bulk are unremarkable for a fully evolved Pokémon. Tail Crew has no physical/special split, so its Normal- and Flying-type moves cannot be mapped to either offensive stat by type alone. Keen Eye prevents accuracy loss but does not give it a meaningful offensive edge.
 
 ### Raticate
 
@@ -198,9 +199,9 @@ Pidgeot's Normal and Flying STAB are Physical, so they use its 80 Attack rather 
 **Rating:** C regular / C+ shiny  
 **Type:** Normal  
 **Base stats:** 55 / 81 / 60 / 50 / 70 / 97 — **413 BST**  
-**Role:** Fast physical attacker
+**Role:** Fast attacker
 
-Normal STAB is Physical, matching Raticate's 81 Attack, and 97 Speed is a useful advantage. Hustle can substantially increase physical damage, but its accuracy penalty makes that power unreliable. Raticate is frail and has low overall stats for a terminal evolution; Guts may be more consistent if Tail Crew supports reliable status-orb strategies. The shiny boost improves its Attack and Speed, but it remains a niche option.
+Raticate has 81 Attack, 50 Special Attack and 97 Speed. Hustle may substantially improve its damage if Tail Crew applies the expected Attack boost to its actual damage formula; that interaction should be confirmed in-game rather than inferred from Normal typing. Raticate is frail and has low overall stats for a terminal evolution; Guts may be more consistent if Tail Crew supports reliable status-orb strategies.
 
 ### Beedrill
 
@@ -208,9 +209,9 @@ Normal STAB is Physical, matching Raticate's 81 Attack, and 97 Speed is a useful
 **Rating:** D regular / D+ shiny  
 **Type:** Bug / Poison  
 **Generation III base stats:** 65 / 80 / 40 / 45 / 80 / 75 — **385 BST**  
-**Role:** Frail physical attacker
+**Role:** Frail attacker
 
-Both Bug and Poison are Physical under the old split, so Beedrill's 80 Attack powers its STAB. Its 40 Defense, 75 Speed and 385 BST make it very fragile and underpowered next to stronger terminal evolutions. Sniper is only a major benefit when high-critical-hit moves are available and reliable. The shiny boost improves its Attack and Speed but does not remove its defensive weakness. Mega Beedrill is a separate and much stronger case.
+Beedrill has 80 Attack, 45 Special Attack, 40 Defense, 75 Speed and only 385 BST. Tail Crew has no physical/special split, so its Bug- and Poison-type move damage cannot be assigned to Attack by type alone. Its low bulk and modest overall stats make it fragile and underpowered next to stronger terminal evolutions. Sniper is only a major benefit when high-critical-hit moves are available and reliable. Mega Beedrill is a separate and much stronger case.
 
 ### Butterfree
 
@@ -220,7 +221,7 @@ Both Bug and Poison are Physical under the old split, so Beedrill's 80 Attack po
 **Generation III base stats:** 60 / 45 / 50 / 80 / 80 / 70 — **385 BST**  
 **Role:** Limited accuracy-sensitive support
 
-Butterfree's central problem is its old-split STAB mismatch: Bug and Flying are Physical, but it has only 45 Attack. Its 80 Special Attack does not power those STAB types. Compound Eyes may help accuracy-sensitive support moves, so it is not automatically unusable, but its low BST, poor physical damage and mediocre Speed leave it with little long-term value. The shiny +10% boost does not repair the mismatch, so its grade stays E.
+Butterfree has 45 Attack, 80 Special Attack, 385 BST and mediocre Speed. Tail Crew has no physical/special split, so the difference between its offensive stats does not establish a Bug/Flying damage mismatch. Compound Eyes may help accuracy-sensitive support moves, so it is not automatically unusable, but its low overall stats leave it with little long-term value. Its E grade remains provisional pending Tail Crew-specific damage testing.
 
 ### Crobat
 
@@ -228,9 +229,9 @@ Butterfree's central problem is its old-split STAB mismatch: Bug and Flying are 
 **Rating:** B− regular / B shiny  
 **Type:** Poison / Flying  
 **Generation III base stats:** 85 / 90 / 80 / 70 / 80 / 130 — **535 BST**  
-**Role:** Extremely fast physical attacker / utility
+**Role:** Extremely fast attacker / utility
 
-Both Poison and Flying are Physical under the old split, so Crobat's 90 Attack powers both STAB types. Its standout is 130 Speed, supported by solid 85 HP and 80 / 80 defenses. The main limitation is that 90 Attack is good rather than exceptional, so Crobat is better described as a fast, dependable attacker than a raw damage monster.
+Crobat has 90 Attack, 70 Special Attack and 130 Speed, supported by solid 85 HP and 80 / 80 defenses. Its standout is its speed and well-rounded bulk; its offensive ceiling still needs to be evaluated from actual Tail Crew move damage rather than assigning Poison- or Flying-type moves to Attack.
 
 Infiltrator is the Generation V Hidden Ability candidate and can bypass opposing screens and substitutes; its value depends on how often Tail Crew PvE opponents actually use those effects. Inner Focus is the Generation III regular ability and offers a more straightforward anti-flinch benefit. The best-ability choice and actual Tail Crew access remain provisional. The shiny boost strengthens Crobat's Attack, Speed and bulk, making an already well-rounded line more dependable.
 
@@ -240,11 +241,11 @@ Infiltrator is the Generation V Hidden Ability candidate and can bypass opposing
 **Rating:** C+ regular / B− shiny  
 **Type:** Rock / Ground  
 **Generation III base stats:** 80 / 110 / 130 / 55 / 65 / 45 — **485 BST**  
-**Role:** Bulky physical attacker
+**Role:** Bulky attacker / high-Defense profile
 
-Rock and Ground are both Physical under the old split, so Golem's 110 Attack powers both STAB types. Its 130 Defense gives it a strong physical walling profile, and Ground typing provides an Electric immunity. The major drawbacks are 45 Speed, only 65 Special Defense, and severe 4× weaknesses to Water and Grass. It can hit hard and absorb physical attacks, but it is vulnerable to the special attacks that exploit its typing.
+Golem has 110 Attack, 130 Defense and 65 Special Defense, alongside only 45 Speed. Ground typing provides an Electric immunity, but it also has severe 4× weaknesses to Water and Grass. Tail Crew has no physical/special split, so do not treat its Defense and Special Defense as counters to separate move categories or assume Rock/Ground moves use Attack.
 
-Rock Head is the strongest candidate if Tail Crew retains Golem's Generation III access to Double-Edge: it removes that move's recoil and makes a high-power Physical Normal attack safer to use. That move/ability interaction has not yet been confirmed in Tail Crew. Sturdy is the other Generation III regular ability, while Sand Veil is the Generation V Hidden Ability; their actual availability and effects should be checked in the in-game Summary. The shiny bonus improves Attack and both defensive stats, but does not fix Golem's low Speed or 4× weaknesses.
+Rock Head is the strongest candidate if Tail Crew retains Golem's Generation III access to Double-Edge: it removes that move's recoil. The move/ability interaction has not yet been confirmed in Tail Crew. Sturdy is the other Generation III regular ability, while Sand Veil is the Generation V Hidden Ability; their actual availability and effects should be checked in the in-game Summary. The shiny bonus improves Golem's stats, but does not fix its low Speed or 4× weaknesses.
 
 ### Parasect
 
@@ -252,9 +253,9 @@ Rock Head is the strongest candidate if Tail Crew retains Golem's Generation III
 **Rating:** D+ regular / C− shiny  
 **Type:** Bug / Grass  
 **Generation III base stats:** 60 / 95 / 80 / 60 / 80 / 30 — **405 BST**  
-**Role:** Slow physical attacker / sleep support
+**Role:** Slow attacker / sleep support
 
-Parasect's 95 Attack gives it a solid Bug-side physical stat, but Grass is Special under the old split and therefore uses only its 60 Special Attack. Its 30 Speed is a serious liability, and its 405 BST leaves it well behind stronger attackers. Its main potential saving grace is utility: the Generation III learnset gives Parasect Spore, a 100%-accurate sleep move, as well as Aromatherapy. If Tail Crew retains Spore and allows it to affect the relevant PvE targets, Parasect can contribute useful control even when its damage is limited.
+Parasect has 95 Attack, 60 Special Attack, only 30 Speed and 405 BST. Tail Crew has no physical/special split, so do not infer which offensive stat Bug- or Grass-type moves use from their types. Its main potential saving grace is utility: the Generation III learnset gives Parasect Spore, a 100%-accurate sleep move, as well as Aromatherapy. If Tail Crew retains Spore and allows it to affect the relevant PvE targets, Parasect can contribute useful control.
 
 Effect Spore is its Generation III regular ability candidate and can punish contact attacks with status, although that effect is inherently chance-based. Damp is its Generation V Hidden Ability alternative and may be more useful in encounters where Explosion or Self-Destruct is a threat. Tail Crew's actual ability availability, status rules and Parasect learnset should be verified before treating either choice as settled. The shiny bonus improves its Attack and bulk, but 30 Speed remains a major problem.
 
@@ -268,9 +269,9 @@ Mega stats are listed in HP / Attack / Defense / Sp. Atk / Sp. Def / Speed order
 **Rating:** A−* regular / A−* shiny  
 **Type:** Water / Psychic  
 **Base stats:** 95 / 75 / 180 / 130 / 80 / 30 — **590 BST**  
-**Role:** Exceptional physical wall / bulky special attacker
+**Role:** Exceptional high-Defense Mega / bulky attacker
 
-Mega Slowbro's 180 Defense and 130 Special Attack give it a strong defensive profile with meaningful damage. Water and Psychic STAB are Special, so its 130 Special Attack is well aligned. Shell Armor prevents critical hits, complementing its walling role. Its 30 Speed and restricted Mega access keep it from being a universal top-tier choice, but it is one of the strongest forms in this guide.
+Mega Slowbro's 180 Defense and 130 Special Attack give it an impressive raw stat profile. Tail Crew has no physical/special split, so Water- and Psychic-type moves cannot be assumed to use Special Attack based on type. Shell Armor prevents critical hits, complementing its defensive profile. Its 30 Speed and restricted Mega access keep it from being a universal top-tier choice, but it is one of the strongest stat spreads in this guide.
 
 ### Mega Raichu X
 
@@ -278,9 +279,9 @@ Mega Slowbro's 180 Defense and 130 Special Attack give it a strong defensive pro
 **Rating:** C+* regular / B−* shiny  
 **Type:** Electric  
 **Base stats:** 70 / 135 / 95 / 90 / 95 / 135 — **620 BST**  
-**Role:** Fast physical-leaning Mega with an Electric STAB mismatch
+**Role:** Fast Mega with a high-Attack stat profile
 
-Mega Raichu X has impressive 135 Attack and 135 Speed, but Electric is Special under the old split, so its STAB uses only 90 Special Attack. Electric Surge can strengthen Electric attacks, but the form's larger offensive stat is not aligned with its STAB category. Its bulk and Speed are strong; the mismatch is the reason it sits below Mega Raichu Y.
+Mega Raichu X has 135 Attack and 135 Speed, while retaining only 90 Special Attack. Electric Surge can strengthen Electric attacks. Tail Crew has no physical/special split, so do not treat its Electric typing as a reason to discount its higher Attack or assume which stat its moves use. Its final offensive value needs direct comparison with Mega Raichu Y.
 
 ### Mega Raichu Y
 
@@ -288,9 +289,9 @@ Mega Raichu X has impressive 135 Attack and 135 Speed, but Electric is Special u
 **Rating:** A−* regular / A* shiny  
 **Type:** Electric  
 **Base stats:** 70 / 75 / 70 / 160 / 80 / 130 — **585 BST**  
-**Role:** Fast special Electric sweeper
+**Role:** Fast Mega with a high-Special-Attack stat profile
 
-Mega Raichu Y's 160 Special Attack and 130 Speed align perfectly with Special Electric STAB. No Guard improves the reliability of moves that would otherwise risk missing. It is much more coherent offensively than Mega Raichu X, although its defensive stats are merely average and Mega access is restricted to supported battle modes. The shiny boost improves the exact stats that define its role.
+Mega Raichu Y has 160 Special Attack and 130 Speed. No Guard improves the reliability of moves that would otherwise risk missing. Tail Crew has no physical/special split, so its Electric typing does not establish that its moves use Special Attack; compare its actual damage with Mega Raichu X before treating either form as the stronger attacker. Its defensive stats are merely average and Mega access is restricted to supported battle modes.
 
 ### Mega Blastoise
 
@@ -298,9 +299,9 @@ Mega Raichu Y's 160 Special Attack and 130 Speed align perfectly with Special El
 **Rating:** B+* regular / A−* shiny  
 **Type:** Water  
 **Base stats:** 79 / 103 / 120 / 135 / 115 / 78 — **630 BST**  
-**Role:** Bulky special attacker / pulse specialist
+**Role:** Bulky attacker / pulse specialist
 
-Mega Blastoise has 135 Special Attack and strong mixed defenses. Water STAB is Special, matching its main attacking stat, and Mega Launcher boosts qualifying pulse moves. Its 78 Speed keeps it from sweeping naturally, but it can be a strong bulky attacker when its compatible moves are available. Mega access restrictions prevent treating it as an answer to every PvE mode.
+Mega Blastoise has 135 Special Attack and strong mixed defenses. Mega Launcher boosts qualifying pulse moves, which provides a move-specific offensive benefit independent of any physical/special type assumption. Its 78 Speed keeps it from sweeping naturally, but it can be a strong bulky attacker when its compatible moves are available. Mega access restrictions prevent treating it as an answer to every PvE mode.
 
 ### Mega Pidgeot
 
@@ -308,9 +309,9 @@ Mega Blastoise has 135 Special Attack and strong mixed defenses. Water STAB is S
 **Rating:** D* regular / D* shiny  
 **Type:** Normal / Flying  
 **Base stats:** 83 / 80 / 80 / 135 / 80 / 121 — **579 BST**  
-**Role:** Fast Mega with a severe STAB-category mismatch
+**Role:** Fast Mega with uneven offensive stats
 
-Mega Pidgeot has 135 Special Attack and 121 Speed, but Normal and Flying are Physical under Tail Crew's observed old split. Its STAB therefore still uses only 80 Attack. No Guard can make inaccurate moves reliable, but does not change their damage category. Its strong Special Attack is mostly useful for non-STAB coverage, so the Mega stat total exaggerates its practical value in this meta.
+Mega Pidgeot has 135 Special Attack, 121 Speed and 80 Attack. No Guard can make inaccurate moves reliable. Tail Crew has no physical/special split, so Normal/Flying typing does not establish which offensive stat its moves use; the practical value of Mega Pidgeot's Special Attack needs to be determined from its actual moves and damage.
 
 ### Mega Beedrill
 
@@ -318,9 +319,9 @@ Mega Pidgeot has 135 Special Attack and 121 Speed, but Normal and Flying are Phy
 **Rating:** B+* regular / A−* shiny  
 **Type:** Bug / Poison  
 **Base stats:** 65 / 150 / 40 / 15 / 80 / 145 — **495 BST**  
-**Role:** Very fast physical Mega breaker
+**Role:** Very fast Mega attacker
 
-Mega Beedrill's 150 Attack and 145 Speed align with both Physical STAB types, and Adaptability further boosts those attacks. The 40 Defense is a severe liability, and Mega Evolution is unavailable in open-world real-time fights and server-run boss battles. Within supported turn-based battles and PvP, however, it is a genuinely threatening offensive form. Its shiny boost improves the Attack and Speed that matter most.
+Mega Beedrill has 150 Attack and 145 Speed, and Adaptability further boosts its same-type attacks. The 40 Defense is a severe liability, and Mega Evolution is unavailable in open-world real-time fights and server-run boss battles. Within supported turn-based battles and PvP, however, it has a promising offensive stat and ability combination. Its actual damage output should still be checked in Tail Crew.
 
 ## Mega forms included
 
@@ -330,7 +331,7 @@ The currently documented Mega forms for these tracked lines are Mega Slowbro (Sh
 
 - Best-ability selections marked with an asterisk are provisional where Tail Crew's exact displayed ability slots, access conditions or effects have not been confirmed. The in-game Summary must override conventional main-series references.
 - Tail Crew has been observed to omit some later-added ordinary ability slots (for example, Tangled Feet on Pidgey and Anger Point on Mankey) while providing Hidden Abilities.
-- Pikachu's Hidden Ability Lightning Rod was directly observed with a modern-style effect description: Electric moves are drawn to the Pokémon, deal no damage, and boost its Special Attack.
+- Pikachu's Hidden Ability Lightning Rod was directly observed with an effect description: Electric moves are drawn to the Pokémon, deal no damage, and boost its Special Attack. This observed stat boost does not establish how other move damage is calculated.
 - Other Hidden Ability effects and exact roll/access rules should be confirmed in Tail Crew before treating their grades as final.
 - Some ratings depend on unverified move access or battle implementation, especially Sheer Force, Swift Swim, Sniper, Mega Launcher and Mega abilities.
 
@@ -344,7 +345,7 @@ These grades describe game-wide individual viability. For team building, combine
 
 ## Sources and assumptions
 
-- [Tail Crew type matchups and old type-based damage categories](https://tailcrew.com/articles/type-matchups) — confirms the old type-based Physical/Special model and the relevant types.
+- [Tail Crew type matchups](https://tailcrew.com/articles/type-matchups) — reference for type effectiveness only; do not use it to infer a physical/special damage model.
 - [Tail Crew held items explained](https://tailcrew.com/articles/held-items-explained) — confirms Light Ball doubles both Pikachu's Attack and Special Attack.
 - [Tail Crew Mega Evolution guide](https://tailcrew.com/articles/mega-evolution-guide) — lists Mega forms and Mega rules.
 - [Pokémon Champions Mega abilities](https://www.serebii.net/pokemonchampions/megaabilities.shtml) — reference for Mega ability assignments.
