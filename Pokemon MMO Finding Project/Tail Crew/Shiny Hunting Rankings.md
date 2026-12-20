@@ -21,7 +21,7 @@
 - **Sandshrew → Sandslash** — caught; base shiny odds not yet recorded from Tail Crew's Pokédex.
 - **Ekans → Arbok** — caught; base shiny odds not yet recorded from Tail Crew's Pokédex.
 
-These lines are not assigned hunt priorities until their in-game odds and viability have been checked.
+Initial viability grades are now recorded in [Roster Viability.md](Roster%20Viability.md): Clefable C+ / B− shiny, Sandslash C+ / B− shiny, and Arbok C+ / B− shiny. Hunt priorities remain pending until their exact Tail Crew Pokédex shiny odds are recorded.
 
 ## Ranked shiny hunts
 
