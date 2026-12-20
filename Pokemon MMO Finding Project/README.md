@@ -1,6 +1,6 @@
 # Pokémon MMO Finding Project
 
-**Catalog snapshot: December 15, 2026**
+**Catalog snapshot: December 20, 2026**
 
 This is the working catalog for the search for **playable Pokémon MMOs**. It records every distinct candidate surfaced in the December 15 research pass, including conventional shared-world MMOs, idle MMOs, and PokéTibia servers.
 
@@ -46,7 +46,7 @@ This is the working catalog for the search for **playable Pokémon MMOs**. It re
 | Pokémon Dawn of Darkness (revival) | https://pdod.dev/ | Reported open beta | Revived project; Windows launcher, guilds, ranked PvP and large Pokédex advertised. |
 | Pokémon Rebirth | https://www.pokemonrebirth.com/ | **Not confirmed playable** | Previous check found registration paused / maintenance. Keep out of confirmed-playable recommendations until rechecked. |
 | PokeValley | Not established | **Not confirmed playable** | Previous client check returned an error. |
-| Pokémon Endurance Online | https://pokemonenduranceonline.dpdns.org/ | **Provisional / client failed accessibility check** | Announced release December 15, 2026; shared browser world advertised, but client did not load during check. |
+| Pokémon Endurance Online | https://pokemonenduranceonline.dpdns.org/ | **Playable; tested and quit** | User tested it on December 20, 2026 and quit; placed in the **Endurance Test tier**. See the user-experience tier notes below. |
 | PokeArise MMO | https://phaex01.itch.io/pokearise-mmo | **Provisional / not independently verified** | Itch.io marks Released; browser multiplayer, raids, guilds and co-op advertised. |
 | PokeRPG (pokemonrpggame.com) | https://www.pokemonrpggame.com/ | **Provisional / server unverified** | Browser MMO claims guild raids, market, breeding and 1,025 species. |
 | PokéFields | https://pokefields.com/ | **Playable beta claim; temporary test** | Upcoming downloadable MMO; beta/test access reported, but not a stable permanent progression recommendation. Announced launch date in prior research: February 21, 2027. |
@@ -137,3 +137,15 @@ These appeared in the broader historical sweep, but should not be mixed into the
 3. Find smaller independent browser MMO developers not covered by generic MMO lists.
 4. For each promising game, verify: playable client, current server activity, wipe policy, F2P progression, PvE depth, Legendary availability, fakemon/forms, and monetization.
 5. Promote an entry to **confirmed playable** only after a successful client/server check or strong current primary-source evidence.
+
+## H. User experience tiers
+
+### Endurance Test tier
+
+- **Pokémon Endurance Online** — https://pokemonenduranceonline.dpdns.org/  
+  User quit on December 20, 2026. The game made progression feel like repetitive chores rather than an adventure: extremely frequent encounters combined with very fast, low-engagement battles encouraged holding forward and repeatedly pressing the strongest attack; the user defeated 40+ wild Pokémon before a Wooper stood out, then had to reach 100 kills for a mystery egg that hatched into an Aron without generating excitement. The tutorial also pushed early catching tasks and a Master Ball, while the server initially showed zero other players. Character customization appeared extremely limited (one hairstyle with three hair-color choices). The user found multiple music tracks playing over one another, including one recognized from Pokémon Uranium and another from a different fangame; this raised rights/asset-use concerns, but those concerns were not independently verified.
+
+  The Training Point system gave 3 TP per level; each HP point added 2 HP, and other stats could not exceed HP. The user concluded that spending one point on HP and the remaining points on offensive stats was the obvious route, raising concerns about speed/offense min-maxing. The user also reported that 30 Leers appeared to have little practical effect (an underleveled Poliwag still took four Tackles), and encountered a level 6 wild Poliwag using Hydro Pump while their own Poliwag only had Water Sport. These are player observations, not independently verified mechanical tests.
+
+  **Verdict:** The user felt the game mastered the art of making them not care. The tier name is a joke: playing it required endurance because the experience was so tedious.
+
