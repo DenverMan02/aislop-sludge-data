@@ -3,7 +3,7 @@
 **Last revised:** December 20, 2026  
 **Scope:** The terminal evolution(s) of the currently tracked owned lines, plus eligible Mega forms. Pre-evolutions and middle stages are deliberately excluded from the viability rankings.  
 **Data baseline:** Generation III base stats, regular abilities and movepools for Kanto species; Generation V Hidden Abilities; Generation VI stat spreads and abilities for Megas introduced in Generation VI; later Mega forms use the stat spreads from their debut game (Mega Raichu X/Y use their *Legends: Z-A* spreads); and Tail Crew's +10% shiny stat bonus. Do not normalize every Mega to a +100 BST increase: Mega Beedrill and Mega Pidgeot are each +110 against their Generation III Tail Crew base forms.
-**Combat model:** Tail Crew does not use the Generation IV move-by-move physical/special split. It uses Generation III type-based categories: Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost and Steel are physical (Attack vs. Defense); Fire, Water, Grass, Electric, Psychic, Ice, Dragon and Dark are special (Special Attack vs. Special Defense). Tail Crew's guide also documents 1.5× STAB. Fairy was added later, so its category needs separate confirmation.
+**Combat model:** Tail Crew does not use the Generation IV move-by-move physical/special split. It uses Generation III type-based categories: Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost and Steel moves use Attack; Fire, Water, Grass, Electric, Psychic, Ice, Dragon and Dark moves use Special Attack. Tail Crew's guide documents 1.5× STAB. Under the standard Generation III model, physical moves are checked against Defense and special moves against Special Defense, but Tail Crew's defensive-side formula still warrants in-game testing. Fairy was added later, so its category needs separate confirmation.
 
 > **Rating philosophy:** Grades estimate game-wide Tail Crew PvE usefulness, not merely how a Pokémon compares with the player's current collection. The guide ranks the Pokémon a player would realistically invest in long-term: terminal evolutions and their eligible Mega forms. Branch evolutions such as Slowbro and Slowking remain separate. Each entry lists one best ability and one regular/shiny grade pair.
 
@@ -76,7 +76,7 @@ Mega grades are conditional (*) on the Tail Crew transformation, stats and abili
 
 ## Individual terminal-evolution analyses
 
-Stat order is **HP / Attack / Defense / Sp. Atk / Sp. Def / Speed**. Ordinary Kanto species use Generation III stats where later generations changed them. Tail Crew uses Generation III type-based categories: Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost and Steel moves are physical; Fire, Water, Grass, Electric, Psychic, Ice, Dragon and Dark moves are special. Physical moves use Attack/Defense; special moves use Special Attack/Special Defense. The Tail Crew guide documents 1.5× STAB. Fairy's category is not covered by that legacy type list. Damage and ability implementations can still require in-game testing.
+Stat order is **HP / Attack / Defense / Sp. Atk / Sp. Def / Speed**. Ordinary Kanto species use Generation III stats where later generations changed them. Tail Crew uses Generation III type-based categories: Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost and Steel moves use Attack; Fire, Water, Grass, Electric, Psychic, Ice, Dragon and Dark moves use Special Attack. The standard Generation III defensive pairing is Defense versus physical moves and Special Defense versus special moves, but confirm Tail Crew's defensive-side formula in battle. The Tail Crew guide documents 1.5× STAB. Fairy's category is not covered by that legacy type list. Damage and ability implementations can still require in-game testing.
 
 ### Nidoqueen
 
@@ -122,7 +122,7 @@ Primeape is treated as the terminal form currently tracked in this Tail Crew lin
 **Base stats:** 95 / 75 / 110 / 100 / 80 / 30 — **490 BST**  
 **Role:** Bulky pivot / defensive utility
 
-Slowbro has 110 Defense, 80 Special Defense and 100 Special Attack. Water and Psychic are special types under the Generation III category rules, so its STAB attacks use Special Attack; its 110 Defense is its standout protection against physical moves. Regenerator adds valuable sustain when switching is practical. The 30 Speed is a major limitation, so this is a durable pivot rather than a sweeper.
+Slowbro has 110 Defense, 80 Special Defense and 100 Special Attack. Water and Psychic are special types under the Generation III category rules, so its STAB attacks use Special Attack; assuming Tail Crew retains the standard Generation III defensive pairing, its 110 Defense is its standout protection against physical moves. Regenerator adds valuable sustain when switching is practical. The 30 Speed is a major limitation, so this is a durable pivot rather than a sweeper.
 
 ### Slowking
 
@@ -132,7 +132,7 @@ Slowbro has 110 Defense, 80 Special Defense and 100 Special Attack. Water and Ps
 **Base stats:** 95 / 75 / 80 / 100 / 110 / 30 — **490 BST**  
 **Role:** Bulky pivot / defensive utility
 
-Slowking shares Slowbro's 100 Special Attack, but shifts its defensive stat spread toward 110 Special Defense rather than 110 Defense. Water and Psychic attacks are special under the Generation III category rules, so 110 Special Defense helps it take those hits; Regenerator supports repeated switching and makes it a durable pivot. Like Slowbro, its very low Speed means it should be valued for staying power and role compression, not sweeping.
+Slowking shares Slowbro's 100 Special Attack, but shifts its defensive stat spread toward 110 Special Defense rather than 110 Defense. Water and Psychic attacks are special under the Generation III category rules, so 110 Special Defense is the expected defensive matchup stat against those hits under the standard Generation III pairing; Regenerator supports repeated switching and makes it a durable pivot. Like Slowbro, its very low Speed means it should be valued for staying power and role compression, not sweeping.
 
 ### Tentacruel
 
@@ -184,7 +184,7 @@ Golduck has 95 Special Attack, 82 Attack and 85 Speed. Water is a special type u
 
 Gyarados has excellent raw stats for a Kanto evolution: 95 HP, 125 Attack, 100 Special Defense and 81 Speed, for 540 BST. Its Water/Flying typing grants a Ground immunity but creates a 4× Electric weakness and a Rock weakness. Intimidate offers useful switch-in utility; Moxie is the Generation V Hidden Ability candidate and may create a stronger snowball role if Tail Crew includes and implements it.
 
-Its offensive movepool is the problem. Under Generation III categories, Water moves are special while Flying moves are physical. Hydro Pump is Water STAB, but it uses Gyarados's poor 60 Special Attack. Its listed Generation III level-up moves do not include a damaging Flying-type attack, so the 125 Attack and Dragon Dance do not translate into a strong Flying STAB option. Hyper Beam can use its high Attack but is Normal-type and receives no STAB; Bite and Twister are also non-STAB coverage. This leaves Gyarados with useful bulk, Intimidate and setup potential, but no strong Attack-based STAB route in the listed level-up set. The **C/C+** grades are deliberately provisional until Tail Crew's TM compatibility and in-game move access are checked.
+Its offensive movepool is the problem. The Generation III level-up reference set includes Thrash, Bite, Dragon Rage, Leer, Twister, Hydro Pump, Rain Dance, Dragon Dance and Hyper Beam. None is a damaging Flying-type attack. Under Generation III categories, Water moves are special while Flying moves are physical. Hydro Pump is Water STAB, but it uses Gyarados's poor 60 Special Attack. Thrash and Hyper Beam are physical Normal moves without STAB; Bite (Dark) and Twister (Dragon) are special non-STAB coverage, while Dragon Rage deals fixed damage. Dragon Dance boosts Attack, but the listed level-up set gives that boost no strong physical STAB attack to amplify. This leaves Gyarados with useful bulk, Intimidate and setup potential, but no strong Attack-based STAB route in the listed level-up set. The **C/C+** grades are deliberately provisional until Tail Crew's TM compatibility and in-game move access are checked.
 
 ### Fearow
 
@@ -256,7 +256,7 @@ Infiltrator is the Generation V Hidden Ability candidate and can bypass opposing
 **Generation III base stats:** 80 / 110 / 130 / 55 / 65 / 45 — **485 BST**  
 **Role:** Bulky attacker / high-Defense profile
 
-Golem has 110 Attack, 130 Defense and 65 Special Defense, alongside only 45 Speed. Rock and Ground are physical types under the Generation III category rules, so its STAB attacks use 110 Attack and its 130 Defense protects it against physical moves. Ground typing provides an Electric immunity, but it also has severe 4× weaknesses to Water and Grass; its 65 Special Defense is a clear vulnerability to special attacks.
+Golem has 110 Attack, 130 Defense and 65 Special Defense, alongside only 45 Speed. Rock and Ground are physical types under the Generation III category rules, so its STAB attacks use 110 Attack; under the standard Generation III defensive pairing, 130 Defense helps it take physical hits while 65 Special Defense leaves it vulnerable to special attacks. Ground typing provides an Electric immunity, but it also has severe 4× weaknesses to Water and Grass.
 
 Rock Head is the strongest candidate if Tail Crew retains Golem's Generation III access to Double-Edge: it removes that move's recoil. The move/ability interaction has not yet been confirmed in Tail Crew. Sturdy is the other Generation III regular ability, while Sand Veil is the Generation V Hidden Ability; their actual availability and effects should be checked in the in-game Summary. The shiny bonus improves Golem's stats, but does not fix its low Speed or 4× weaknesses.
 
@@ -284,7 +284,7 @@ Mega stats are listed in HP / Attack / Defense / Sp. Atk / Sp. Def / Speed order
 **Base stats:** 95 / 75 / 180 / 130 / 80 / 30 — **590 BST**  
 **Role:** Exceptional high-Defense Mega / bulky attacker
 
-Mega Slowbro's 180 Defense and 130 Special Attack give it an impressive raw stat profile. Water and Psychic are special types under the Generation III category rules, so its STAB attacks use 130 Special Attack; its 180 Defense is formidable against physical moves. Shell Armor prevents critical hits, complementing its defensive profile. Its 30 Speed and restricted Mega access keep it from being a universal top-tier choice, but it is one of the strongest stat spreads in this guide.
+Mega Slowbro's 180 Defense and 130 Special Attack give it an impressive raw stat profile. Water and Psychic are special types under the Generation III category rules, so its STAB attacks use 130 Special Attack; 180 Defense is an outstanding raw defensive stat and, under the standard Generation III pairing, protects it against physical moves. Shell Armor prevents critical hits, complementing its defensive profile. Its 30 Speed and restricted Mega access keep it from being a universal top-tier choice, but it is one of the strongest stat spreads in this guide.
 
 ### Mega Raichu X
 
