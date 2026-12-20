@@ -9,7 +9,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 
 ## Current Pokémon roster
 
-**22 Pokémon owned (21 caught + 1 purchased).**
+**26 Pokémon owned.**
 
 | Pokémon | Current level / notes |
 |---|---|
@@ -17,7 +17,8 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Rattata | Level not recorded |
 | Pidgey | Level not recorded |
 | Tentacool | Level 6 when caught near Pallet |
-| Spearow | Level not recorded |
+| Spearow | Level not recorded; retired from the active team (still owned) |
+| Doduo | Level 18; newly obtained and taking Spearow's active-team spot |
 | Mankey | Level not recorded; shiny; Attack IV 20, Speed IV 23 |
 | Caterpie | Level not recorded |
 | Weedle | Level not recorded |
@@ -32,11 +33,13 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Clefairy | Newly caught; level not recorded |
 | Sandshrew | Newly caught; level not recorded |
 | Ekans | Newly caught; level not recorded |
+| Bellsprout | Newly caught; level not recorded; eventual evolution: Victreebel |
+| Meowth | Newly caught; level not recorded; eventual evolution: Persian |
 | Magikarp | Purchased; level not recorded; planned evolution target: Gyarados |
 | Oddish | Newly caught on Route 24; level not recorded; eventual branches: Vileplume or Bellossom |
-| Abra | Newly caught on Route 24; level not recorded; eventual evolution: Alakazam |
+| Abra | Two copies: one caught on Route 24; a second purchased for 10,800 Pokédollars using 12 Abra shards; eventual evolution: Alakazam |
 
-Levels not listed above have not yet been recorded. Slowpoke and Psyduck were both found at level 12; Tentacool was caught at level 6 after returning to Pallet.
+Levels not listed above have not yet been recorded. Slowpoke and Psyduck were both found at level 12; Tentacool was caught at level 6 after returning to Pallet; Doduo was obtained at level 18.
 
 ## Progression and battle notes
 
@@ -45,10 +48,17 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 - Purchased **Magikarp**; its eventual evolution, **Gyarados**, has been added to the viability guide.
 - Newly caught **Clefairy, Sandshrew and Ekans**; their levels have not yet been recorded.
 - After defeating one Nugget Bridge trainer to improve the view of Route 24's grass, the player spotted and caught **Oddish and Abra** early; their levels have not yet been recorded.
+- Later route exploration added **Bellsprout and Meowth**; their levels have not yet been recorded.
+- A **level 18 Doduo** was obtained after reaching the Christmas-present area beyond a Cut tree. Spearow is retired from the active team but remains owned.
 - Chose the **Helix Fossil** over the Dome Fossil, expecting Omastar to be the more viable revival. This is the player's strategic choice, not yet a tested Tail Crew viability conclusion.
 - Player's team was around **levels 4–7**; the rival used two Pokémon at **level 9**. The player won using a full six-Pokémon team.
 - Wild battles are reported to use real-time combat, while rival battles use turn-based combat.
 - Surf encounters can appear early because of how overworld encounters are calculated; the player encountered Surf-accessible Pokémon before normal Surf progression.
+- **Progression bypass:** an NPC dialogue/walk-through glitch moved the player from Saffron toward Celadon before the second Gym Badge. The NPC appeared to push the player toward Celadon without checking travel direction. Route 9 had no new species for the player and only level 11 encounters.
+- **Badge-scaled wild levels:** despite early access to later cities/routes, wild Pokémon appear to have a level cap tied to Gym Badges; the player observed a level 18 Pidgey before earning the second Badge. This is a player-observed balancing mechanic; the exact cap formula is unknown.
+- **Celadon Department Store:** floor 2 has a TM shop and basic shop (including Brick Break and Dig); floor 3 has a Counter tutor; floor 4 sells Link Stones and Poké Dolls; floor 5 sells vitamins and X items. Floor 6 had collision issues and unusable vending machines. The player purchased **Brick Break** and a **Link Stone**.
+- **Coin Case correction:** in Tail Crew, the Coin Case is in the building immediately to the **left of the Celadon Restaurant**, not inside the restaurant.
+- **Game Corner:** eggs and Pokémon can be purchased through shard exchanges. The player spent 10,800 Pokédollars on 12 Abra shards (900 each) and received a second Abra. Porygon and Dratini were among the familiar prize Pokémon observed.
 - After Rival 1.5, the trainer-battle camera reportedly failed to return to its normal overworld orientation. This also rotated the effective movement directions and made movement difficult. Whether a reload fully fixes this is not yet confirmed.
 
 ## Player-observed upgrade and utility prices
