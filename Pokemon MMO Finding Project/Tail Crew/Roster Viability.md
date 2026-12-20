@@ -58,6 +58,9 @@ A shiny grade does **not** automatically rise. A flat +10% stat increase may imp
 | **Butterfree** | Compound Eyes* | **E** | **E** |
 | **Crobat** | Infiltrator* | **B−** | **B** |
 | **Parasect** | Effect Spore* | **D+** | **C−** |
+| **Clefable** | Unaware* | **C+** | **B−** |
+| **Sandslash** | Sand Rush* | **C+** | **B−** |
+| **Arbok** | Intimidate* | **C+** | **B−** |
 
 * Best-ability choice is provisional where Tail Crew's exact ability slots, availability, or effect have not been fully verified. See each entry and the ability-confidence section.
 
@@ -110,9 +113,9 @@ Sheer Force may turn compatible coverage moves into strong attacks, but that cei
 **Base stats:** 65 / 105 / 60 / 60 / 70 / 95 — **455 BST**  
 **Role:** Fast attacker
 
-Primeape has a strong 105 Attack and 95 Speed, giving it an appealing offensive profile. Fighting is a physical type under the Generation III category rules, so its Fighting STAB uses Attack. Defiant can punish opposing stat drops, but that benefit is conditional; if enemies rarely lower stats, its practical value falls. Its 455 BST and relatively ordinary bulk keep it below the more complete final forms.
+Primeape has a strong 105 Attack and 95 Speed, giving it a useful fast physical-attacker profile. Fighting is physical under the Generation III category rules, so its Fighting STAB uses Attack. The Generation III learnset offers Low Kick and Karate Chop, followed later by Cross Chop (100 BP / 80% accuracy); the exact learn level varies by Gen III game, so Tail Crew's in-game list takes precedence. The player's observed Mega Punch is a Normal-type physical coverage move, not STAB, and should not be mistaken for Primeape's main offensive option. Defiant can punish opposing stat drops, but its value depends on enemy behavior and ability implementation.
 
-Primeape is treated as the terminal form currently tracked in this Tail Crew line; do not assume a later evolution is implemented without checking the in-game evolution data.
+The player's Mankey is already shiny, so its eventual Primeape receives Tail Crew's +10% to all six stats. That makes it a worthwhile progression investment: the shiny form effectively gets about 115 Attack and 105 Speed from its 105 / 95 base values, while retaining Primeape's Fighting STAB. It is still a mid-tier option rather than a top-end long-term carry. Primeape is treated as the terminal form currently tracked in this Tail Crew line; do not assume Annihilape or another later evolution is implemented without checking the in-game evolution data.
 
 ### Slowbro
 
@@ -272,36 +275,45 @@ Parasect has 95 Attack, 60 Special Attack, only 30 Speed and 405 BST. Bug is phy
 
 Effect Spore is its Generation III regular ability candidate and can punish contact attacks with status, although that effect is inherently chance-based. Damp is its Generation V Hidden Ability alternative and may be more useful in encounters where Explosion or Self-Destruct is a threat. Tail Crew's actual ability availability, status rules and Parasect learnset should be verified before treating either choice as settled. The shiny bonus improves its Attack and bulk, but 30 Speed remains a major problem.
 
-## Newly acquired lines — pending initial evaluation
+## Newly acquired lines — initial ratings (provisional)
 
-These three evolutionary lines have just entered the player's roster. Their Generation III terminal-form stats and conventional ability pools are recorded below, but no letter grades are assigned yet. Tail Crew's displayed ability access, usable move lists and actual battle performance still need checking.
+These three evolutionary lines now have first-pass game-wide grades. The grades use Generation III Kanto stats and move compatibility as the reference baseline, but Tail Crew's own TM availability, displayed abilities and battle performance still need in-game confirmation. The grades should be revisited if Tail Crew's actual move lists differ.
 
 ### Clefairy line → Clefable
 
+**Best ability:** Unaware* (Cute Charm is the Generation III regular-ability option)  
+**Rating:** C+ regular / B− shiny — provisional  
+**Type:** Confirm the line's displayed species typing in-game; the observed Fairy-type Moonlight confirms the move's typing, not the Pokémon's STAB.  
 **Terminal form Generation III base stats:** 95 / 70 / 73 / 85 / 90 / 60 — **473 BST**  
-**Generation III regular ability:** Cute Charm  
-**Generation V Hidden Ability candidate:** Unaware  
-**Current observation:** Clefairy's Moonlight appears as a Fairy-type status move in Tail Crew. Its Generation III level-up reference also includes Meteor Mash at level 45 (Steel, physical; 100 BP / 85% accuracy in Gen III).
+**Role:** Bulky special coverage / setup control
 
-Clefairy's Meteor Mash access is not inherently a custom addition: the Generation III level-up list includes it at level 45. Moonlight is another useful era clue: it was Normal-type in Gen III but was changed to Fairy from Generation VI onward. Tail Crew appears to retain the old move's availability while applying its later Fairy typing. The exact Clefairy/Clefable type display, ability and move values should be checked in-game before assigning a final build or grade.
+Clefable's 95 HP, 90 Special Defense and 73 Defense give it useful mixed bulk, while 85 Special Attack is respectable rather than exceptional. Its Generation III TM compatibility is the real attraction: it includes Calm Mind and broad special coverage such as Ice Beam, Thunderbolt, Psychic, Flamethrower, SolarBeam and Shadow Ball. If Tail Crew preserves those TM options, Clefable can threaten a wide range of targets and use Calm Mind to improve its special offense and special bulk. Its 60 Speed and lack of a confirmed damaging Fairy STAB option prevent a higher grade for now.
+
+Moonlight is useful recovery, and the player has directly observed it as a Fairy-type status move in Tail Crew. Meteor Mash is a Generation III Clefairy level-up move (100 BP / 85% accuracy); if learned before evolving, it provides a strong physical Steel attack, but it uses Clefable's modest 70 Attack and is not Fairy STAB. Unaware is the strongest ability candidate when opponents use stat boosts, but its Hidden Ability availability and effect need confirmation. Do not assume Magic Guard is available: it is a later-added ordinary ability outside the established Generation III regular-ability baseline.
 
 ### Sandshrew line → Sandslash
 
-**Terminal form Generation III base stats:** 75 / 100 / 110 / 45 / 55 / 65 — **450 BST**  
+**Best ability:** Sand Rush* (conditional on reliable Sandstorm access; Sand Veil is the Generation III regular ability)  
+**Rating:** C+ regular / B− shiny — provisional  
 **Type:** Ground  
-**Generation III regular ability:** Sand Veil  
-**Generation V Hidden Ability candidate:** Sand Rush
+**Terminal form Generation III base stats:** 75 / 100 / 110 / 45 / 55 / 65 — **450 BST**  
+**Role:** Physical Ground attacker / physical wall
 
-Sandslash has a strong 100 Attack and 110 Defense, but only 65 Speed and 55 Special Defense. Ground is physical under the Generation III category rules, so its Ground STAB uses Attack. Sand Veil is the Generation III ability candidate; Sand Rush is the later Hidden Ability candidate. Tail Crew's actual ability access and learnset still need confirmation.
+Sandslash has 100 Attack and 110 Defense, giving it a straightforward physical role, but its 65 Speed and 55 Special Defense are notable limitations. Ground is physical under the Generation III category rules, so Earthquake uses its 100 Attack and receives STAB. The Generation III TM list also includes useful physical coverage such as Brick Break, Rock Tomb and Iron Tail. Swords Dance appears in Generation III tutor/breeding references, but should only be counted if Tail Crew actually offers that access.
+
+Its pure Ground typing gives it an Electric immunity and avoids Golem's severe 4× Water and Grass weaknesses, although Water, Grass and Ice remain weaknesses. Sand Rush could turn its middling Speed into a strength during Sandstorm, but that weather support is conditional; without it, Sand Veil is the regular-ability alternative. The C+/B− grades assume Tail Crew retains Earthquake compatibility and remain provisional until the in-game TM list is checked.
 
 ### Ekans line → Arbok
 
-**Terminal form Generation III base stats:** 60 / 85 / 69 / 65 / 79 / 80 — **438 BST**  
+**Best ability:** Intimidate*  
+**Rating:** C+ regular / B− shiny — provisional  
 **Type:** Poison  
-**Generation III regular abilities:** Intimidate or Shed Skin  
-**Generation V Hidden Ability candidate:** Unnerve
+**Terminal form Generation III base stats:** 60 / 85 / 69 / 65 / 79 / 80 — **438 BST**  
+**Role:** Intimidate utility / physical coverage attacker
 
-Arbok has 85 Attack and 80 Speed, with Intimidate utility or Shed Skin's status recovery as its conventional Generation III ability options. Poison is physical under the Generation III category rules, so Poison STAB uses Attack. Its relatively low 438 BST makes its full move access and ability reliability important to the eventual grade; no rating is assigned until those Tail Crew details are checked.
+Arbok's 85 Attack, 80 Speed and 438 BST are only average, but its Generation III TM compatibility is better than its level-up list suggests. Sludge Bomb is a 90 BP Poison attack that uses Attack and receives STAB; Earthquake is a 100 BP physical coverage move. Iron Tail and Dig offer further physical options. This gives Arbok a much more coherent offensive plan than its low-power level-up Poison moves imply, provided Tail Crew preserves those TM options.
+
+Intimidate adds useful switch-in support by reducing an opponent's Attack; Glare can provide paralysis utility, while Haze can clear stat changes if those moves and effects work in Tail Crew. Its lower Attack, middling Speed and modest overall stats keep it below Primeape and the stronger attackers. Intimidate is the preferred Generation III regular-ability candidate; Shed Skin is a useful alternative, while Unnerve is the Generation V Hidden Ability candidate. Actual ability availability and move compatibility still need in-game checks.
 
 ## Individual Mega analyses
 
