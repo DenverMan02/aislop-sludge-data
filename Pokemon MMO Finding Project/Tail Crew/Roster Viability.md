@@ -131,7 +131,7 @@ Slowbro has 110 Defense, 80 Special Defense and 100 Special Attack. Its 110 Defe
 **Base stats:** 95 / 75 / 80 / 100 / 110 / 30 — **490 BST**  
 **Role:** Bulky pivot / defensive utility
 
-Slowking shares Slowbro's 100 Special Attack, but shifts its defensive stat spread toward 110 Special Defense rather than 110 Defense. Regenerator supports repeated switching and makes it a durable pivot. Tail Crew has no physical/special split, so do not label this a special wall or assume which incoming moves are checked by Special Defense without testing. Like Slowbro, its very low Speed means it should be valued for staying power and role compression, not sweeping.
+Slowking shares Slowbro's 100 Special Attack, but shifts its defensive stat spread toward 110 Special Defense rather than 110 Defense. Regenerator supports repeated switching and makes it a durable pivot. Tail Crew has no physical/special split, so do not assign incoming move categories to Defense or Special Defense without testing how its damage formula uses those stats. Like Slowbro, its very low Speed means it should be valued for staying power and role compression, not sweeping.
 
 ### Tentacruel
 
