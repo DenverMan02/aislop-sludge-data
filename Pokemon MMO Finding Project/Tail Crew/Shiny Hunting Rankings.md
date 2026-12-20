@@ -164,11 +164,11 @@ Slowbro has 110 Defense and Slowking has 110 Special Defense; under the standard
 ### 17. Jigglypuff line — 1 in 5,120
 **Hunt relevance: D — Low priority (not yet caught)**
 
-- **Observed species:** Jigglypuff. Following Tail Crew's Fairy-type addition, it is now displayed as **Normal/Fairy**.
+- **Officially confirmed species typing:** Tail Crew's update says affected Pokémon use their official-game typings. Jigglypuff/Wigglytuff are **Normal/Fairy**.
 - **Terminal evolution:** Wigglytuff.
 - **Reference Wigglytuff stats:** 140 / 70 / 45 / 75 / 50 / 45 — **425 BST** using the Generation III data baseline.
 - **Defensive update:** Normal/Fairy removes the old Fighting weakness (Fighting is now neutral), resists Bug and Dark, and is immune to Ghost and Dragon. It is newly weak to Poison and Steel. Wigglytuff's enormous 140 HP makes those immunities and resistances useful, so its defensive profile is meaningfully better than the old pure-Normal assessment.
-- **Remaining limitations:** Its 45 Defense, 50 Special Defense and 45 Speed are unchanged. Normal is physical under the Generation III category rules; Fairy was added later and its category and any Fairy move access still need Tail Crew-specific confirmation. The Fairy-type addition does not itself add later-generation moves: keep its movepool on the Generation III baseline and do not assume new Fairy coverage.
+- **Remaining limitations:** Its 45 Defense, 50 Special Defense and 45 Speed are unchanged. Normal is physical under the Generation III category rules; Fairy's Attack/Special Attack category and damaging Fairy move access still need Tail Crew-specific confirmation. The Fairy-type addition does not itself add later-generation moves: keep its movepool on the Generation III baseline and do not assume new Fairy coverage.
 - **Ability caveat:** Do not assign a later-generation standard ability such as Competitive. Use the established Generation III regular-ability / Generation V Hidden Ability data rule, and leave the best ability ungraded until its in-game ability is confirmed.
 - **Why it remains low priority:** The defensive upgrade gives Wigglytuff a real niche and lifts the line out of collection-only status, but its low Speed, weak raw defenses, modest 425 BST and unconfirmed practical moveset still make it a low-priority hunt rather than an active target.
 - **Shiny odds:** 1 in 5,120, matching Tail Crew's official Easy rarity tier.
