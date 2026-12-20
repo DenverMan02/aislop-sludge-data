@@ -1,7 +1,7 @@
 # Tail Crew — Shiny Hunting Rankings
 
 **Last revised:** December 20, 2026  
-**Purpose:** Prioritize shiny hunts using both the actual wild shiny odds for the line and the practical value of its terminal shiny form. This is a hunt-priority list, not a second per-stage viability ranking. **Combat model:** Tail Crew uses Generation III type-based categories (no Generation IV move-by-move split): Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost and Steel are physical; Fire, Water, Grass, Electric, Psychic, Ice, Dragon and Dark are special. Physical moves use Attack/Defense, special moves use Special Attack/Special Defense, and Tail Crew's guide documents 1.5× STAB. Fairy was added later and its category needs separate confirmation.
+Physical categories use Attack and special categories use Special Attack; the standard Generation III defensive pairing is Defense versus physical moves and Special Defense versus special moves, but Tail Crew's defensive-side formula still needs testing,
 
 > **How to read this:** The viability grade is the game-wide regular/shiny grade from [Roster Viability.md](Roster%20Viability.md), using one selected best ability per species. This list ranks evolutionary lines, not every individual stage. Mega forms are listed separately because they can change a line's payoff, but their availability is limited to supported battle modes.
 
@@ -23,7 +23,7 @@
 - **Best ability and shiny ratings:** Regenerator* — Slowbro **A− shiny**; Slowking **A− shiny**.
 - **Mega:** **Mega Slowbro — A− shiny**, with Shell Armor.
 - **Why hunt it:** Both terminal forms have 100 Special Attack, while their defensive spreads create different stat profiles. Regenerator supports repeated switching, and both have useful role potential.
-- **Caveat:** Slowbro has 110 Defense against physical moves, while Slowking has 110 Special Defense against special moves. Water and Psychic are special types, so both lines use their 100 Special Attack for STAB. Mega Slowbro's 180 Defense is substantial, but Mega Evolution is unavailable in open-world real-time fights and server-run boss battles.
+Slowbro has 110 Defense and Slowking has 110 Special Defense; under the standard Generation III defensive pairing, those are their respective physical- and special-bulk advantages. Water and Psychic are special types, so both lines use their 100 Special Attack for STAB. Mega Slowbro's 180 Defense is substantial, but Mega Evolution is unavailable in open-world real-time fights and server-run boss battles.
 
 ### 2. Nidoran♂ line — 1 in 4,096
 **Hunt relevance: B — Worthwhile**
