@@ -56,6 +56,7 @@ A shiny grade does **not** automatically rise. A flat +10% stat increase may imp
 | **Arcanine** | Intimidate* | **B+** | **A−** |
 | **Ninetales** | Drought* | **B−** | **B** |
 | **Hypno** | Insomnia* | **C+** | **B−** |
+| **Mr. Mime** | Technician* | **B** | **B+** |
 | **Dugtrio** | Arena Trap* | **C+** | **B−** |
 | **Pidgeot** | Keen Eye* | **D+** | **D+** |
 | **Raticate** | Hustle* | **C** | **C+** |
@@ -456,6 +457,22 @@ The Generation III learnset includes **Dig** and eventually **Earthquake** (leve
 
 Dugtrio's 405 BST and very poor bulk keep it below bulkier Ground attackers such as Nidoking and Sandslash, but its exceptional Speed and useful Ground STAB justify **C+ regular / B− shiny** as a provisional grade. Tail Crew's +10% shiny stat bonus helps its fragile HP and Defense as well as its Speed and Attack, but it does not transform Dugtrio into a Pokémon that can safely take hits.
 
+### Mr. Mime
+
+**Best ability:** Technician* (Generation V Hidden Ability candidate; Soundproof is the Generation III regular ability)  
+**Rating:** B regular / B+ shiny — provisional  
+**Type:** Psychic / Fairy  
+**Base stats:** 40 / 45 / 65 / 100 / 120 / 90 — **460 BST**  
+**Role:** Fast special utility / specially bulky support attacker
+
+Mr. Mime has a useful combination of **100 Special Attack, 120 Special Defense and 90 Speed**. Its 40 HP and 65 Defense make its physical bulk poor, but it is much more comfortable against special attackers. Psychic is special under Tail Crew's Generation III type categories, and Fairy attacks are also confirmed to use Special Attack in Tail Crew. This gives Mr. Mime a strong attacking-stat fit for either type if it can access damaging Fairy moves. However, the Generation III baseline learnset is primarily Psychic and Normal utility; do not assume modern Fairy attacks such as Dazzling Gleam or Moonblast are available just because Tail Crew updated its typing. Its confirmed baseline Psychic options include Confusion, Psybeam and Psychic.
+
+The new Psychic/Fairy defensive typing is a meaningful upgrade over the original pure-Psychic reference. It resists Fighting by **4×** and is immune to Dragon. Bug and Dark are **neutral overall**, because Psychic's weakness to those types cancels Fairy's resistance. It is weak to Poison, Ghost and Steel, while Psychic attacks are resisted by Psychic. The Dragon immunity and exceptional Fighting matchup give Mr. Mime a distinct defensive niche, although 40 HP and 65 Defense mean it should still avoid physical attacks.
+
+Its Generation III learnset is unusually useful for support: **Light Screen, Reflect, Encore, Substitute, Barrier, Trick and Baton Pass** are all part of the reference level-up pool. This gives it tools beyond simply attacking, including dual screens and disruption. Technician is the Generation V Hidden Ability candidate and could boost low-base-power moves such as Confusion (50 BP) and DoubleSlap (15 BP per hit), but it does not boost stronger attacks such as Psybeam (65 BP) or Psychic (90 BP). Soundproof is the established Generation III regular ability; Filter is a later-added ordinary ability and is not assumed under Tail Crew's older ordinary-ability data baseline.
+
+Mr. Mime is not as immediately threatening as Alakazam: Alakazam has 135 Special Attack and 120 Speed, while Mr. Mime trades that offensive ceiling for 120 Special Defense, useful support moves and much better defensive typing. Its limited HP and physical Defense prevent it from being a true wall, but its mixed utility and strong special profile support **B regular / B+ shiny**. The shiny bonus improves its offense and both defensive sides, though its HP stat remains low in absolute terms. These grades remain provisional until Tail Crew's exact Fairy move access and displayed abilities are checked.
+
 ## Individual Mega analyses
 
 Mega stats are listed in HP / Attack / Defense / Sp. Atk / Sp. Def / Speed order. The original Generation VI Mega forms below use their Generation VI stat spreads. Mega Raichu X/Y are later *Legends: Z-A* forms and use their Generation IX-era spreads instead; Tail Crew's guide confirms the forms are available but does not publish the numerical stats, so check the in-game comparison if it differs.
@@ -565,6 +582,8 @@ These grades describe game-wide individual viability. For team building, combine
 - [Ninetales Generation III stats](https://www.serebii.net/pokedex-rs/038.shtml) and [Ninetales ability data](https://pokemondb.net/pokedex/ninetales) — reference for its 505 BST, Flash Fire and Drought Hidden Ability candidate.
 - [Hypno Generation III stats, abilities and learnset](https://poketrainervault.com/ruby-sapphire-emerald/pokedex/97/) and [Hypno Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Hypno_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for its 483 BST, Insomnia, Psychic moves, Calm Mind and Thief TM compatibility.
 - [Dugtrio Generation III stats and abilities](https://rotomlabs.net/dex/ruby-sapphire/dugtrio), [Diglett Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Diglett_%28Pok%C3%A9mon%29/Generation_III_learnset) and [Dugtrio Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Dugtrio_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for its 405 BST, 120 Speed, Arena Trap / Sand Veil and Ground moves.
+- [Mr. Mime FireRed/LeafGreen stats, ability and trade details](https://rotomlabs.net/dex/firered-leafgreen/mr-mime) — reference for its 460 BST, Soundproof and Route 2 trade. [Generation III learnset](https://pokemondb.net/pokedex/mr-mime/moves/3) — reference for Confusion, Psybeam, Psychic, screens, Encore and other utility moves.
+- [Official Pokémon Mr. Mime Pokédex](https://www.pokemon.com/us/pokedex/122) — current Psychic/Fairy typing and present-day ability list. Tail Crew's ordinary ability pool remains based on Generation III, so Filter is not assumed as an ordinary ability; Technician is the Generation V Hidden Ability candidate.
 - [Parasect Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Parasect_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for Spore and support moves.
 - [Tail Crew friendship guide](https://tailcrew.com/articles/friendship-guide) and [evolution guide](https://tailcrew.com/articles/how-evolution-works) — Crobat's friendship evolution and Graveler's Link Stone evolution.
 - Hidden Ability names are listed as conventional reference data and are not all verified in Tail Crew's own UI.
