@@ -59,7 +59,7 @@ Tail Crew's [type-matchups guide](https://tailcrew.com/articles/type-matchups) e
 
 Under the standard Generation III model, physical moves are checked against Defense and special moves against Special Defense. Tail Crew's exact defensive-side formula still deserves in-game verification.
 
-The game has since added Fairy typing, which was not included in that 17-type guide. Do not assume Fairy's category or the availability of Fairy moves from later main-series games without Tail Crew-specific confirmation.
+Tail Crew later added Fairy typing. The player has confirmed that **Fairy-type attacking moves use Special Attack**. Fairy is therefore a special attacking type in Tail Crew, while the legacy 17 types retain the Generation III type-based categories listed above. Fairy species typings follow the official games, and the Fairy Feather boosts Fairy moves. The typing update does not imply later-generation movepools or regular abilities.
 
 Use these Generation III category rules when assessing the legacy Kanto movepools. Do not apply Generation IV-or-later move-by-move categories. The complete Tail Crew damage formula and any deviations from the documented rules still warrant direct battle testing.
 
@@ -68,7 +68,7 @@ Use these Generation III category rules when assessing the legacy Kanto movepool
 - Kanto species use Generation III base stats, regular abilities, and movepools.
 - Hidden Abilities use the Generation V data baseline.
 - Newer type additions, such as Fairy, are applied independently; they do not imply later-generation movepools or regular-ability updates.
-- Apply the Generation III type-based categories to the legacy Kanto move pool; do not import the later move-by-move category system. Tail Crew's official update now confirms modern Fairy typing for affected species, matching their official Pokémon typings. This confirms defensive type interactions, but does **not** establish whether Fairy-type damaging moves use Attack or Special Attack in Tail Crew; keep that category unresolved until tested.
+- Apply the Generation III type-based categories to the legacy Kanto move pool; do not import the later move-by-move category system. Tail Crew's official update confirms modern Fairy typing for affected species, matching their official Pokémon typings. The player has confirmed that Fairy-type attacking moves use **Special Attack** in Tail Crew.
 
 ### Observed move and learnset clues
 
@@ -78,7 +78,7 @@ Use these Generation III category rules when assessing the legacy Kanto movepool
 - **Official Tail Crew update:** Fairy typing is now live and affected Pokémon use their official-game typings. The announcement specifically names Clefairy, Jigglypuff, Togepi, Marill, Snubbull and Gardevoir, among others. This confirms Clefairy/Clefable as pure Fairy and Jigglypuff/Wigglytuff as Normal/Fairy; other named species receive their corresponding official Fairy typing.
 - **Player-observed:** Clefairy's **Moonlight** appears as a **Fairy-type status move** in Tail Crew. Moonlight restores the user's HP. It was Normal-type in Generations II–V and became Fairy-type in Generation VI, consistent with the official Tail Crew Fairy update.
 - **Official update item:** The new **Fairy Feather** boosts Fairy-type moves. Its exact multiplier and whether it applies to all damaging Fairy moves remain untested.
-- **Important distinction:** The official announcement confirms Fairy species typing and move boosting, but does not specify Fairy's Attack/Special Attack category under Tail Crew's Generation III-style type-based combat rules. Do not assume it uses Special Attack solely because Fairy is normally special in later main-series battle engines.
+- **Player-confirmed battle category:** Fairy-type attacks use Special Attack in Tail Crew. This is now a Tail Crew-specific observation, not an assumption imported from later main-series mechanics.
 - **Generation III reference:** Clefairy learns Moonlight at level 37 and Meteor Mash at level 45. Meteor Mash is Steel-type and physical; the Gen III reference values are 100 BP / 85% accuracy. So yes, the cosmic pink puff legitimately gets Meteor Mash in the Gen III level-up data. Check Tail Crew's displayed BP and level access before assuming the older move values are unchanged.
 - **Player-observed move availability changes:** Mega Punch is now listed/available for the player's **Shiny Mankey**, and Mega Kick for **Pikachu**. The exact in-game unlock method has not been established. Both moves are Normal-type physical attacks; they are non-STAB for Mankey and Pikachu respectively.
 - These observations help identify the underlying data generation and type updates, but do not establish every detail of Tail Crew's damage formula.
@@ -88,7 +88,7 @@ Use these Generation III category rules when assessing the legacy Kanto movepool
 - Fairy typing is live and affected species use the same typings as the official Pokémon games. The announcement names Clefairy, Jigglypuff, Togepi, Marill, Snubbull and Gardevoir, plus additional species.
 - Confirmed implications for tracked lines: Clefairy/Clefable are pure Fairy; Jigglypuff/Wigglytuff are Normal/Fairy. Apply the modern Fairy defensive chart: Fairy is weak to Poison and Steel, resists Fighting, Bug and Dark, and is immune to Dragon. Normal/Fairy additionally retains Normal's Ghost immunity; its Normal Fighting weakness is cancelled by Fairy's Fighting resistance, making Fighting neutral overall.
 - The **Fairy Feather** boosts Fairy moves. Its exact bonus is not yet recorded.
-- The announcement does not define the new Fairy move category under Tail Crew's old type-based Attack/Special Attack system. Keep Fairy's offensive stat mapping unconfirmed pending battle tests.
+- The player has confirmed Fairy-type attacks use Special Attack in Tail Crew. Record this as a player-observed mechanic; the exact damage formula and Fairy Feather multiplier can still be tested separately.
 - The older Tail Crew type-matchups article lists only the original 17 types and should be treated as incomplete for Fairy interactions until updated.
 
 ### Damage-model verification
@@ -384,7 +384,7 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 - Jigglypuff has not been added to the caught roster; treat it as a discovered shiny-hunt candidate only.
 - Its final evolution, Wigglytuff, retains the Generation III base stats of 140 / 70 / 45 / 75 / 50 / 45 (425 BST).
 - **Defensive typing:** Normal/Fairy makes Fighting neutral, resists Bug and Dark, and grants immunities to Ghost and Dragon. Poison and Steel become weaknesses. This is a meaningful defensive improvement, especially alongside Wigglytuff's 140 HP; however, its 45 Defense, 50 Special Defense and 45 Speed remain unchanged.
-- Keep the Kanto data baseline intact: Generation III stats, regular abilities and movepools, plus Generation V Hidden Abilities. The Fairy-type addition does not imply later-generation move or ability additions. Normal is a physical type under the Generation III category rules, so Normal-type moves use Attack; Fairy's category and any Fairy move access need Tail Crew-specific confirmation.
+- Keep the Kanto data baseline intact: Generation III stats, regular abilities and movepools, plus Generation V Hidden Abilities. The Fairy-type addition does not imply later-generation move or ability additions. Normal is a physical type under the Generation III category rules and uses Attack; Fairy-type attacks use Special Attack in Tail Crew. Do not infer damaging Fairy move access from Fairy typing alone.
 - Shiny hunt assessment: provisional **D / low priority**. The defensive upgrade gives Wigglytuff a genuine niche and moves it above collection-only status, but its slow Speed, low raw defenses, modest BST and unconfirmed practical moveset still limit its overall payoff.
 - Do not assume Competitive is available as a regular ability; it is a later-generation ability. Use only the Generation III regular-ability / Generation V Hidden Ability baseline unless in-game data proves otherwise.
 
