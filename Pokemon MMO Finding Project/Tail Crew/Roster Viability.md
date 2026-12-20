@@ -53,6 +53,8 @@ A shiny grade does **not** automatically rise. A flat +10% stat increase may imp
 | **Golem** | Rock Head* | **C+** | **B−** |
 | **Fearow** | Sniper* | **C** | **C+** |
 | **Dodrio** | Early Bird* | **C+** | **B−** |
+| **Arcanine** | Intimidate* | **B+** | **A−** |
+| **Ninetales** | Drought* | **B−** | **B** |
 | **Pidgeot** | Keen Eye* | **D+** | **D+** |
 | **Raticate** | Hustle* | **C** | **C+** |
 | **Persian** | Limber* | **C** | **C+** |
@@ -398,6 +400,30 @@ Persian's **115 Speed** is its defining asset. It can act before many opponents 
 
 Limber's paralysis immunity is useful, particularly on a fast Pokémon that wants to preserve its turn advantage, but it does not improve damage. Technician was added to Persian after Generation III, so it should not be treated as part of Tail Crew's ordinary ability baseline unless the in-game Summary explicitly confirms it. Persian is a fast utility option rather than a high-damage carry. Its speed gives it a niche, but low Attack and frailty keep the grade at **C / C+ shiny**.
 
+### Growlithe line → Arcanine
+
+**Best ability:** Intimidate* (Flash Fire is the alternate Generation III ability; Justified is the Generation V Hidden Ability candidate)  
+**Rating:** B+ regular / A− shiny — provisional  
+**Type:** Fire  
+**Base stats:** 90 / 110 / 80 / 100 / 80 / 95 — **555 BST**  
+**Role:** Bulky mixed attacker with strong utility
+
+Arcanine is one of the better-rounded Kanto final evolutions, with **110 Attack, 100 Special Attack, 95 Speed and 90 HP**. Fire is special under Tail Crew's Generation III type-category rules, so its Fire STAB uses 100 Special Attack rather than 110 Attack. It can still exploit its strong Attack for physical coverage: **Extreme Speed** is a notable Generation III level-up move, although it is Normal-type and therefore non-STAB. This mixed profile makes Arcanine more flexible than a one-stat attacker.
+
+Intimidate is the preferred general-purpose ability because it reduces the opposing side's Attack on entry; Flash Fire can instead create a Fire immunity and boost Arcanine's Fire moves after absorbing one. Which is better depends on the encounter, but Intimidate is the more broadly useful default. Arcanine's combination of strong stats, useful bulk, speed and ability utility supports **B+ regular / A− shiny**. The exact Tail Crew move access, ability availability and ability effects still need in-game confirmation.
+
+### Vulpix line → Ninetales
+
+**Best ability:** Drought* (Generation V Hidden Ability candidate; Flash Fire is the Generation III regular ability)  
+**Rating:** B− regular / B shiny — provisional  
+**Type:** Fire  
+**Base stats:** 73 / 76 / 75 / 81 / 100 / 100 — **505 BST**  
+**Role:** Fast special utility / conditional sun setter
+
+Ninetales has a useful **100 Speed and 100 Special Defense**, but only **81 Special Attack**. Fire is a special type under Tail Crew's Generation III categories, so its Fire STAB relies on that comparatively modest Special Attack. The major reason to consider Ninetales is **Drought**: as a Generation V Hidden Ability candidate, it can provide automatic sun, strengthening Fire attacks and supporting compatible teammates if Tail Crew implements the weather effect normally. Flash Fire is the ordinary Generation III alternative and provides a Fire immunity plus a conditional boost to Fire moves.
+
+Ninetales is not a raw offensive upgrade over Arcanine: it has lower overall stats and much weaker direct damage potential without sun. Its Speed, special bulk and possible team-wide weather role give it a distinct niche, though. The **B− / B shiny** grade assumes Drought is obtainable and works as expected in Tail Crew; without that ability or reliable sun value, its grade would be closer to C range. Check its displayed ability before committing a Fire Stone or major resources.
+
 ## Individual Mega analyses
 
 Mega stats are listed in HP / Attack / Defense / Sp. Atk / Sp. Def / Speed order. The original Generation VI Mega forms below use their Generation VI stat spreads. Mega Raichu X/Y are later *Legends: Z-A* forms and use their Generation IX-era spreads instead; Tail Crew's guide confirms the forms are available but does not publish the numerical stats, so check the in-game comparison if it differs.
@@ -503,6 +529,8 @@ These grades describe game-wide individual viability. For team building, combine
 - [Dodrio Generation III stats and abilities](https://www.serebii.net/pokedex-rs/085.shtml) and [Dodrio Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Dodrio_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for its 460 BST, Run Away/Early Bird and Tri Attack/Drill Peck access.
 - [Victreebel Generation III stats and abilities](https://www.serebii.net/pokedex-rs/071.shtml) and [Victreebel Generation III learnset](https://pokemondb.net/pokedex/victreebel/moves/3) — reference for its mixed attacking stats, Chlorophyll and level-up moves.
 - [Persian Generation III stats and ability](https://www.smogon.com/dex/rs/pokemon/persian/) and [Persian Generation III learnset](https://pokemondb.net/pokedex/persian/moves/3) — reference for its 440 BST, Limber and learnset.
+- [Arcanine Generation III stats and abilities](https://www.smogon.com/dex/rs/pokemon/arcanine/) and [Arcanine Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Arcanine_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for its 555 BST, Intimidate / Flash Fire and Extreme Speed.
+- [Ninetales Generation III stats](https://www.serebii.net/pokedex-rs/038.shtml) and [Ninetales ability data](https://pokemondb.net/pokedex/ninetales) — reference for its 505 BST, Flash Fire and Drought Hidden Ability candidate.
 - [Parasect Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Parasect_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for Spore and support moves.
 - [Tail Crew friendship guide](https://tailcrew.com/articles/friendship-guide) and [evolution guide](https://tailcrew.com/articles/how-evolution-works) — Crobat's friendship evolution and Graveler's Link Stone evolution.
 - Hidden Ability names are listed as conventional reference data and are not all verified in Tail Crew's own UI.
