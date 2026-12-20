@@ -1,4 +1,4 @@
-÷# Tail Crew
+# Tail Crew
 
 **Game:** [Tail Crew](https://tailcrew.com/)  
 **Tracking started:** December 15, 2026  
@@ -9,7 +9,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 
 ## Current Pokémon roster
 
-**17 Pokémon owned (16 caught + 1 purchased).**
+**20 Pokémon owned (19 caught + 1 purchased).**
 
 | Pokémon | Current level / notes |
 |---|---|
@@ -29,6 +29,9 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Geodude | Recently caught; level not recorded |
 | Paras | Recently caught; level not recorded |
 | Zubat | Recently caught; level not recorded |
+| Clefairy | Newly caught; level not recorded |
+| Sandshrew | Newly caught; level not recorded |
+| Ekans | Newly caught; level not recorded |
 | Magikarp | Purchased; level not recorded; planned evolution target: Gyarados |
 
 Levels not listed above have not yet been recorded. Slowpoke and Psyduck were both found at level 12; Tentacool was caught at level 6 after returning to Pallet.
@@ -38,6 +41,7 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 - The player reached **Rival 1.5** and barely won while underleveled.
 - Defeated **Super Nerd Miguel in Mt. Moon**.
 - Purchased **Magikarp**; its eventual evolution, **Gyarados**, has been added to the viability guide.
+- Newly caught **Clefairy, Sandshrew and Ekans**; their levels have not yet been recorded.
 - Chose the **Helix Fossil** over the Dome Fossil, expecting Omastar to be the more viable revival. This is the player's strategic choice, not yet a tested Tail Crew viability conclusion.
 - Player's team was around **levels 4–7**; the rival used two Pokémon at **level 9**. The player won using a full six-Pokémon team.
 - Wild battles are reported to use real-time combat, while rival battles use turn-based combat.
@@ -50,8 +54,10 @@ Tail Crew does **not** use the Generation IV move-by-move physical/special split
 
 Tail Crew's [type-matchups guide](https://tailcrew.com/articles/type-matchups) explicitly documents the legacy categories and a **1.5× same-type attack bonus (STAB)**. For the original 17 types:
 
-These moves use Attack; the remaining legacy types use Special Attack. Under standard Generation III behavior, physical moves are checked against Defense and special moves against Special Defense, but Tail Crew's exact defensive-side formula still deserves in-game verification.
-- **Special:** Fire, Water, Grass, Electric, Psychic, Ice, Dragon, and Dark. These moves use Special Attack against Special Defense.
+- **Physical:** Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost, and Steel. These moves use Attack.
+- **Special:** Fire, Water, Grass, Electric, Psychic, Ice, Dragon, and Dark. These moves use Special Attack.
+
+Under the standard Generation III model, physical moves are checked against Defense and special moves against Special Defense. Tail Crew's exact defensive-side formula still deserves in-game verification.
 
 The game has since added Fairy typing, which was not included in that 17-type guide. Do not assume Fairy's category or the availability of Fairy moves from later main-series games without Tail Crew-specific confirmation.
 
@@ -62,14 +68,17 @@ Use these Generation III category rules when assessing the legacy Kanto movepool
 - Kanto species use Generation III base stats, regular abilities, and movepools.
 - Hidden Abilities use the Generation V data baseline.
 - Newer type additions, such as Fairy, are applied independently; they do not imply later-generation movepools or regular-ability updates.
-- Do not use Generation III's type-based physical/special categories as a battle model for Tail Crew.
+- Apply the Generation III type-based categories to the legacy Kanto move pool; do not import the later move-by-move category system. Fairy-type move/category additions should be recorded separately when directly observed.
 
 ### Observed move and learnset clues
 
 - Tackle has been observed at **35 BP**.
 - Bubble has been observed at **20 BP**.
 - Squirtle's listed level-up moves are Bite (18), Rapid Spin (23), Protect (28), Rain Dance (33), Skull Bash (40), and Hydro Pump (47). This exact sequence matches a Generation II/III Squirtle level-up learnset.
-- These observations help identify the underlying data generation, but do not establish how Tail Crew calculates damage.
+- **Player-observed:** Clefairy's **Moonlight** appears as a **Fairy-type status move** in Tail Crew. Moonlight restores the user's HP. It was Normal-type in Generations II–V and became Fairy-type in Generation VI, so this is a concrete example of modern move typing being applied alongside the older Kanto learnset baseline.
+- **Generation III reference:** Clefairy learns Moonlight at level 37 and Meteor Mash at level 45. Meteor Mash is Steel-type and physical; the Gen III reference values are 100 BP / 85% accuracy. So yes, the cosmic pink puff legitimately gets Meteor Mash in the Gen III level-up data. Check Tail Crew's displayed BP and level access before assuming the older move values are unchanged.
+- **Player-observed move availability changes:** Mega Punch is now listed/available for the player's **Shiny Mankey**, and Mega Kick for **Pikachu**. The exact in-game unlock method has not been established. Both moves are Normal-type physical attacks; they are non-STAB for Mankey and Pikachu respectively.
+- These observations help identify the underlying data generation and type updates, but do not establish every detail of Tail Crew's damage formula.
 
 ### Damage-model verification
 
@@ -189,7 +198,7 @@ Some ability effects were changed after Gen III, so names alone do not establish
 
 Mega Evolution adds further abilities not available to the ordinary base forms; for example Mega Beedrill has Adaptability and Mega Pidgeot has No Guard. These are Mega-form abilities, not evidence that the base species' ordinary ability slots were updated.
 
-Sources checked: Bulbapedia's [List of modified Ability access](https://bulbapedia.bulbagarden.net/wiki/Changed_abilities), [Keen Eye](https://bulbapedia.bulbagarden.net/wiki/Keen_Eye_%28ability%29), [Anger Point](https://bulbapedia.bulbagarden.net/wiki/Anger_Point_%28ability%29), [Oblivious](https://bulbapedia.bulbagarden.net/wiki/Oblivious_%28ability%29), and [Lightning Rod](https://bulbapedia.bulbagarden.net/wiki/Lightning_Rod_%28ability%29).
+Sources checked: [Clefairy Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Clefairy_%28Pok%C3%A9mon%29/Generation_III_learnset), [Moonlight move history](https://bulbapedia.bulbagarden.net/wiki/Moonlight), and the Generation III move-tutor lists for [Mankey](https://pokemondb.net/pokedex/mankey/moves/3) and [Pikachu](https://pokemondb.net/pokedex/pikachu/moves/3). Bulbapedia's [List of modified Ability access](https://bulbapedia.bulbagarden.net/wiki/Changed_abilities), [Keen Eye](https://bulbapedia.bulbagarden.net/wiki/Keen_Eye_%28ability%29), [Anger Point](https://bulbapedia.bulbagarden.net/wiki/Anger_Point_%28ability%29), [Oblivious](https://bulbapedia.bulbagarden.net/wiki/Oblivious_%28ability%29), and [Lightning Rod](https://bulbapedia.bulbagarden.net/wiki/Lightning_Rod_%28ability%29).
 
 ## Base stat era clue: Beedrill / Mega Beedrill
 
