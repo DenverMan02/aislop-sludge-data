@@ -27,6 +27,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Psyduck | Level 12; caught overleveled |
 | Drowzee | Newly caught; level not recorded; eventual evolution: Hypno (level 26 in the Generation III reference) |
 | Diglett | Newly caught in Diglett's Cave; level not recorded; eventual evolution: Dugtrio (level 26 in the Generation III reference) |
+| Mr. Mime | Level 9; received in the Route 2 NPC trade in exchange for Abra; Psychic/Fairy in Tail Crew's updated typing |
 | Nidoran♀ | Level not recorded; caught on an early route using the dialogue-gate bypass |
 | Nidoran♂ | Level not recorded; caught before pausing early-route sneaking |
 | Geodude | Recently caught; level not recorded |
@@ -41,7 +42,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Meowth | Newly caught; level not recorded; eventual evolution: Persian |
 | Magikarp | Purchased; level not recorded; planned evolution target: Gyarados |
 | Oddish | Newly caught on Route 24; level not recorded; eventual branches: Vileplume or Bellossom |
-| Abra | Two copies: one caught on Route 24; a second purchased for 10,800 Pokédollars using 12 Abra shards; eventual evolution: Alakazam |
+| Abra | One remains; two had been owned (one caught on Route 24, one purchased for 10,800 Pokédollars using 12 shards); one exchanged in the Route 2 NPC trade for Mr. Mime |
 
 Levels not listed above have not yet been recorded. Slowpoke and Psyduck were both found at level 12; Tentacool was caught at level 6 after returning to Pallet; Doduo was obtained at level 18.
 
@@ -56,6 +57,7 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 - Further exploration added **Growlithe and Vulpix**; their levels have not yet been recorded. Their terminal forms, Arcanine and Ninetales, are now included in the viability guide.
 - **Drowzee** was newly caught; its level has not yet been recorded. Its terminal form, Hypno, has been added to the viability guide.
 - **Diglett** was caught in Diglett's Cave; its level has not yet been recorded. Its terminal form, Dugtrio, has been added to the viability guide. The cave entrance appears as a door in Tail Crew.
+- **Mr. Mime** was obtained at level 9 through the Route 2 NPC trade, exchanging one Abra. It uses the updated official **Psychic/Fairy** typing in Tail Crew; this is a player-observed acquisition and game-specific type update.
 - A **level 18 Doduo** was obtained after reaching the Christmas-present area beyond a Cut tree. Spearow is retired from the active team but remains owned.
 - Chose the **Helix Fossil** over the Dome Fossil, expecting Omastar to be the more viable revival. This is the player's strategic choice, not yet a tested Tail Crew viability conclusion.
 - Player's team was around **levels 4–7**; the rival used two Pokémon at **level 9**. The player won using a full six-Pokémon team.
@@ -129,6 +131,7 @@ Use these Generation III category rules when assessing the legacy Kanto movepool
 - Confirmed implications for tracked lines: Clefairy/Clefable are pure Fairy; Jigglypuff/Wigglytuff are Normal/Fairy. Apply the modern Fairy defensive chart: Fairy is weak to Poison and Steel, resists Fighting, Bug and Dark, and is immune to Dragon. Normal/Fairy additionally retains Normal's Ghost immunity; its Normal Fighting weakness is cancelled by Fairy's Fighting resistance, making Fighting neutral overall.
 - The **Fairy Feather** boosts Fairy moves. Its exact bonus is not yet recorded.
 - The player has confirmed Fairy-type attacks use Special Attack in Tail Crew. Record this as a player-observed mechanic; the exact damage formula and Fairy Feather multiplier can still be tested separately.
+- **Mr. Mime** is now observed as **Psychic/Fairy** in Tail Crew. Apply the combined defensive chart: Fighting is resisted 4× and Dragon is immune; Bug and Dark are neutral overall because Psychic's weaknesses cancel Fairy's resistances; Poison, Ghost and Steel are weaknesses. Do not assume Mr. Mime has a damaging Fairy move solely from its new typing; its Gen III baseline learnset is Psychic-focused, and actual Tail Crew move access should be checked.
 - The older Tail Crew type-matchups article lists only the original 17 types and should be treated as incomplete for Fairy interactions until updated.
 
 ### Damage-model verification
