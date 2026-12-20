@@ -56,6 +56,7 @@ A shiny grade does **not** automatically rise. A flat +10% stat increase may imp
 | **Arcanine** | Intimidate* | **B+** | **A−** |
 | **Ninetales** | Drought* | **B−** | **B** |
 | **Hypno** | Insomnia* | **C+** | **B−** |
+| **Dugtrio** | Arena Trap* | **C+** | **B−** |
 | **Pidgeot** | Keen Eye* | **D+** | **D+** |
 | **Raticate** | Hustle* | **C** | **C+** |
 | **Persian** | Limber* | **C** | **C+** |
@@ -439,6 +440,22 @@ Hypno's Generation III level-up reference includes **Hypnosis**, **Confusion**, 
 
 Insomnia prevents sleep and is the established Generation III regular ability. Inner Focus is the Generation V Hidden Ability candidate and prevents flinching, but its exact availability and Tail Crew implementation are unconfirmed. Hypno's excellent special bulk, Hypnosis utility, Calm Mind potential and possible Thief coverage make it a useful specialist, but its slow pace and limited damage keep it at **C+ regular / B− shiny** rather than a stronger general-purpose attacker. The shiny +10% stat bonus helps its bulk and modest offense, but does not remove the Speed limitation.
 
+### Diglett line → Dugtrio
+
+**Best ability:** Arena Trap* (Sand Veil is the alternate Generation III ability; Sand Force is the Generation V Hidden Ability candidate)  
+**Rating:** C+ regular / B− shiny — provisional  
+**Type:** Ground  
+**Base stats:** 35 / 80 / 50 / 50 / 70 / 120 — **405 BST**  
+**Role:** Extremely fast Ground attacker / potential trapper
+
+Dugtrio's identity is **120 Speed**. It outspeeds a huge share of the roster and can get its physical Ground STAB in before an opponent has a chance to retaliate. Ground is physical under Tail Crew's Generation III type categories, so its STAB attacks use 80 Attack. Its low 35 HP and 50 Defense are serious drawbacks, however; Dugtrio is not built to absorb hits, and its 70 Special Defense only provides modest protection against special attacks. It should be treated as a fast attacker or revenge killer, not a durable Ground-type replacement for Nidoking.
+
+The Generation III learnset includes **Dig** and eventually **Earthquake** (level 41 in the reference learnset), with **Magnitude** available earlier on Diglett. Dugtrio can also use useful coverage such as Rock Slide by tutor and Rock Tomb / Aerial Ace by TM if Tail Crew preserves those compatibilities. Return is a physical Normal option, but it does not receive STAB. The exact Tail Crew learnset and TM/tutor access still need in-game confirmation.
+
+**Arena Trap** is the preferred ability candidate because it can prevent grounded opponents from fleeing or switching, potentially giving Dugtrio a useful control niche. That value depends on how Tail Crew handles trapping in wild and trainer encounters. Sand Veil is more conditional on sandstorm, while Sand Force is the Generation V Hidden Ability candidate and would improve Ground, Rock and Steel attacks during sand if available. Without verified ability access or a reliable sand team, Dugtrio's strongest consistent asset is its Speed rather than a special ability combination.
+
+Dugtrio's 405 BST and very poor bulk keep it below bulkier Ground attackers such as Nidoking and Sandslash, but its exceptional Speed and useful Ground STAB justify **C+ regular / B− shiny** as a provisional grade. Tail Crew's +10% shiny stat bonus helps its fragile HP and Defense as well as its Speed and Attack, but it does not transform Dugtrio into a Pokémon that can safely take hits.
+
 ## Individual Mega analyses
 
 Mega stats are listed in HP / Attack / Defense / Sp. Atk / Sp. Def / Speed order. The original Generation VI Mega forms below use their Generation VI stat spreads. Mega Raichu X/Y are later *Legends: Z-A* forms and use their Generation IX-era spreads instead; Tail Crew's guide confirms the forms are available but does not publish the numerical stats, so check the in-game comparison if it differs.
@@ -547,6 +564,7 @@ These grades describe game-wide individual viability. For team building, combine
 - [Arcanine Generation III stats and abilities](https://www.smogon.com/dex/rs/pokemon/arcanine/) and [Arcanine Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Arcanine_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for its 555 BST, Intimidate / Flash Fire and Extreme Speed.
 - [Ninetales Generation III stats](https://www.serebii.net/pokedex-rs/038.shtml) and [Ninetales ability data](https://pokemondb.net/pokedex/ninetales) — reference for its 505 BST, Flash Fire and Drought Hidden Ability candidate.
 - [Hypno Generation III stats, abilities and learnset](https://poketrainervault.com/ruby-sapphire-emerald/pokedex/97/) and [Hypno Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Hypno_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for its 483 BST, Insomnia, Psychic moves, Calm Mind and Thief TM compatibility.
+- [Dugtrio Generation III stats and abilities](https://rotomlabs.net/dex/ruby-sapphire/dugtrio), [Diglett Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Diglett_%28Pok%C3%A9mon%29/Generation_III_learnset) and [Dugtrio Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Dugtrio_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for its 405 BST, 120 Speed, Arena Trap / Sand Veil and Ground moves.
 - [Parasect Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Parasect_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for Spore and support moves.
 - [Tail Crew friendship guide](https://tailcrew.com/articles/friendship-guide) and [evolution guide](https://tailcrew.com/articles/how-evolution-works) — Crobat's friendship evolution and Graveler's Link Stone evolution.
 - Hidden Ability names are listed as conventional reference data and are not all verified in Tail Crew's own UI.
