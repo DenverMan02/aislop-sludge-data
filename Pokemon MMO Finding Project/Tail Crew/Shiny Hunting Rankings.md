@@ -23,6 +23,9 @@
 
 Initial viability grades are now recorded in [Roster Viability.md](Roster%20Viability.md): Clefable C+ / B− shiny, Sandslash C+ / B− shiny, and Arbok C+ / B− shiny. Hunt priorities remain pending until their exact Tail Crew Pokédex shiny odds are recorded.
 
+- **Oddish → Vileplume or Bellossom** — caught on Route 24; base shiny odds not yet recorded from Tail Crew's Pokédex. Viability pending; evaluate both terminal branches separately if available.
+- **Abra → Alakazam** — caught on Route 24; base shiny odds not yet recorded from Tail Crew's Pokédex. Viability pending.
+
 ## Ranked shiny hunts
 
 ### 1. Slowpoke line — 1 in 4,096
