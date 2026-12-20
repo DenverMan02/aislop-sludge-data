@@ -51,6 +51,22 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 - Surf encounters can appear early because of how overworld encounters are calculated; the player encountered Surf-accessible Pokémon before normal Surf progression.
 - After Rival 1.5, the trainer-battle camera reportedly failed to return to its normal overworld orientation. This also rotated the effective movement directions and made movement difficult. Whether a reload fully fixes this is not yet confirmed.
 
+## Player-observed upgrade and utility prices
+
+Prices recorded from the in-game economy by the player (December 20, 2026). Treat these as current observations rather than guaranteed permanent prices; check the shop UI again after major updates.
+
+| Service / item | Cost |
+|---|---:|
+| Relearn any move | **1,000 Pokédollars** |
+| EV-reduction berry | **1,000 Pokédollars each** |
+| Evolution stone | **Approximately 2,100–3,000 Pokédollars** |
+| Random nature reroll | **6,000 Pokédollars** |
+| Specific nature mint | **18,000 Pokédollars** |
+| Choose a new regular ability | **20,000 Pokédollars** |
+| Choose the Hidden Ability | **60,000 Pokédollars** |
+
+A Hidden Ability change costs three times as much as choosing a regular ability, ten random nature rerolls, or sixty move relearns. Ability changes are therefore a substantial long-term investment; compare the cost against the Pokémon's actual role and the availability of the desired ability before spending.
+
 ## Battle mechanics: Generation III type-based categories
 
 Tail Crew does **not** use the Generation IV move-by-move physical/special split. It uses the older **Generation III type-based category system**: a move's type determines whether it is physical or special. This distinction matters: "no physical/special split" does **not** mean Attack and Special Attack are interchangeable or that move type is irrelevant.
