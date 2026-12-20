@@ -49,6 +49,7 @@ A shiny grade does **not** automatically rise. A flat +10% stat increase may imp
 | **Raichu** | Lightning Rod | **B−** | **B** |
 | **Blastoise** | Torrent | **B** | **B+** |
 | **Golduck** | Swift Swim* | **C+** | **B−** |
+| **Gyarados** | Intimidate* | **B** | **B+** |
 | **Golem** | Rock Head* | **C+** | **B−** |
 | **Fearow** | Sniper* | **C** | **C+** |
 | **Pidgeot** | Keen Eye* | **D+** | **D+** |
@@ -172,6 +173,18 @@ Blastoise has reliable mixed bulk, 83 Attack and 85 Special Attack. Its 78 Speed
 **Role:** Attacker / conditional rain sweeper
 
 Golduck has 95 Special Attack, 82 Attack and 85 Speed. Swift Swim can double Speed in rain, but its higher grade depends on Tail Crew offering reliable rain setup and the ability working as expected. Tail Crew has no physical/special split, so Water typing alone does not establish which offensive stat its moves use. Outside rain it is a fairly ordinary 500-BST attacker.
+
+### Gyarados
+
+**Best ability:** Intimidate* (Moxie is the Generation V Hidden Ability candidate)  
+**Rating:** B regular / B+ shiny — provisional  
+**Type:** Water / Flying  
+**Generation III base stats:** 95 / 125 / 79 / 60 / 100 / 81 — **540 BST**  
+**Role:** Bulky attacker / Intimidate utility
+
+Gyarados has a strong overall stat spread: 95 HP, 125 Attack, 100 Special Defense and 81 Speed. Its 540 BST is one of the highest among the currently ranked non-Mega Kanto evolutions. Water/Flying gives it a Ground immunity, but also a 4× Electric weakness and a Rock weakness. Intimidate is its Generation III regular ability; Moxie is the Generation V Hidden Ability candidate and may offer a more aggressive alternative if Tail Crew includes and implements it.
+
+The Generation III level-up movepool includes Bite, Dragon Rage, Twister, Hydro Pump, Rain Dance, Dragon Dance and Hyper Beam. Dragon Dance gives it a potentially useful setup option, but its actual Tail Crew move access, ability availability and battle damage still need in-game confirmation. Tail Crew has no physical/special split, so do not infer which offensive stat its moves use from their types. The B/B+ grades are a first-pass estimate based on its excellent raw stats, useful typing and ability options; they should be revisited after testing the actual move pool and damage.
 
 ### Fearow
 
@@ -351,6 +364,7 @@ These grades describe game-wide individual viability. For team building, combine
 - [Pokémon Champions Mega abilities](https://www.serebii.net/pokemonchampions/megaabilities.shtml) — reference for Mega ability assignments.
 - [Pokémon base stats, Generations II–V](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_by_base_stats_%28Generation_III%29) — reference for old base stat spreads.
 - [Golem Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Golem_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for Double-Edge access and Rock Head synergy.
+- [Gyarados Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Gyarados_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for its Kanto-era level-up moves.
 - [Parasect Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Parasect_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for Spore and support moves.
 - [Tail Crew friendship guide](https://tailcrew.com/articles/friendship-guide) and [evolution guide](https://tailcrew.com/articles/how-evolution-works) — Crobat's friendship evolution and Graveler's Link Stone evolution.
 - Hidden Ability names are listed as conventional reference data and are not all verified in Tail Crew's own UI.
