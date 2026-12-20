@@ -182,7 +182,7 @@
 - Hunt relevance is separate from the A–F viability grade. It combines odds, the terminal shiny's practical strength, and how much a Mega actually expands the line's role.
 - A line's Mega is included as a separate payoff, but Mega Evolution is restricted in Tail Crew: the official guide says it can be used in turn-based wild, trainer/story and ranked PvP battles, not open-world real-time fights or server-run boss battles.
 - Each ranked terminal species uses one selected best ability in the viability guide. Some selected abilities and their access conditions remain provisional; the in-game Summary and battle tests take precedence.
-- The shiny +10% stat bonus does not automatically justify a higher tier. Butterfree is the explicit example: shiny E remains E because the old split still makes its STAB attacks use its poor Attack.
+- The shiny +10% stat bonus does not automatically justify a higher tier. Butterfree is the explicit example: shiny E remains provisionally E because its low overall stats, limited bulk and mediocre Speed constrain its value. Do not use a physical/special damage-category assumption to justify the grade.
 - Shiny odds can be affected by the current Shiny Boost event and lures; the numbers here are base wild odds before boosts.
 
 ## Related files
