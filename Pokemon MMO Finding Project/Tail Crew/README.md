@@ -9,7 +9,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 
 ## Current Pokémon roster
 
-**29 Pokémon owned.**
+**30 Pokémon owned.**
 
 | Pokémon | Current level / notes |
 |---|---|
@@ -26,6 +26,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Slowpoke | Level 12; caught overleveled |
 | Psyduck | Level 12; caught overleveled |
 | Drowzee | Newly caught; level not recorded; eventual evolution: Hypno (level 26 in the Generation III reference) |
+| Diglett | Newly caught in Diglett's Cave; level not recorded; eventual evolution: Dugtrio (level 26 in the Generation III reference) |
 | Nidoran♀ | Level not recorded; caught on an early route using the dialogue-gate bypass |
 | Nidoran♂ | Level not recorded; caught before pausing early-route sneaking |
 | Geodude | Recently caught; level not recorded |
@@ -54,6 +55,7 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 - Later route exploration added **Bellsprout and Meowth**; their levels have not yet been recorded.
 - Further exploration added **Growlithe and Vulpix**; their levels have not yet been recorded. Their terminal forms, Arcanine and Ninetales, are now included in the viability guide.
 - **Drowzee** was newly caught; its level has not yet been recorded. Its terminal form, Hypno, has been added to the viability guide.
+- **Diglett** was caught in Diglett's Cave; its level has not yet been recorded. Its terminal form, Dugtrio, has been added to the viability guide. The cave entrance appears as a door in Tail Crew.
 - A **level 18 Doduo** was obtained after reaching the Christmas-present area beyond a Cut tree. Spearow is retired from the active team but remains owned.
 - Chose the **Helix Fossil** over the Dome Fossil, expecting Omastar to be the more viable revival. This is the player's strategic choice, not yet a tested Tail Crew viability conclusion.
 - Player's team was around **levels 4–7**; the rival used two Pokémon at **level 9**. The player won using a full six-Pokémon team.
