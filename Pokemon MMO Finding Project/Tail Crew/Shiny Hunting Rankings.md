@@ -2,7 +2,7 @@
 
 **Last revised:** December 20, 2026  
 **Purpose:** Prioritize shiny hunts using both the actual wild shiny odds for each line and the practical value of its terminal shiny form. This is a hunt-priority list, not a second per-stage viability ranking.  
-**Combat model:** Tail Crew uses Generation III type-based categories (not the later move-by-move split): Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost and Steel use Attack; Fire, Water, Grass, Electric, Psychic, Ice, Dragon and Dark use Special Attack. Tail Crew documents 1.5× STAB. Fairy was added later; its attacking category should only be assigned from Tail Crew-specific evidence.
+**Combat model:** Tail Crew uses Generation III type-based categories (not the later move-by-move split): Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost and Steel use Attack; Fire, Water, Grass, Electric, Psychic, Ice, Dragon and Dark use Special Attack. Tail Crew documents 1.5× STAB. Fairy was added later; the player has confirmed Fairy-type attacks use Special Attack in Tail Crew.
 
 > **How to read this:** The viability grade is the game-wide regular/shiny grade from [Roster Viability.md](Roster%20Viability.md), using one selected best ability per species. This list ranks evolutionary lines, not every individual stage. Mega forms are listed separately because they can change a line's payoff, but their availability is limited to supported battle modes.
 
@@ -168,7 +168,7 @@ Slowbro has 110 Defense and Slowking has 110 Special Defense; under the standard
 - **Terminal evolution:** Wigglytuff.
 - **Reference Wigglytuff stats:** 140 / 70 / 45 / 75 / 50 / 45 — **425 BST** using the Generation III data baseline.
 - **Defensive update:** Normal/Fairy removes the old Fighting weakness (Fighting is now neutral), resists Bug and Dark, and is immune to Ghost and Dragon. It is newly weak to Poison and Steel. Wigglytuff's enormous 140 HP makes those immunities and resistances useful, so its defensive profile is meaningfully better than the old pure-Normal assessment.
-- **Remaining limitations:** Its 45 Defense, 50 Special Defense and 45 Speed are unchanged. Normal is physical under the Generation III category rules; Fairy's Attack/Special Attack category and damaging Fairy move access still need Tail Crew-specific confirmation. The Fairy-type addition does not itself add later-generation moves: keep its movepool on the Generation III baseline and do not assume new Fairy coverage.
+- **Remaining limitations:** Its 45 Defense, 50 Special Defense and 45 Speed are unchanged. Normal is physical under the Generation III category rules; Fairy-type attacks use Special Attack in Tail Crew. Damaging Fairy move access still needs confirmation. The Fairy-type addition does not itself add later-generation moves: keep its movepool on the Generation III baseline and do not assume new Fairy coverage.
 - **Ability caveat:** Do not assign a later-generation standard ability such as Competitive. Use the established Generation III regular-ability / Generation V Hidden Ability data rule, and leave the best ability ungraded until its in-game ability is confirmed.
 - **Why it remains low priority:** The defensive upgrade gives Wigglytuff a real niche and lifts the line out of collection-only status, but its low Speed, weak raw defenses, modest 425 BST and unconfirmed practical moveset still make it a low-priority hunt rather than an active target.
 - **Shiny odds:** 1 in 5,120, matching Tail Crew's official Easy rarity tier.
