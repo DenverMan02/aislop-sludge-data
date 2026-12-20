@@ -61,6 +61,9 @@ A shiny grade does **not** automatically rise. A flat +10% stat increase may imp
 | **Clefable** | Unaware* | **C+** | **B−** |
 | **Sandslash** | Sand Rush* | **B−** | **B** |
 | **Arbok** | Intimidate* | **C** | **C+** |
+| **Vileplume** | Chlorophyll* | **C+** | **B−** |
+| **Bellossom** | Chlorophyll* | **C** | **C+** |
+| **Alakazam** | Magic Guard* | **B+** | **A−** |
 
 * Best-ability choice is provisional where Tail Crew's exact ability slots, availability, or effect have not been fully verified. See each entry and the ability-confidence section.
 
@@ -315,25 +318,46 @@ Arbok's Generation III TM compatibility gives it a functional attack set: Sludge
 
 Arbok is therefore a utility pick rather than a standout sweeper. It can contribute with Poison STAB, coverage and Attack reduction, but its overall stat ceiling is modest. Intimidate is the preferred Generation III regular-ability candidate; Shed Skin is a useful alternative, while Unnerve is the Generation V Hidden Ability candidate. The **C regular / C+ shiny** grades assume Tail Crew preserves Sludge Bomb and Earthquake compatibility and the expected Intimidate effect; those details still need in-game confirmation.
 
-## Additional newly acquired lines — pending initial evaluation
+## Newly acquired lines — initial ratings (provisional)
 
-These newly caught evolutionary lines are recorded for future viability assessment. No grades are assigned yet; check Tail Crew's actual evolution availability, displayed abilities, move lists and TM compatibility before rating them.
+The newly caught Oddish and Abra lines now have separate terminal-form grades. The Oddish line branches into two distinct final forms, so Vileplume and Bellossom are rated separately. Ratings use Generation III Kanto stats, Generation III move categories and the established Generation V Hidden Ability baseline. Tail Crew's exact TM compatibility, ability access and battle effects still require in-game confirmation.
 
-### Oddish line → Vileplume or Bellossom
+### Vileplume
 
-**Current catch:** Oddish; level not recorded.  
-**Potential terminal forms:** Vileplume or Bellossom.  
-**Assessment status:** Pending.
+**Best ability:** Chlorophyll* (Effect Spore is the Generation V Hidden Ability candidate)  
+**Rating:** C+ regular / B− shiny — provisional  
+**Type:** Grass / Poison  
+**Generation III base stats:** 75 / 80 / 85 / 100 / 90 / 50 — **480 BST**  
+**Role:** Bulky Grass special attacker / status utility
 
-This is a branching line, so Vileplume and Bellossom should be assessed separately if both evolution paths are implemented. Do not assume the two forms share the same role, moves or viability. Their Tail Crew evolution requirements and current move access have not yet been checked.
+Vileplume is the more offensive Oddish evolution. Its 100 Special Attack powers Grass STAB, while 85 Defense, 90 Special Defense and 75 HP give it respectable bulk. Grass moves are special under Generation III categories, but Poison moves are physical: Sludge Bomb receives STAB yet uses Vileplume's 80 Attack, not its 100 Special Attack. The Generation III reference movepool includes Petal Dance, Giga Drain, SolarBeam, Stun Spore and Aromatherapy; it can also retain pre-evolution utility such as Sleep Powder if learned before evolving. Sunny Day plus Chlorophyll is a potentially useful pairing: Chlorophyll doubles Speed in sunlight, allowing Vileplume to overcome its poor 50 base Speed while sun is active. Tail Crew's actual move compatibility and Chlorophyll effect should be checked before relying on a self-set Sunny Day strategy.
 
-### Abra line → Alakazam
+Grass / Poison gives Vileplume useful resistances, including Fairy, Fighting, Water and Electric, but it is weak to Fire, Flying, Ice and Psychic. Its Grass STAB is its strongest consistent offensive route; Poison STAB is much less impressive offensively under the old type-based categories because its Attack is only 80. This is a useful specialist with status and sun utility, not a top-tier sweeper. The shiny +10% helps its stats but does not remove the Speed and coverage limitations.
 
-**Current catch:** Abra; level not recorded.  
-**Terminal form:** Alakazam.  
-**Assessment status:** Pending.
+### Bellossom
 
-Alakazam should be assessed as a fast Psychic special attacker using Tail Crew's Generation III Kanto stat/movepool baseline, with Fairy rules kept separate. Its actual evolution method, TM compatibility and displayed ability availability should be confirmed in-game before assigning a grade.
+**Best ability:** Chlorophyll* (Healer is the Generation V Hidden Ability candidate)  
+**Rating:** C regular / C+ shiny — provisional  
+**Type:** Grass  
+**Generation III base stats:** 75 / 80 / 85 / 90 / 100 / 50 — **480 BST**  
+**Role:** Specially bulky Grass attacker / sun utility
+
+Bellossom has the same 480 BST as Vileplume, but shifts 10 points from Special Attack into Special Defense: 90 Special Attack and 100 Special Defense. Grass is special under Generation III categories, so its Grass STAB uses 90 Special Attack. Its Generation III move references include Magical Leaf (60 BP, never misses), Petal Dance, SolarBeam, Giga Drain and Stun Spore; Sleep Powder is a pre-evolution move to preserve if learned before evolving. It can use Sunny Day with Chlorophyll as a potential self-contained Speed strategy, although the setup turn and Tail Crew's implementation need testing.
+
+Pure Grass typing avoids Vileplume's Psychic weakness and resists Ground, but it loses the Poison typing's resistance to Fairy and gains weaknesses to Bug and Poison. Bellossom also lacks Poison STAB; Sludge Bomb, if Tail Crew retains the TM compatibility, is physical and uses its 80 Attack without STAB. Compared with Vileplume, Bellossom is the more specially bulky but less offensively powerful branch. Its role is niche and its 50 base Speed remains poor outside sun, which keeps it below Vileplume in the provisional rankings.
+
+### Alakazam
+
+**Best ability:** Magic Guard* (Generation V Hidden Ability candidate; Synchronize and Inner Focus are the Generation III regular-ability options)  
+**Rating:** B+ regular / A− shiny — provisional  
+**Type:** Psychic  
+**Generation III base stats:** 55 / 50 / 45 / 135 / 85 / 120 — **490 BST**  
+**Role:** Extremely fast special attacker / setup sweeper
+
+Alakazam is the clear strongest long-term investment among these new lines offensively. Its 135 Special Attack and 120 Speed are exceptional, and Psychic is special under the Generation III type-category system, so its Psychic STAB attacks use its strongest stat. The Generation III level-up set includes Psybeam, Future Sight, Calm Mind and Psychic, while Recover and Reflect add useful sustain and team support. Its TM list includes Psychic and Shock Wave, giving it at least one special Electric coverage option if Tail Crew preserves the compatibility. Do not count Shadow Ball as strong coverage: Ghost is physical under Generation III categories, so Shadow Ball uses Alakazam's poor 50 Attack. Focus Punch is also physical and similarly mismatched. Elemental punches appear in some Generation III breeding/tutor references, but they should not be assumed available in Tail Crew unless they appear on its in-game move list.
+
+The downside is extreme frailty: 55 HP and 45 Defense mean many physical hits can threaten it, and its Psychic typing is weak to Bug, Ghost and Dark. Magic Guard is the strongest ability candidate if Tail Crew includes and implements the Generation V Hidden Ability; otherwise Synchronize or Inner Focus are the established Generation III regular-ability options. Alakazam's impressive Speed and Special Attack give it a real top-tier offensive role, but its fragility and uncertainty around evolution access and coverage keep the initial grade at B+ / A− rather than assuming it dominates every matchup. Confirm how Tail Crew handles Kadabra's trade evolution (for example, whether a Link Stone or another item is required) before planning around the final form.
+
 
 ## Individual Mega analyses
 
@@ -431,6 +455,10 @@ These grades describe game-wide individual viability. For team building, combine
 - [Clefable Generation III stats and moves](https://www.serebii.net/pokedex-rs/036.shtml) — Clefable's 473 BST and historical Gen III data.
 - [Sandslash Generation III stats](https://marriland.com/pokedex/sandslash/gen-3/) — Generation III base spread and evolution information.
 - [Arbok Generation III stats and abilities](https://pokemechanics.app/ruby-sapphire/arbok/) — Generation III base spread and regular abilities.
+- [Vileplume Generation III learnset](https://pokemondb.net/pokedex/vileplume/moves/3) — Generation III level-up moves and TM compatibility.
+- [Bellossom Generation III learnset](https://pokemondb.net/pokedex/bellossom/moves/3) — Generation III level-up moves, pre-evolution moves and TM compatibility.
+- [Alakazam Generation III learnset](https://pokemondb.net/pokedex/alakazam/moves/3) — Generation III level-up moves, TM compatibility and category examples.
+- [Generation V Hidden Abilities list](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_with_released_Hidden_Abilities_%28Gen_V%29) — Vileplume's Effect Spore, Bellossom's Healer and Alakazam's Magic Guard candidates.
 - [Golem Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Golem_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for Double-Edge access and Rock Head synergy.
 - [Gyarados Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Gyarados_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for its Kanto-era level-up moves.
 - [Parasect Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Parasect_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for Spore and support moves.
