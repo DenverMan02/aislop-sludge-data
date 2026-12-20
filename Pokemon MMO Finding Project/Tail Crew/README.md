@@ -18,7 +18,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Pidgey | Level not recorded |
 | Tentacool | Level 6 when caught near Pallet |
 | Spearow | Level not recorded |
-| Mankey | Level not recorded |
+| Mankey | Level not recorded; shiny; Attack IV 20, Speed IV 23 |
 | Caterpie | Level not recorded |
 | Weedle | Level not recorded |
 | Pikachu | Level not recorded |
