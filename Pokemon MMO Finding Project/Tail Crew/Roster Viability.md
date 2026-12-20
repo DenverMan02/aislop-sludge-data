@@ -294,7 +294,7 @@ Moonlight is useful recovery, and the player has directly observed it as a Fairy
 ### Sandshrew line → Sandslash
 
 **Best ability:** Sand Rush* (conditional on reliable Sandstorm access; Sand Veil is the Generation III regular ability)  
-**Rating:** C+ regular / B− shiny — provisional  
+**Rating:** B− regular / B shiny — provisional  
 **Type:** Ground  
 **Terminal form Generation III base stats:** 75 / 100 / 110 / 45 / 55 / 65 — **450 BST**  
 **Role:** Physical Ground attacker / physical wall
