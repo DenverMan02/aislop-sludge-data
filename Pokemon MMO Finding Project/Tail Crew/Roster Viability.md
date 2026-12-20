@@ -315,6 +315,26 @@ Arbok's Generation III TM compatibility gives it a functional attack set: Sludge
 
 Arbok is therefore a utility pick rather than a standout sweeper. It can contribute with Poison STAB, coverage and Attack reduction, but its overall stat ceiling is modest. Intimidate is the preferred Generation III regular-ability candidate; Shed Skin is a useful alternative, while Unnerve is the Generation V Hidden Ability candidate. The **C regular / C+ shiny** grades assume Tail Crew preserves Sludge Bomb and Earthquake compatibility and the expected Intimidate effect; those details still need in-game confirmation.
 
+## Additional newly acquired lines — pending initial evaluation
+
+These newly caught evolutionary lines are recorded for future viability assessment. No grades are assigned yet; check Tail Crew's actual evolution availability, displayed abilities, move lists and TM compatibility before rating them.
+
+### Oddish line → Vileplume or Bellossom
+
+**Current catch:** Oddish; level not recorded.  
+**Potential terminal forms:** Vileplume or Bellossom.  
+**Assessment status:** Pending.
+
+This is a branching line, so Vileplume and Bellossom should be assessed separately if both evolution paths are implemented. Do not assume the two forms share the same role, moves or viability. Their Tail Crew evolution requirements and current move access have not yet been checked.
+
+### Abra line → Alakazam
+
+**Current catch:** Abra; level not recorded.  
+**Terminal form:** Alakazam.  
+**Assessment status:** Pending.
+
+Alakazam should be assessed as a fast Psychic special attacker using Tail Crew's Generation III Kanto stat/movepool baseline, with Fairy rules kept separate. Its actual evolution method, TM compatibility and displayed ability availability should be confirmed in-game before assigning a grade.
+
 ## Individual Mega analyses
 
 Mega stats are listed in HP / Attack / Defense / Sp. Atk / Sp. Def / Speed order. The original Generation VI Mega forms below use their Generation VI stat spreads. Mega Raichu X/Y are later *Legends: Z-A* forms and use their Generation IX-era spreads instead; Tail Crew's guide confirms the forms are available but does not publish the numerical stats, so check the in-game comparison if it differs.
