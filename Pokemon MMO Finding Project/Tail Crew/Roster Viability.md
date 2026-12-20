@@ -1,7 +1,7 @@
 # Tail Crew — Individual Pokémon Viability Guide
 
 **Last revised:** December 20, 2026  
-**Scope:** The terminal evolution(s) of the currently tracked owned lines, plus eligible Mega forms. Pre-evolutions and middle stages are deliberately excluded from the viability rankings.  
+**Scope:** The terminal evolution(s) of the currently tracked owned lines, plus eligible Mega forms. Pre-evolutions and middle stages are deliberately excluded from the viability rankings. Newly acquired lines may be listed separately as pending until their Tail Crew move access and battle value can be assessed.  
 **Data baseline:** Generation III base stats, regular abilities and movepools for Kanto species; Generation V Hidden Abilities; Generation VI stat spreads and abilities for Megas introduced in Generation VI; later Mega forms use the stat spreads from their debut game (Mega Raichu X/Y use their *Legends: Z-A* spreads); and Tail Crew's +10% shiny stat bonus. Do not normalize every Mega to a +100 BST increase: Mega Beedrill and Mega Pidgeot are each +110 against their Generation III Tail Crew base forms.
 **Combat model:** Tail Crew does not use the Generation IV move-by-move physical/special split. It uses Generation III type-based categories: Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost and Steel moves use Attack; Fire, Water, Grass, Electric, Psychic, Ice, Dragon and Dark moves use Special Attack. Tail Crew's guide documents 1.5× STAB. Under the standard Generation III model, physical moves are checked against Defense and special moves against Special Defense, but Tail Crew's defensive-side formula still warrants in-game testing. Fairy was added later, so its category needs separate confirmation.
 
@@ -272,6 +272,37 @@ Parasect has 95 Attack, 60 Special Attack, only 30 Speed and 405 BST. Bug is phy
 
 Effect Spore is its Generation III regular ability candidate and can punish contact attacks with status, although that effect is inherently chance-based. Damp is its Generation V Hidden Ability alternative and may be more useful in encounters where Explosion or Self-Destruct is a threat. Tail Crew's actual ability availability, status rules and Parasect learnset should be verified before treating either choice as settled. The shiny bonus improves its Attack and bulk, but 30 Speed remains a major problem.
 
+## Newly acquired lines — pending initial evaluation
+
+These three evolutionary lines have just entered the player's roster. Their Generation III terminal-form stats and conventional ability pools are recorded below, but no letter grades are assigned yet. Tail Crew's displayed ability access, usable move lists and actual battle performance still need checking.
+
+### Clefairy line → Clefable
+
+**Terminal form Generation III base stats:** 95 / 70 / 73 / 85 / 90 / 60 — **473 BST**  
+**Generation III regular ability:** Cute Charm  
+**Generation V Hidden Ability candidate:** Unaware  
+**Current observation:** Clefairy's Moonlight appears as a Fairy-type status move in Tail Crew. Its Generation III level-up reference also includes Meteor Mash at level 45 (Steel, physical; 100 BP / 85% accuracy in Gen III).
+
+Clefairy's Meteor Mash access is not inherently a custom addition: the Generation III level-up list includes it at level 45. Moonlight is another useful era clue: it was Normal-type in Gen III but was changed to Fairy from Generation VI onward. Tail Crew appears to retain the old move's availability while applying its later Fairy typing. The exact Clefairy/Clefable type display, ability and move values should be checked in-game before assigning a final build or grade.
+
+### Sandshrew line → Sandslash
+
+**Terminal form Generation III base stats:** 75 / 100 / 110 / 45 / 55 / 65 — **450 BST**  
+**Type:** Ground  
+**Generation III regular ability:** Sand Veil  
+**Generation V Hidden Ability candidate:** Sand Rush
+
+Sandslash has a strong 100 Attack and 110 Defense, but only 65 Speed and 55 Special Defense. Ground is physical under the Generation III category rules, so its Ground STAB uses Attack. Sand Veil is the Generation III ability candidate; Sand Rush is the later Hidden Ability candidate. Tail Crew's actual ability access and learnset still need confirmation.
+
+### Ekans line → Arbok
+
+**Terminal form Generation III base stats:** 60 / 85 / 69 / 65 / 79 / 80 — **438 BST**  
+**Type:** Poison  
+**Generation III regular abilities:** Intimidate or Shed Skin  
+**Generation V Hidden Ability candidate:** Unnerve
+
+Arbok has 85 Attack and 80 Speed, with Intimidate utility or Shed Skin's status recovery as its conventional Generation III ability options. Poison is physical under the Generation III category rules, so Poison STAB uses Attack. Its relatively low 438 BST makes its full move access and ability reliability important to the eventual grade; no rating is assigned until those Tail Crew details are checked.
+
 ## Individual Mega analyses
 
 Mega stats are listed in HP / Attack / Defense / Sp. Atk / Sp. Def / Speed order. The original Generation VI Mega forms below use their Generation VI stat spreads. Mega Raichu X/Y are later *Legends: Z-A* forms and use their Generation IX-era spreads instead; Tail Crew's guide confirms the forms are available but does not publish the numerical stats, so check the in-game comparison if it differs.
@@ -358,13 +389,16 @@ These grades describe game-wide individual viability. For team building, combine
 
 ## Sources and assumptions
 
-- [Tail Crew type matchups](https://tailcrew.com/articles/type-matchups) — documents Generation III type-based physical/special categories and 1.5× STAB for its legacy types; its listed type set predates Tail Crew's later Fairy addition, so Fairy's category remains unconfirmed.
+- [Tail Crew type matchups](https://tailcrew.com/articles/type-matchups) — documents Generation III type-based attacking-stat categories and 1.5× STAB for legacy types; its listed type set predates Tail Crew's later Fairy addition, so Fairy's attacking category remains unconfirmed.
 - [Tail Crew held items explained](https://tailcrew.com/articles/held-items-explained) — confirms Light Ball doubles both Pikachu's Attack and Special Attack.
 - [Tail Crew Mega Evolution guide](https://tailcrew.com/articles/mega-evolution-guide) — lists Mega forms and Mega rules.
 - [Pokémon Champions Mega abilities](https://www.serebii.net/pokemonchampions/megaabilities.shtml) — reference for Mega ability assignments.
 - [Generation VI Mega stats](https://pokemondb.net/pokedex/stats/gen6) — reference for original Mega spreads, including Mega Beedrill, Mega Pidgeot, Mega Blastoise and Mega Slowbro.
 - [Legends: Z-A Mega Dimension stats](https://www.serebii.net/legendsz-a/dlc-megaevolutions.shtml) — reference for later Mega Raichu X/Y spreads.
 - [Pokémon base stats, Generations II–V]
+- [Clefable Generation III stats and moves](https://www.serebii.net/pokedex-rs/036.shtml) — Clefable's 473 BST and historical Gen III data.
+- [Sandslash Generation III stats](https://marriland.com/pokedex/sandslash/gen-3/) — Generation III base spread and evolution information.
+- [Arbok Generation III stats and abilities](https://pokemechanics.app/ruby-sapphire/arbok/) — Generation III base spread and regular abilities.
 - [Golem Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Golem_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for Double-Edge access and Rock Head synergy.
 - [Gyarados Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Gyarados_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for its Kanto-era level-up moves.
 - [Parasect Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Parasect_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for Spore and support moves.
