@@ -9,7 +9,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 
 ## Current Pokémon roster
 
-**20 Pokémon owned (19 caught + 1 purchased).**
+**22 Pokémon owned (21 caught + 1 purchased).**
 
 | Pokémon | Current level / notes |
 |---|---|
@@ -33,6 +33,8 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Sandshrew | Newly caught; level not recorded |
 | Ekans | Newly caught; level not recorded |
 | Magikarp | Purchased; level not recorded; planned evolution target: Gyarados |
+| Oddish | Newly caught on Route 24; level not recorded; eventual branches: Vileplume or Bellossom |
+| Abra | Newly caught on Route 24; level not recorded; eventual evolution: Alakazam |
 
 Levels not listed above have not yet been recorded. Slowpoke and Psyduck were both found at level 12; Tentacool was caught at level 6 after returning to Pallet.
 
@@ -42,6 +44,7 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 - Defeated **Super Nerd Miguel in Mt. Moon**.
 - Purchased **Magikarp**; its eventual evolution, **Gyarados**, has been added to the viability guide.
 - Newly caught **Clefairy, Sandshrew and Ekans**; their levels have not yet been recorded.
+- After defeating one Nugget Bridge trainer to improve the view of Route 24's grass, the player spotted and caught **Oddish and Abra** early; their levels have not yet been recorded.
 - Chose the **Helix Fossil** over the Dome Fossil, expecting Omastar to be the more viable revival. This is the player's strategic choice, not yet a tested Tail Crew viability conclusion.
 - Player's team was around **levels 4–7**; the rival used two Pokémon at **level 9**. The player won using a full six-Pokémon team.
 - Wild battles are reported to use real-time combat, while rival battles use turn-based combat.
