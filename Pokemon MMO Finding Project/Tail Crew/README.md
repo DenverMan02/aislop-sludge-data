@@ -50,7 +50,7 @@ Tail Crew does **not** use the Generation IV move-by-move physical/special split
 
 Tail Crew's [type-matchups guide](https://tailcrew.com/articles/type-matchups) explicitly documents the legacy categories and a **1.5× same-type attack bonus (STAB)**. For the original 17 types:
 
-- **Physical:** Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost, and Steel. These moves use Attack against Defense.
+These moves use Attack; the remaining legacy types use Special Attack. Under standard Generation III behavior, physical moves are checked against Defense and special moves against Special Defense, but Tail Crew's exact defensive-side formula still deserves in-game verification.
 - **Special:** Fire, Water, Grass, Electric, Psychic, Ice, Dragon, and Dark. These moves use Special Attack against Special Defense.
 
 The game has since added Fairy typing, which was not included in that 17-type guide. Do not assume Fairy's category or the availability of Fairy moves from later main-series games without Tail Crew-specific confirmation.
@@ -73,7 +73,7 @@ Use these Generation III category rules when assessing the legacy Kanto movepool
 
 ### Damage-model verification
 
-The full damage formula still needs game-specific testing, but the category mapping is documented: physical-type moves use Attack versus Defense, and special-type moves use Special Attack versus Special Defense. Record observed damage, attacker stats, defender stats, move power, STAB, type effectiveness, and ability effects separately.
+The attacking-stat category mapping and 1.5× STAB are documented by Tail Crew. Under the standard Generation III model, physical attacks are checked against Defense and special attacks against Special Defense; verify Tail Crew's defensive-side implementation and any formula deviations through battle testing.
 
 ## Abilities and stat display
 
