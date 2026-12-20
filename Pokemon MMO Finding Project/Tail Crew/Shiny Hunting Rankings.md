@@ -31,6 +31,7 @@ Initial viability grades are now recorded in [Roster Viability.md](Roster%20Viab
 - **Growlithe → Arcanine** — newly caught; base shiny odds not yet recorded from Tail Crew's Pokédex. Viability is provisionally **B+ regular / A− shiny**.
 - **Vulpix → Ninetales** — newly caught; base shiny odds not yet recorded from Tail Crew's Pokédex. Viability is provisionally **B− regular / B shiny**, conditional on Drought being available and working as expected.
 - **Drowzee → Hypno** — newly caught; base shiny odds not yet recorded from Tail Crew's Pokédex. Viability is provisionally **C+ regular / B− shiny**. Hypno's Generation III TM compatibility includes Thief, potentially giving it special Dark coverage if Tail Crew retains the compatibility.
+- **Diglett → Dugtrio** — newly caught in Diglett's Cave; base shiny odds not yet recorded from Tail Crew's Pokédex. Viability is provisionally **C+ regular / B− shiny**.
 
 ## Ranked shiny hunts
 
