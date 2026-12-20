@@ -2,7 +2,7 @@
 
 **Game:** [Tail Crew](https://tailcrew.com/)  
 **Tracking started:** December 15, 2026  
-**Last updated:** December 16, 2026  
+**Last updated:** December 20, 2026  
 **Status:** Actively played; early Kanto progression
 
 This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, progression, mechanics, events, bugs, and open questions. Distinguish **player-observed facts** from **guide-reported information** and **working hypotheses**; the game has inconsistent documentation/UI and several mechanics are still being reverse-engineered.
@@ -35,6 +35,7 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 ## Progression and battle notes
 
 - The player reached **Rival 1.5** and barely won while underleveled.
+- Defeated **Super Nerd Miguel in Mt. Moon**.
 - Player's team was around **levels 4–7**; the rival used two Pokémon at **level 9**. The player won using a full six-Pokémon team.
 - Wild battles are reported to use real-time combat, while rival battles use turn-based combat.
 - Surf encounters can appear early because of how overworld encounters are calculated; the player encountered Surf-accessible Pokémon before normal Surf progression.
@@ -69,7 +70,7 @@ Examples under this model:
 - Squirtle's listed level-up moves are Bite (18), Rapid Spin (23), Protect (28), Rain Dance (33), Skull Bash (40), and Hydro Pump (47). This exact sequence matches the Gen II/III Squirtle level-up learnset.
 - Bite illustrates the old category system especially well: it was Normal/Physical in Gen I, Dark/Special in Gen II–III, and Dark/Physical after Gen IV's physical/special split.
 
-**Important caveat:** These observations strongly support the old type-based category model, but not every modern move or type has been tested in Tail Crew. Newer types such as Fairy, and moves introduced after Gen III, need in-game verification. Do not assume all moves use their earliest-ever implementation; that is a hypothesis, not established behavior.
+**Important caveat:** These observations strongly support the old type-based category model, but not every modern move or type interaction has been tested in Tail Crew. Fairy typing has now been added to relevant Pokémon, but its move-category behavior and exact in-game effectiveness should still be verified. The Kanto Pokémon data baseline remains Generation III stats, regular abilities and movepools, with Generation V Hidden Abilities; adding a newer type does not imply a later-generation movepool or ability update.
 
 ### Lunala / modern Pokémon implications (theory only)
 
@@ -365,12 +366,14 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 
 ## Additional shiny-hunt candidate: Jigglypuff
 
-- **Player-observed:** Tail Crew lists Jigglypuff as a **pure Normal-type** Pokémon.
+- **Player-observed:** Following Tail Crew's Fairy-type addition, Jigglypuff is now displayed as **Normal/Fairy**.
 - **Player-reported shiny odds:** **1 in 5,120**. This corresponds to Tail Crew's official Easy catch-rate rarity tier.
 - Jigglypuff has not been added to the caught roster; treat it as a discovered shiny-hunt candidate only.
-- Its final evolution, Wigglytuff, has pre-Gen-VI base stats of 140 / 70 / 45 / 75 / 50 / 45 (425 BST). Under the current old type-based battle model, Normal STAB is Physical and uses its 70 Attack.
-- Shiny hunt assessment: provisional **C / low priority**. Wigglytuff's huge HP and reasonable offenses are useful, but its low Speed and weak defenses limit its long-term game-wide viability. A shiny's +10% bonus does not remove those weaknesses.
-- Do not assume Competitive is available as a standard Tail Crew ability; that ability slot was introduced later in the main series. Check the in-game ability screen before assigning ability-dependent grades.
+- Its final evolution, Wigglytuff, retains the Generation III base stats of 140 / 70 / 45 / 75 / 50 / 45 (425 BST).
+- **Defensive typing:** Normal/Fairy makes Fighting neutral, resists Bug and Dark, and grants immunities to Ghost and Dragon. Poison and Steel become weaknesses. This is a meaningful defensive improvement, especially alongside Wigglytuff's 140 HP; however, its 45 Defense, 50 Special Defense and 45 Speed remain unchanged.
+- Keep the Kanto data baseline intact: Generation III stats, regular abilities and movepools, plus Generation V Hidden Abilities. The Fairy-type addition does not imply later-generation move or ability additions. Normal STAB remains Physical under the observed old type-based model and uses 70 Attack; do not assume new Fairy coverage without checking the actual in-game moves.
+- Shiny hunt assessment: provisional **D / low priority**. The defensive upgrade gives Wigglytuff a genuine niche and moves it above collection-only status, but its slow Speed, low raw defenses, modest BST and unconfirmed practical moveset still limit its overall payoff.
+- Do not assume Competitive is available as a regular ability; it is a later-generation ability. Use only the Generation III regular-ability / Generation V Hidden Ability baseline unless in-game data proves otherwise.
 
 
 ## New catch: Nidoran♂
