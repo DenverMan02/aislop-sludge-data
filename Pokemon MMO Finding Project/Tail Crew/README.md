@@ -9,7 +9,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 
 ## Current Pokémon roster
 
-**28 Pokémon owned.**
+**29 Pokémon owned.**
 
 | Pokémon | Current level / notes |
 |---|---|
@@ -25,6 +25,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Pikachu | Level not recorded |
 | Slowpoke | Level 12; caught overleveled |
 | Psyduck | Level 12; caught overleveled |
+| Drowzee | Newly caught; level not recorded; eventual evolution: Hypno (level 26 in the Generation III reference) |
 | Nidoran♀ | Level not recorded; caught on an early route using the dialogue-gate bypass |
 | Nidoran♂ | Level not recorded; caught before pausing early-route sneaking |
 | Geodude | Recently caught; level not recorded |
@@ -52,6 +53,7 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 - After defeating one Nugget Bridge trainer to improve the view of Route 24's grass, the player spotted and caught **Oddish and Abra** early; their levels have not yet been recorded.
 - Later route exploration added **Bellsprout and Meowth**; their levels have not yet been recorded.
 - Further exploration added **Growlithe and Vulpix**; their levels have not yet been recorded. Their terminal forms, Arcanine and Ninetales, are now included in the viability guide.
+- **Drowzee** was newly caught; its level has not yet been recorded. Its terminal form, Hypno, has been added to the viability guide.
 - A **level 18 Doduo** was obtained after reaching the Christmas-present area beyond a Cut tree. Spearow is retired from the active team but remains owned.
 - Chose the **Helix Fossil** over the Dome Fossil, expecting Omastar to be the more viable revival. This is the player's strategic choice, not yet a tested Tail Crew viability conclusion.
 - Player's team was around **levels 4–7**; the rival used two Pokémon at **level 9**. The player won using a full six-Pokémon team.
@@ -115,6 +117,7 @@ Use these Generation III category rules when assessing the legacy Kanto movepool
 - **Player-confirmed battle category:** Fairy-type attacks use Special Attack in Tail Crew. This is now a Tail Crew-specific observation, not an assumption imported from later main-series mechanics.
 - **Generation III reference:** Clefairy learns Moonlight at level 37 and Meteor Mash at level 45. Meteor Mash is Steel-type and physical; the Gen III reference values are 100 BP / 85% accuracy. So yes, the cosmic pink puff legitimately gets Meteor Mash in the Gen III level-up data. Check Tail Crew's displayed BP and level access before assuming the older move values are unchanged.
 - **Player-observed move availability changes:** Mega Punch is now listed/available for the player's **Shiny Mankey**, and Mega Kick for **Pikachu**. The exact in-game unlock method has not been established. Both moves are Normal-type physical attacks; they are non-STAB for Mankey and Pikachu respectively.
+- **Generation III compatibility clue:** Hypno can learn TM46 **Thief** in the standard Generation III TM compatibility data. Dark is a special type under Tail Crew's type-based categories, so if Tail Crew preserves this compatibility, Hypno could use its Special Attack for super-effective Dark coverage against Psychic-types. Tail Crew compatibility must be confirmed in-game.
 - **Player-observed TM:** Return has been acquired. Under the Generation III type-based categories, Normal is physical and Return uses Attack; its exact Tail Crew move power/availability should be checked in-game.
 - These observations help identify the underlying data generation and type updates, but do not establish every detail of Tail Crew's damage formula.
 
