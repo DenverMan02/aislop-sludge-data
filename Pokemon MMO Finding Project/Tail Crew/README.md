@@ -101,7 +101,7 @@ The attacking-stat category mapping and 1.5× STAB are documented by Tail Crew. 
 - Tail Crew's documentation reportedly gives Koffing and Gengar with Levitate as examples of abilities affecting battles.
 - Mega Evolution may change a Pokémon's ability; do not assume this means abilities are exclusive to Megas.
 - A displayed stat total of **88** for Squirtle was initially mistaken for its base stat total. The player realized this number is a level-/evolution-adjusted stat total used to compare stat differences between evolutionary stages; it is **not** Squirtle's actual BST.
-- Friendship gain is reportedly **daily limited**. The exact cap and reset behavior have not yet been established.
+- **Player clarification (December 20, 2026): friendship gain is limited separately for each individual Pokémon per day**, not by one shared party-wide cap. This means multiple friendship evolutions can each progress against their own daily limit. The exact amount and reset time remain unconfirmed.
 
 ## Evolutions and learnsets
 
