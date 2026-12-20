@@ -52,8 +52,10 @@ A shiny grade does **not** automatically rise. A flat +10% stat increase may imp
 | **Gyarados** | Intimidate* | **C** | **C+** |
 | **Golem** | Rock Head* | **C+** | **B−** |
 | **Fearow** | Sniper* | **C** | **C+** |
+| **Dodrio** | Early Bird* | **C+** | **B−** |
 | **Pidgeot** | Keen Eye* | **D+** | **D+** |
 | **Raticate** | Hustle* | **C** | **C+** |
+| **Persian** | Limber* | **C** | **C+** |
 | **Beedrill** | Sniper* | **D** | **D+** |
 | **Butterfree** | Compound Eyes* | **E** | **E** |
 | **Crobat** | Infiltrator* | **B−** | **B** |
@@ -62,6 +64,7 @@ A shiny grade does **not** automatically rise. A flat +10% stat increase may imp
 | **Sandslash** | Sand Rush* | **B−** | **B** |
 | **Arbok** | Intimidate* | **C** | **C+** |
 | **Vileplume** | Chlorophyll* | **C+** | **B−** |
+| **Victreebel** | Chlorophyll* | **C+** | **B−** |
 | **Bellossom** | Chlorophyll* | **C** | **C+** |
 | **Alakazam** | Magic Guard* | **B+** | **A−** |
 
@@ -320,7 +323,7 @@ Arbok is therefore a utility pick rather than a standout sweeper. It can contrib
 
 ## Newly acquired lines — initial ratings (provisional)
 
-The newly caught Oddish and Abra lines now have separate terminal-form grades. The Oddish line branches into two distinct final forms, so Vileplume and Bellossom are rated separately. Ratings use Generation III Kanto stats, Generation III move categories and the established Generation V Hidden Ability baseline. Tail Crew's exact TM compatibility, ability access and battle effects still require in-game confirmation.
+The newly acquired Oddish, Abra, Bellsprout, Meowth, and Doduo lines now have separate terminal-form grades. The Oddish line branches into two distinct final forms, so Vileplume and Bellossom are rated separately. Ratings use Generation III Kanto stats, Generation III move categories and the established Generation V Hidden Ability baseline. Tail Crew's exact TM compatibility, ability access and battle effects still require in-game confirmation.
 
 ### Vileplume
 
@@ -358,6 +361,42 @@ Alakazam is the clear strongest long-term investment among these new lines offen
 
 The downside is extreme frailty: 55 HP and 45 Defense mean many physical hits can threaten it, and its Psychic typing is weak to Bug, Ghost and Dark. Magic Guard is the strongest ability candidate if Tail Crew includes and implements the Generation V Hidden Ability; otherwise Synchronize or Inner Focus are the established Generation III regular-ability options. Alakazam's impressive Speed and Special Attack give it a real top-tier offensive role, but its fragility and uncertainty around evolution access and coverage keep the initial grade at B+ / A− rather than assuming it dominates every matchup. Confirm how Tail Crew handles Kadabra's trade evolution (for example, whether a Link Stone or another item is required) before planning around the final form.
 
+
+### Doduo line → Dodrio
+
+**Best ability:** Early Bird* (Run Away is the alternate Generation III ability)  
+**Rating:** C+ regular / B− shiny — provisional  
+**Type:** Normal / Flying  
+**Base stats:** 60 / 110 / 70 / 60 / 60 / 100 — **460 BST**  
+**Role:** Fast physical attacker
+
+Dodrio has a strong **110 Attack and 100 Speed**, making it a more powerful long-term bird than Fearow's 90 Attack while keeping the same base Speed. Both Normal and Flying are physical under Tail Crew's Generation III category rules, so both STAB types use Dodrio's 110 Attack. The Generation III learnset includes **Tri Attack** and **Drill Peck** as its main same-type attacks; Drill Peck is a later level-up option in the reference learnsets, so confirm Tail Crew's displayed level and availability before planning around it.
+
+The drawback is its modest bulk: 60 HP, 70 Defense and 60 Special Defense leave it vulnerable when it cannot move first. Run Away is helpful for escaping wild encounters, while Early Bird reduces sleep duration; neither provides a direct offensive multiplier. Dodrio is a straightforward fast attacker and a sensible upgrade over an unevolved Spearow, but its frailty and limited defensive utility keep it in C rather than B overall. The shiny +10% stat bonus improves its offense and survivability enough for a provisional **B− shiny** grade.
+
+### Bellsprout line → Victreebel
+
+**Best ability:** Chlorophyll* (Gluttony is the Generation V Hidden Ability candidate)  
+**Rating:** C+ regular / B− shiny — provisional  
+**Type:** Grass / Poison  
+**Base stats:** 80 / 105 / 65 / 100 / 60 / 70 — **480 BST**  
+**Role:** Mixed Grass/Poison attacker and conditional sun sweeper
+
+Victreebel has a useful mixed offensive spread: **105 Attack and 100 Special Attack**. Under Tail Crew's Generation III type categories, Poison attacks are physical and use its 105 Attack, while Grass attacks are special and use its 100 Special Attack. That lets it make meaningful use of both STAB types rather than relying on one attacking stat. Its Generation III level-up references include Razor Leaf and Sleep Powder; Sludge Bomb would be an appealing physical Poison STAB option if Tail Crew preserves its TM compatibility.
+
+Victreebel trades some of Vileplume's defensive comfort for more Attack and Speed: it has 70 Speed against Vileplume's 50, but only 65 Defense and 60 Special Defense. Chlorophyll can help patch its Speed under sun, although reliable sun setup and the ability's Tail Crew implementation still need testing. It is the more offensively flexible branch, while Vileplume is the safer bulky choice. The combination of dual attacking stats, useful status access and a conditional Speed tool supports **C+ / B− shiny**, pending in-game move and ability verification.
+
+### Meowth line → Persian
+
+**Best ability:** Limber* (Generation III regular ability; do not assume later Technician access)  
+**Rating:** C regular / C+ shiny — provisional  
+**Type:** Normal  
+**Base stats:** 65 / 70 / 60 / 65 / 65 / 115 — **440 BST**  
+**Role:** Very fast utility attacker
+
+Persian's **115 Speed** is its defining asset. It can act before many opponents and use its speed for utility, but its 70 Attack is only moderate and its 60/65 defensive stats make it fragile. Normal is physical under the Generation III category rules, so Normal STAB uses Attack; its 65 Special Attack does not improve those moves. Dark coverage such as Bite or Faint Attack is special in this ruleset, but it is non-STAB and uses the lower 65 Special Attack.
+
+Limber's paralysis immunity is useful, particularly on a fast Pokémon that wants to preserve its turn advantage, but it does not improve damage. Technician was added to Persian after Generation III, so it should not be treated as part of Tail Crew's ordinary ability baseline unless the in-game Summary explicitly confirms it. Persian is a fast utility option rather than a high-damage carry. Its speed gives it a niche, but low Attack and frailty keep the grade at **C / C+ shiny**.
 
 ## Individual Mega analyses
 
@@ -461,6 +500,9 @@ These grades describe game-wide individual viability. For team building, combine
 - [Generation V Hidden Abilities list](https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_with_released_Hidden_Abilities_%28Gen_V%29) — Vileplume's Effect Spore, Bellossom's Healer and Alakazam's Magic Guard candidates.
 - [Golem Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Golem_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for Double-Edge access and Rock Head synergy.
 - [Gyarados Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Gyarados_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for its Kanto-era level-up moves.
+- [Dodrio Generation III stats and abilities](https://www.serebii.net/pokedex-rs/085.shtml) and [Dodrio Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Dodrio_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for its 460 BST, Run Away/Early Bird and Tri Attack/Drill Peck access.
+- [Victreebel Generation III stats and abilities](https://www.serebii.net/pokedex-rs/071.shtml) and [Victreebel Generation III learnset](https://pokemondb.net/pokedex/victreebel/moves/3) — reference for its mixed attacking stats, Chlorophyll and level-up moves.
+- [Persian Generation III stats and ability](https://www.smogon.com/dex/rs/pokemon/persian/) and [Persian Generation III learnset](https://pokemondb.net/pokedex/persian/moves/3) — reference for its 440 BST, Limber and learnset.
 - [Parasect Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Parasect_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for Spore and support moves.
 - [Tail Crew friendship guide](https://tailcrew.com/articles/friendship-guide) and [evolution guide](https://tailcrew.com/articles/how-evolution-works) — Crobat's friendship evolution and Graveler's Link Stone evolution.
 - Hidden Ability names are listed as conventional reference data and are not all verified in Tail Crew's own UI.
