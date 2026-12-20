@@ -59,8 +59,8 @@ A shiny grade does **not** automatically rise. A flat +10% stat increase may imp
 | **Crobat** | Infiltrator* | **B−** | **B** |
 | **Parasect** | Effect Spore* | **D+** | **C−** |
 | **Clefable** | Unaware* | **C+** | **B−** |
-| **Sandslash** | Sand Rush* | **C+** | **B−** |
-| **Arbok** | Intimidate* | **C+** | **B−** |
+| **Sandslash** | Sand Rush* | **B−** | **B** |
+| **Arbok** | Intimidate* | **C** | **C+** |
 
 * Best-ability choice is provisional where Tail Crew's exact ability slots, availability, or effect have not been fully verified. See each entry and the ability-confidence section.
 
@@ -115,7 +115,7 @@ Sheer Force may turn compatible coverage moves into strong attacks, but that cei
 
 Primeape has a strong 105 Attack and 95 Speed, giving it a useful fast physical-attacker profile. Fighting is physical under the Generation III category rules, so its Fighting STAB uses Attack. The Generation III learnset offers Low Kick and Karate Chop, followed later by Cross Chop (100 BP / 80% accuracy); the exact learn level varies by Gen III game, so Tail Crew's in-game list takes precedence. The player's observed Mega Punch is a Normal-type physical coverage move, not STAB, and should not be mistaken for Primeape's main offensive option. Defiant can punish opposing stat drops, but its value depends on enemy behavior and ability implementation.
 
-The player's Mankey is already shiny, so its eventual Primeape receives Tail Crew's +10% to all six stats. That makes it a worthwhile progression investment: the shiny form effectively gets about 115 Attack and 105 Speed from its 105 / 95 base values, while retaining Primeape's Fighting STAB. It is still a mid-tier option rather than a top-end long-term carry. Primeape is treated as the terminal form currently tracked in this Tail Crew line; do not assume Annihilape or another later evolution is implemented without checking the in-game evolution data.
+The player's Mankey is already shiny, with **20 Attack IV and 23 Speed IV**. Tail Crew's IV guide labels values from 16–25 as "Pretty good"; these are not near-perfect rolls, but they are in exactly the two stats a physical attacker wants. Its eventual Primeape also receives Tail Crew's +10% to all six stats, making this particular specimen a worthwhile progression investment: the shiny bonus improves its already strong 105 Attack / 95 Speed base profile, and its two known IVs reinforce those same roles. It is still a mid-tier option rather than a top-end long-term carry. Primeape is treated as the terminal form currently tracked in this Tail Crew line; do not assume Annihilape or another later evolution is implemented without checking the in-game evolution data.
 
 ### Slowbro
 
@@ -299,9 +299,9 @@ Moonlight is useful recovery, and the player has directly observed it as a Fairy
 **Terminal form Generation III base stats:** 75 / 100 / 110 / 45 / 55 / 65 — **450 BST**  
 **Role:** Physical Ground attacker / physical wall
 
-Sandslash has 100 Attack and 110 Defense, giving it a straightforward physical role, but its 65 Speed and 55 Special Defense are notable limitations. Ground is physical under the Generation III category rules, so Earthquake uses its 100 Attack and receives STAB. The Generation III TM list also includes useful physical coverage such as Brick Break, Rock Tomb and Iron Tail. Swords Dance appears in Generation III tutor/breeding references, but should only be counted if Tail Crew actually offers that access.
+Sandslash has 100 Attack and 110 Defense, giving it a strong physical profile, but its 65 Speed and 55 Special Defense are real limitations. Ground is physical under the Generation III category rules, so Earthquake uses its 100 Attack and receives STAB. Generation III TM compatibility also includes Sandstorm, Brick Break, Iron Tail and Rock Tomb. The important synergy is that Sandslash can set its own Sandstorm and then exploit Sand Rush: its 65 base Speed effectively becomes 130 while the weather is active. That gives it a credible self-contained setup-and-sweep role instead of relying entirely on team support.
 
-Its pure Ground typing gives it an Electric immunity and avoids Golem's severe 4× Water and Grass weaknesses, although Water, Grass and Ice remain weaknesses. Sand Rush could turn its middling Speed into a strength during Sandstorm, but that weather support is conditional; without it, Sand Veil is the regular-ability alternative. The C+/B− grades assume Tail Crew retains Earthquake compatibility and remain provisional until the in-game TM list is checked.
+This is why Sandslash rises above the other two new catches: it combines a strong 100-BP STAB attack, high Defense, and a weather ability that can patch its biggest weakness. It still has only 55 Special Defense, and spending a turn to establish Sandstorm can be costly; the **B− regular / B shiny** grades are conditional on Tail Crew preserving Sand Rush, Sandstorm access and their expected effects. If Sand Rush is unavailable or fails to work as expected, its practical grade should fall back toward C+.
 
 ### Ekans line → Arbok
 
@@ -311,9 +311,9 @@ Its pure Ground typing gives it an Electric immunity and avoids Golem's severe 4
 **Terminal form Generation III base stats:** 60 / 85 / 69 / 65 / 79 / 80 — **438 BST**  
 **Role:** Intimidate utility / physical coverage attacker
 
-Arbok's 85 Attack, 80 Speed and 438 BST are only average, but its Generation III TM compatibility is better than its level-up list suggests. Sludge Bomb is a 90 BP Poison attack that uses Attack and receives STAB; Earthquake is a 100 BP physical coverage move. Iron Tail and Dig offer further physical options. This gives Arbok a much more coherent offensive plan than its low-power level-up Poison moves imply, provided Tail Crew preserves those TM options.
+Arbok's Generation III TM compatibility gives it a functional attack set: Sludge Bomb is a 90-BP Poison attack that uses Attack and receives STAB, while Earthquake provides 100-BP physical coverage. Its level-up utility also includes Glare and Haze, and Intimidate can weaken an opponent on entry. Those are legitimate tools, but 85 Attack, 80 Speed, 60 HP and 438 BST leave it with limited raw power and bulk compared with more complete attackers.
 
-Intimidate adds useful switch-in support by reducing an opponent's Attack; Glare can provide paralysis utility, while Haze can clear stat changes if those moves and effects work in Tail Crew. Its lower Attack, middling Speed and modest overall stats keep it below Primeape and the stronger attackers. Intimidate is the preferred Generation III regular-ability candidate; Shed Skin is a useful alternative, while Unnerve is the Generation V Hidden Ability candidate. Actual ability availability and move compatibility still need in-game checks.
+Arbok is therefore a utility pick rather than a standout sweeper. It can contribute with Poison STAB, coverage and Attack reduction, but its overall stat ceiling is modest. Intimidate is the preferred Generation III regular-ability candidate; Shed Skin is a useful alternative, while Unnerve is the Generation V Hidden Ability candidate. The **C regular / C+ shiny** grades assume Tail Crew preserves Sludge Bomb and Earthquake compatibility and the expected Intimidate effect; those details still need in-game confirmation.
 
 ## Individual Mega analyses
 
