@@ -55,6 +55,7 @@ A shiny grade does **not** automatically rise. A flat +10% stat increase may imp
 | **Dodrio** | Early Bird* | **C+** | **B−** |
 | **Arcanine** | Intimidate* | **B+** | **A−** |
 | **Ninetales** | Drought* | **B−** | **B** |
+| **Hypno** | Insomnia* | **C+** | **B−** |
 | **Pidgeot** | Keen Eye* | **D+** | **D+** |
 | **Raticate** | Hustle* | **C** | **C+** |
 | **Persian** | Limber* | **C** | **C+** |
@@ -424,6 +425,20 @@ Ninetales has a useful **100 Speed and 100 Special Defense**, but only **81 Spec
 
 Ninetales is not a raw offensive upgrade over Arcanine: it has lower overall stats and much weaker direct damage potential without sun. Its Speed, special bulk and possible team-wide weather role give it a distinct niche, though. The **B− / B shiny** grade assumes Drought is obtainable and works as expected in Tail Crew; without that ability or reliable sun value, its grade would be closer to C range. Check its displayed ability before committing a Fire Stone or major resources.
 
+### Drowzee line → Hypno
+
+**Best ability:** Insomnia* (Generation III regular ability; Inner Focus is the Generation V Hidden Ability candidate)  
+**Rating:** C+ regular / B− shiny — provisional  
+**Type:** Psychic  
+**Base stats:** 85 / 73 / 70 / 73 / 115 / 67 — **483 BST**  
+**Role:** Specially bulky Psychic utility / status support
+
+Hypno's standout stat is **115 Special Defense**, backed by 85 HP. That gives it a genuine special-wall profile, especially against special attackers that cannot exploit its Bug, Ghost or Dark weaknesses. Its offensive stats are much less impressive: only **73 Special Attack and 67 Speed**. Psychic is special under Tail Crew's Generation III category rules, so its Psychic STAB uses that modest 73 Special Attack. It is not a second Alakazam; it is a slower, bulkier utility option.
+
+Hypno's Generation III level-up reference includes **Hypnosis**, **Confusion**, **Headbutt**, **Poison Gas**, and eventually **Psychic** at level 35 in the FireRed/LeafGreen learnset. It can also learn **Calm Mind** by TM, which could improve its Special Attack and Special Defense together if Tail Crew preserves the compatibility and stat-boost effect. Most interestingly, the Generation III TM list includes **TM46 Thief** for Hypno. Dark is a special type under Tail Crew's system, so Thief would use Hypno's 73 Special Attack and hit Psychic-types super effectively; its 40 BP is modest, but it supplies a type of coverage Alakazam lacks in the player's observed move options. Verify that Tail Crew actually offers Thief to Drowzee/Hypno before planning around it.
+
+Insomnia prevents sleep and is the established Generation III regular ability. Inner Focus is the Generation V Hidden Ability candidate and prevents flinching, but its exact availability and Tail Crew implementation are unconfirmed. Hypno's excellent special bulk, Hypnosis utility, Calm Mind potential and possible Thief coverage make it a useful specialist, but its slow pace and limited damage keep it at **C+ regular / B− shiny** rather than a stronger general-purpose attacker. The shiny +10% stat bonus helps its bulk and modest offense, but does not remove the Speed limitation.
+
 ## Individual Mega analyses
 
 Mega stats are listed in HP / Attack / Defense / Sp. Atk / Sp. Def / Speed order. The original Generation VI Mega forms below use their Generation VI stat spreads. Mega Raichu X/Y are later *Legends: Z-A* forms and use their Generation IX-era spreads instead; Tail Crew's guide confirms the forms are available but does not publish the numerical stats, so check the in-game comparison if it differs.
@@ -531,6 +546,7 @@ These grades describe game-wide individual viability. For team building, combine
 - [Persian Generation III stats and ability](https://www.smogon.com/dex/rs/pokemon/persian/) and [Persian Generation III learnset](https://pokemondb.net/pokedex/persian/moves/3) — reference for its 440 BST, Limber and learnset.
 - [Arcanine Generation III stats and abilities](https://www.smogon.com/dex/rs/pokemon/arcanine/) and [Arcanine Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Arcanine_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for its 555 BST, Intimidate / Flash Fire and Extreme Speed.
 - [Ninetales Generation III stats](https://www.serebii.net/pokedex-rs/038.shtml) and [Ninetales ability data](https://pokemondb.net/pokedex/ninetales) — reference for its 505 BST, Flash Fire and Drought Hidden Ability candidate.
+- [Hypno Generation III stats, abilities and learnset](https://poketrainervault.com/ruby-sapphire-emerald/pokedex/97/) and [Hypno Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Hypno_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for its 483 BST, Insomnia, Psychic moves, Calm Mind and Thief TM compatibility.
 - [Parasect Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Parasect_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for Spore and support moves.
 - [Tail Crew friendship guide](https://tailcrew.com/articles/friendship-guide) and [evolution guide](https://tailcrew.com/articles/how-evolution-works) — Crobat's friendship evolution and Graveler's Link Stone evolution.
 - Hidden Ability names are listed as conventional reference data and are not all verified in Tail Crew's own UI.
