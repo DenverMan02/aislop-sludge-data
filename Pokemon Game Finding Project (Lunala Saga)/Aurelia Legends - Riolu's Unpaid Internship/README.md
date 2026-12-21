@@ -5,7 +5,7 @@
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
 **Status:** **Route 1 complete.** The suspected night encounters, Gastly and Meowth, were both caught. Next phase: team-building.  
-**Recorded captures:** 14 individual Pokémon entries (13 distinct names as currently recorded; one name needs clarification).
+**Recorded roster:** 17 individual Pokémon (14 distinct species): the original 14 entries, with the uncertain name now confirmed as Togepi, plus three owned Eevee. The session recap separately reported 16 catches; the remaining individual identities have not yet been itemized here.
 
 ## Current roster
 
@@ -14,7 +14,7 @@
 | 1 | Riolu | Existing account's starter | The original employee. |
 | 2 | Starly | Caught | First recorded capture. |
 | 3 | Rattata | Caught |  |
-| 4 | Togeprrt *(name as reported; verify spelling/species)* | Caught | Preserved exactly as reported until clarified. |
+| 4 | Togepi | Caught | Previously recorded under the uncertain spelling “Togeprrt”; species now confirmed. Natural Cure. |
 | 5 | Pidgey | Caught |  |
 | 6 | Caterpie | Caught | **Level 5; Speed 93.** |
 | 7 | Shinx | Caught |  |
@@ -24,16 +24,19 @@
 | 11 | Caterpie | Caught | **Shiny; level 8; Hardy nature.** Its level-8 stats are recorded below. On reaching level 6, its only observed stat gain was **+1 HP**; Speed stayed 93. |
 | 12 | Pichu | Caught | Previously found once without being caught; now successfully obtained. |
 | 13 | Gastly | Caught | The user's level 5 Shiny Caterpie used Bug Bite in the encounter. |
-| 14 | Meowth | Caught | Confirms the second suspected night encounter. |
+| 14 | Meowth | Caught | Confirms the second suspected night encounter. Technician. |
+| 15 | Eevee | Owned | Keen Eye. |
+| 16 | Eevee | Owned | Keen Eye. |
+| 17 | Eevee | Owned | Technician. |
 
-Levels, genders, natures, abilities, moves, and other shiny statuses are **unknown unless recorded later**. The level 5 detail belongs to the Shiny Caterpie, not Gastly. The Shiny Caterpie's nature is confirmed as Hardy.
+Levels, genders, natures, moves, and other shiny statuses are **unknown unless recorded later**. Abilities are recorded only where supplied. The level 5 detail belongs to the Shiny Caterpie, not Gastly. The Shiny Caterpie's nature is confirmed as Hardy.
 
 ## Capture log
 
 1. **Riolu** — the account already existed with Riolu as its starter.
 2. **Starly** — caught.
 3. **Rattata** — caught.
-4. **Togeprrt** — caught; species spelling needs confirmation.
+4. **Togepi** — caught; previously recorded under the uncertain spelling “Togeprrt”; species now confirmed. Ability: Natural Cure.
 5. **Pidgey** — caught.
 6. **Caterpie** — caught.
 7. **Shinx** — caught.
@@ -43,11 +46,14 @@ Levels, genders, natures, abilities, moves, and other shiny statuses are **unkno
 11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker. **Level 8, Hardy nature**. At level 8: 41 HP (SSS), 5 Attack (D), 1 Defense (B), 6 Dexterity (C+), 6 Vitality (B), 5 Wisdom (S), and 93 Speed. Its only observed stat gain on reaching level 6 was +1 HP.
 12. **Pichu** — caught; previously only a one-time sighting.
 13. **Gastly** — caught; the user's level 5 Shiny Caterpie used Bug Bite in the encounter.
-14. **Meowth** — caught; the second suspected night encounter.
+14. **Meowth** — caught; the second suspected night encounter. Ability: Technician.
+15. **Eevee** — owned; ability: Keen Eye.
+16. **Eevee** — owned; ability: Keen Eye.
+17. **Eevee** — owned; ability: Technician.
 
 ## Other sightings
 
-- **Eevee:** Sighted three times in total. Whether any of the sightings resulted in a capture has not been confirmed.
+- No additional uncaught sightings are currently recorded. Three Eevee are now confirmed as owned; their individual levels, stats, natures, and moves have not yet been supplied.
 
 ## Route progress
 
@@ -60,6 +66,24 @@ With Route 1 complete, the user is ready to begin team-building. No final team, 
 ## Rewards and cosmetics
 
 - **Ghost Trail:** Obtained by spending the free mailbox donation coin. Its in-game effect or cosmetic behavior has not yet been documented.
+
+## Reported abilities
+
+The user reports the following Aurelia Legends ability effects. These descriptions are game-specific and should not be replaced with assumptions from the main-series games.
+
+| Ability | Pokémon | Reported in-game effect |
+|---|---|---|
+| **Keen Eye** | Riolu; two Eevee | Projectiles move **20% faster**, making it easier to hit fast Pokémon. |
+| **Technician** | One Eevee; Meowth | Moves with **60 power or less** receive a **40% boost**. |
+| **Intimidate** | Shinx | The user identifies it as Intimidate; the exact in-game effect has not been separately detailed. |
+| **Overgrow** | Budew | Below **33% HP**, deal **40% more damage** with the ability's boosted type. |
+| **Swarm** | Both Caterpie | Below **33% HP**, deal **40% more damage** with the ability's boosted type. |
+| **Static** | Pichu | Opponents' contact moves have a **25% chance** to paralyze them. |
+| **Levitate** | Gastly | Listed as Levitate; exact in-game behavior has not been separately detailed. |
+| **Guts** | Rattata | Same general behavior as the main-series ability, but with a **40% boost**; exact implementation details have not been separately specified. |
+| **Natural Cure** | Togepi | Switching out cures its status condition. |
+
+Team-building implications are still provisional: Technician may be especially valuable on Pokémon with strong low-power moves; Keen Eye improves projectile reliability against fast targets; Static offers a defensive paralysis chance; and Overgrow/Swarm provide a sizeable but risky low-HP damage boost. Evaluate abilities alongside each Pokémon's actual stats, moves, and survivability.
 
 ## Reported IV mechanics
 
