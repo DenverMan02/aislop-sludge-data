@@ -26,6 +26,7 @@ A free-to-use farm with **four Sniffers** was found. Cobblemon may add or alter 
 Player clarification, December 21, 2026:
 
 - A pasture produces **only one egg at a time**.
+- Each egg can take **up to two hours** to be produced (player-observed maximum; actual time may be shorter).
 - Produced eggs are automatically moved through a **hopper into a chest**.
 - This confirms automated egg collection, but does not yet establish whether several compatible female/male pairings can be configured in one pasture or how the game chooses the next pairing. Do not assume multiple breeding pairs increase egg throughput.
 
