@@ -78,12 +78,28 @@ The Shiny Caterpie's observed IVs are:
 
 These are player-reported Aurelia Legends mechanics. The full rank scale and whether bonuses stack with other modifiers have not been established.
 
-## Reported battle and nature mechanics
+## Reported battle, nature, and stat mechanics
+
+### Nature and combat mechanics
 
 - **Attack** is used for every damaging move.
 - **Wisdom** (the game's Special Attack stat) determines how quickly moves' charge meters fill.
 - This makes **Adamant** and **Modest** potentially consequential in a different way from standard Pokémon: Adamant's Attack increase can improve damage, while its Wisdom reduction can slow charge generation; Modest's Wisdom increase can speed charge generation, while its Attack reduction can lower damage. Exact nature modifiers have not been supplied.
 - Natures exist despite the game's expanded stat lineup. The Shiny Caterpie's nature is **Hardy**.
+
+### Expanded stat breakdown
+
+| Stat | Familiar equivalent | Reported function |
+|---|---|---|
+| **HP** | HP | Health. |
+| **Attack** | Attack | Used for damaging moves. |
+| **Defense** | Defense | Defense / durability against attacks. |
+| **Dexterity** | Speed (possibly?) | Determines move cooldowns. |
+| **Vitality** | Special Defense (possibly?) | Provides passive healing. |
+| **Wisdom** | Special Attack | Fills moves' charge meters faster. What happens when a meter becomes full is still unknown. |
+| **Speed** | No clear equivalent | Currently has no IV, and no known nature affects it. It may be a per-species stat; its actual purpose is unknown. |
+
+The user reports that **bulky Pokémon may be more useful than in standard Pokémon**, because dodging attacks is difficult. This makes HP, Defense, and Vitality (passive healing) especially worth evaluating when building a team. Dexterity may also be important for action tempo through move cooldowns. Keep **Dexterity** and the separate **Speed** stat distinct; their relationship is not yet understood.
 
 ## Long-term objectives
 
