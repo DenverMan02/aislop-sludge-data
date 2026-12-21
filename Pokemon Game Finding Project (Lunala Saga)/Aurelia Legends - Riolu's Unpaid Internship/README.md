@@ -5,7 +5,7 @@
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
 **Status:** **Route 1 complete; Route 2 (Mossgrove Forest) in progress.** The user is hunting Route 2 encounters while waiting for night-time spawns.  
-**Recorded history:** 29 individual Pokémon across 21 distinct species. **25 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes four Eevee, one Pichu, and two male Ralts. The two recorded Pokémon sales total **440 currency**. The session recap separately reported 16 catches; the remaining individual identities have not yet been itemized here.
+**Recorded history:** 30 captured/owned-history individuals across 22 distinct species. **26 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes four Eevee, one Pichu, two male Ralts, and Cleffa. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
 
 ## Current roster
 
@@ -40,6 +40,7 @@
 | 27 | Ralts | Caught on Route 2; **sold** | Female. Sold for **170 currency**. |
 | 28 | Ralts | Caught on Route 2 | Male; retained. Potential evolution project. |
 | 29 | Ralts | Caught on Route 2 | Male; retained. Gives the user two male Ralts for separate evolution goals, including Gallade. |
+| 30 | Cleffa | Caught in Sunlit Grotto | Confirms one of the user's suspected cave silhouettes. |
 
 Levels, genders, natures, moves, and other shiny statuses are **unknown unless recorded later**. Abilities are recorded only where supplied. The level 5 detail belongs to the Shiny Caterpie, not Gastly. The Shiny Caterpie's nature is confirmed as Hardy.
 
@@ -74,10 +75,14 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 27. **Ralts** — female; caught on Route 2, then sold for **170 currency**.
 28. **Ralts** — male; caught on Route 2 and retained.
 29. **Ralts** — male; caught on Route 2 and retained. The two male Ralts may allow separate evolution goals, including obtaining Gallade.
+30. **Cleffa** — caught in Sunlit Grotto; confirms one of the previously unidentified cave silhouettes.
 
 ## Other sightings
 
-- No additional uncaught sightings are currently recorded. **Four Eevee**, one Pichu, and **two retained male Ralts** are now confirmed as owned. The second Pichu (received in trade) and the third Ralts (female) were sold. Individual levels, stats, abilities, natures, and moves for the new Route 2 captures have not yet been supplied.
+- **Wild Riolu in Sunlit Grotto:** encountered, but it fled before the user could catch it. The user's starter Riolu remains owned.
+- **Additional wild Eevee in Sunlit Grotto:** encountered at low HP, but an accidental critical hit defeated it before capture. This was not caught; the user still owns four Eevee.
+- **Four owned Eevee**, one Pichu, **two retained male Ralts**, and Cleffa are confirmed as owned. The second Pichu (received in trade) and the female Ralts were sold.
+- Individual levels, stats, abilities, natures, and moves for the new Route 2 and cave captures have not yet been supplied.
 
 ## Route 2 captures — Mossgrove Forest
 
@@ -107,9 +112,10 @@ The user began hunting on Route 2 while waiting for night-time encounters. Captu
 ## Cave discoveries
 
 - The cave beside the first area's final NPC trainer has **Riolu and Eevee** among its possible spawns, according to the user's discovery.
-- The cave initially revealed **four new encounter silhouettes**. **Zubat and Geodude have now been caught**, leaving **two unidentified silhouettes**.
-- One of the two remaining silhouettes is a **night-time exclusive**. The user is now switching to Sunlit Grotto at night to pursue the night-time encounter. The other silhouette's time availability is not yet known.
-- The user's current **high-confidence guesses** for the two remaining silhouettes are **Cleffa** and **Larvitar** (the first stage of the Tyranitar line). These are visual identifications only and remain unconfirmed until an encounter or capture. Which of the two is the night-time exclusive has not yet been established.
+- The cave initially revealed **four new encounter silhouettes**: **Zubat, Geodude, Cleffa, and one still-unidentified silhouette**.
+- **Zubat, Geodude, and Cleffa have been caught.** Cleffa confirms one of the user's earlier high-confidence silhouette guesses.
+- The user's remaining silhouette guess is **Larvitar** (the first stage of the Tyranitar line), but it has not been confirmed by an encounter or capture. The user has not yet established whether this remaining silhouette is the night-time exclusive.
+- **Riolu and Eevee** are also possible cave spawns. During the night hunt, a wild Riolu fled before capture. A separate wild Eevee was accidentally defeated by a critical hit at low HP before it could be caught.
 
 ## Known world layout
 
