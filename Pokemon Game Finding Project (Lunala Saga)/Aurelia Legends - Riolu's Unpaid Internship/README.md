@@ -78,6 +78,13 @@ The Shiny Caterpie's observed IVs are:
 
 These are player-reported Aurelia Legends mechanics. The full rank scale and whether bonuses stack with other modifiers have not been established.
 
+## Reported battle and nature mechanics
+
+- **Attack** is used for every damaging move.
+- **Wisdom** (the game's Special Attack stat) determines how quickly moves' charge meters fill.
+- This makes **Adamant** and **Modest** potentially consequential in a different way from standard Pokémon: Adamant's Attack increase can improve damage, while its Wisdom reduction can slow charge generation; Modest's Wisdom increase can speed charge generation, while its Attack reduction can lower damage. Exact nature modifiers have not been supplied.
+- Natures exist despite the game's expanded stat lineup. The Shiny Caterpie's nature is **Hardy**.
+
 ## Long-term objectives
 
 - **Mew:** The user reports that Mew is the ultimate reward for completing a living Pokédex, including Legendary Pokémon. This is a major collection goal, not a verified route breakdown yet.
