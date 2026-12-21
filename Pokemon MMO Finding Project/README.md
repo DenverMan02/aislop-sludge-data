@@ -40,6 +40,7 @@ This is the working catalog for the search for **playable Pokémon MMOs**. It re
 | Pokéngine | https://pokengine.org/ | Reported playable | Community-created regions and fakemon; browser-based multiplayer platform. |
 | PokeZen | https://playpokezen.com/ | Reported open beta | Windows/Android; Sinnoh adventure and Hoenn remake; trading, PvP and Battle Frontier advertised. |
 | PokeNexus | https://poke-nexus.com/ | Provisional; registration/site available, population unverified | Browser MMO claims five regions, 800+ Pokémon, clans, ranked PvP and trading. |
+| PokéVerse (pokeverse.cc) | https://www.pokeverse.cc/ | **Tried; do not recommend as new** | User has already tried this distinct project. Do not confuse it with the separately tracked PokeVerse MMO by AngelFox Studios. |
 | PokeIsrael | https://www.pokeisrael.net/en/ | Reported playable | Browser RPG with shared town/chat, trading, clans and raids. Hebrew community elements; English interface available. |
 | POKEWORLD (playpokeworld.com) | https://playpokeworld.com/ | Reported playable; verify | Separate browser/Android 3D project; Kanto/Johto, raids, guilds and housing advertised. |
 | PokeWorld (pokeworld.co.il) | https://pokeworld.co.il/ | Reported playable; verify | Separate Hebrew-language 3D browser project; December update was cited. |
