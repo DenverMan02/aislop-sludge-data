@@ -41,7 +41,7 @@ Player-tested on December 21, 2026:
 - Current RuinThePokedex allocation: **three pastures for starter breeding** (one each for Fire, Water and Grass) plus **one pasture for pseudo-legendary breeding**. This means **4 of 6 pastures are allocated, leaving 2 unassigned** for fossils, generally rare Pokémon and other collection categories.
 - Breeding preference: **use an ordinary compatible male breeder whenever one male can cover the target females' egg groups**; reserve the two Dittos for collections where a single male cannot cover every female or where a universal partner is otherwise useful.
 - **Starter pasture breeder plan (standard egg groups; PokeClash compatibility still to test):**
-  - **Fire pasture:** one male **Nidoking** (Monster / Field). Covers Charmander through Monster and the other eight Fire starters through Field.
+  - **Fire pasture:** hunt for one male **4-IV Nidoking** (Monster / Field). Covers Charmander through Monster and the other eight Fire starters through Field. The player intends to use a high-IV Nidoking as the dedicated Fire-starter breeder; actual IV inheritance rates and mechanics in PokeClash still need confirmation.
   - **Grass pasture:** one **Ditto** can universally partner the nine female Grass starters, avoiding the need for the two ordinary male bridges (Nidoking + Farfetch'd).
   - **Water pasture:** one **Ditto** can universally partner the nine female Water starters, avoiding the need for the two ordinary male bridges (Lapras + Farfetch'd).
   - This uses **both of the player's two currently owned Ditto** in the starter setup: 10 Fire + 10 Grass + 10 Water = **30 Pokémon total**, exactly matching the observed local-area population cap.
