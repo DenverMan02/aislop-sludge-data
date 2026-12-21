@@ -5,7 +5,7 @@
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
 **Status:** **Route 1 complete.** The suspected night encounters, Gastly and Meowth, were both caught. Next phase: team-building.  
-**Recorded roster:** 17 individual Pokémon (14 distinct species): the original 14 entries, with the uncertain name now confirmed as Togepi, plus three owned Eevee. The session recap separately reported 16 catches; the remaining individual identities have not yet been itemized here.
+**Recorded roster:** 18 individual Pokémon across 14 distinct species. This includes a second Starly and three owned Eevee. The session recap separately reported 16 catches; the remaining individual identities have not yet been itemized here.
 
 ## Current roster
 
@@ -28,6 +28,7 @@
 | 15 | Eevee | Owned | Keen Eye. |
 | 16 | Eevee | Owned | Keen Eye. |
 | 17 | Eevee | Owned; joined active party | **Rash; Technician.** Will evolve into whichever evolution it reaches first; no evolution target chosen. |
+| 18 | Starly | Newly caught | **Serious; Technician.** IV ranks: **D in every stat except Dexterity (A)**. Separate individual from the first Starly. |
 
 Levels, genders, natures, moves, and other shiny statuses are **unknown unless recorded later**. Abilities are recorded only where supplied. The level 5 detail belongs to the Shiny Caterpie, not Gastly. The Shiny Caterpie's nature is confirmed as Hardy.
 
@@ -50,6 +51,7 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 15. **Eevee** — owned; ability: Keen Eye.
 16. **Eevee** — owned; ability: Keen Eye.
 17. **Eevee** — owned; ability: Technician; **Rash nature**; joined the active party. The user plans to let it evolve into whichever evolution it reaches first, without choosing a target in advance.
+18. **Starly** — newly caught; **Serious nature**, **Technician**; IV ranks are **D in all stats except Dexterity, which is A**. This is a second Starly, separate from capture #2.
 
 ## Other sightings
 
@@ -81,7 +83,7 @@ The user reports the following Aurelia Legends ability effects. These descriptio
 | Ability | Pokémon | Reported in-game effect |
 |---|---|---|
 | **Keen Eye** | Riolu; two Eevee | Projectiles move **20% faster**, making it easier to hit fast Pokémon. |
-| **Technician** | One Eevee; Meowth | Moves with **60 power or less** receive a **40% boost**. |
+| **Technician** | One Eevee; Meowth; second Starly | Moves with **60 power or less** receive a **40% boost**. |
 | **Intimidate** | Shinx | The user identifies it as Intimidate; the exact in-game effect has not been separately detailed. |
 | **Overgrow** | Budew | Below **33% HP**, deal **40% more damage** with the ability's boosted type. |
 | **Swarm** | Both Caterpie | Below **33% HP**, deal **40% more damage** with the ability's boosted type. |
@@ -101,6 +103,8 @@ The user clarifies that **Shiny and Shadow Pokémon receive exactly one guarante
 | D | +6.8% |
 | S | +30% |
 | SSS | +33.9% |
+
+The newly caught second Starly has **D-rank IVs in every stat except Dexterity (A)**. No numerical IV percentages or individual stat values have been supplied for it.
 
 The Shiny Caterpie's confirmed observed details are:
 - **Current level:** 8
