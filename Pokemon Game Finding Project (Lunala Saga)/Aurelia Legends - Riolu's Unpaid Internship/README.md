@@ -170,6 +170,7 @@ This is the user's reported in-game layout; directions are relative to the displ
 ## Gym 1 intel
 
 - **Gym 1's types are Bug and Grass.** The gym's exact Pokémon roster, levels, and battle format have not yet been reported.
+- **Gym 1 defeated.** The user described it as the easiest Gym ever; the party members used and battle details have not yet been supplied.
 
 ## Next phase: team-building
 
