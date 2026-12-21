@@ -72,6 +72,7 @@ A shiny grade does **not** automatically rise. A flat +10% stat increase may imp
 | **Victreebel** | Chlorophyll* | **C+** | **B−** |
 | **Bellossom** | Chlorophyll* | **C** | **C+** |
 | **Alakazam** | Magic Guard* | **B+** | **A−** |
+| **Gengar** | Levitate* | **B** | **B+** |
 
 * Best-ability choice is provisional where Tail Crew's exact ability slots, availability, or effect have not been fully verified. See each entry and the ability-confidence section.
 
@@ -328,7 +329,7 @@ Arbok is therefore a utility pick rather than a standout sweeper. It can contrib
 
 ## Newly acquired lines — initial ratings (provisional)
 
-The newly acquired Oddish, Abra, Bellsprout, Meowth, and Doduo lines now have separate terminal-form grades. The Oddish line branches into two distinct final forms, so Vileplume and Bellossom are rated separately. Ratings use Generation III Kanto stats, Generation III move categories and the established Generation V Hidden Ability baseline. Tail Crew's exact TM compatibility, ability access and battle effects still require in-game confirmation.
+The newly acquired Oddish, Abra, Bellsprout, Meowth, Doduo and Gastly lines now have separate terminal-form grades. The Oddish line branches into two distinct final forms, so Vileplume and Bellossom are rated separately. Ratings use Generation III Kanto stats, Generation III move categories and the established Generation V Hidden Ability baseline. Tail Crew's exact TM compatibility, ability access and battle effects still require in-game confirmation.
 
 ### Vileplume
 
@@ -473,6 +474,24 @@ Its Generation III learnset is unusually useful for support: **Light Screen, Ref
 
 Mr. Mime is not as immediately threatening as Alakazam: Alakazam has 135 Special Attack and 120 Speed, while Mr. Mime trades that offensive ceiling for 120 Special Defense, useful support moves and much better defensive typing. Its limited HP and physical Defense prevent it from being a true wall, but its mixed utility and strong special profile support **B regular / B+ shiny**. The shiny bonus improves its offense and both defensive sides, though its HP stat remains low in absolute terms. These grades remain provisional until Tail Crew's exact Fairy move access and displayed abilities are checked.
 
+
+### Gastly line → Gengar
+
+**Best ability:** Levitate* (the Generation III regular ability and the ability named in Tail Crew's own documentation as a Gengar example; Cursed Body is the Generation V Hidden Ability candidate)  
+**Rating:** B regular / B+ shiny — provisional  
+**Type:** Ghost / Poison  
+**Generation III base stats:** 60 / 65 / 60 / 130 / 75 / 110 — **500 BST**  
+**Role:** Fast special coverage attacker / status utility
+
+Gengar has an excellent **130 Special Attack, 110 Speed and 500 BST**, but its offensive typing needs to be judged through Tail Crew's Generation III category system. Both Ghost and Poison are physical types, so its Ghost- and Poison-type STAB moves—including Shadow Punch, Shadow Ball and Sludge Bomb—use only **65 Attack**, not its 130 Special Attack. This is a major mismatch: do not evaluate Gengar as though it were a modern special Ghost attacker with powerful special Ghost STAB.
+
+Its strength instead comes from special coverage and utility. Generation III compatibility includes **Psychic, Thunderbolt and Giga Drain**, all of which use Gengar's 130 Special Attack under Tail Crew's categories, although none receives STAB. The level-up reference also provides **Hypnosis, Confuse Ray, Dream Eater and Destiny Bond**; Dream Eater is a strong special option when the target is asleep. These give Gengar useful coverage and disruption, but actual Tail Crew TM access and learnset details should be checked before committing resources.
+
+Ghost / Poison provides valuable defensive immunities to **Normal and Fighting**. Levitate adds a **Ground immunity**, making it an unusually useful switch-in profile; the combined typing is still vulnerable to Psychic, Ghost and Dark. Its 60 HP, 60 Defense and 75 Special Defense are only moderate, so the immunities matter more than raw bulk. Levitate is the preferred general-purpose ability candidate; Cursed Body is the Generation V Hidden Ability candidate, but its Tail Crew availability and effect are unconfirmed.
+
+The **B regular / B+ shiny** grades recognize Gengar's exceptional special offense, Speed, coverage and three potential immunities, while keeping it below Alakazam because its STAB attacks are mismatched to its strongest attacking stat and its bulk is limited. The shiny +10% bonus improves its Special Attack, Speed and survivability, but does not fix the STAB mismatch. Gastly evolves into Haunter at level 25 in the Generation III reference; Haunter's usual trade evolution into Gengar should be checked in Tail Crew rather than assuming the Link Stone or another trade-style method applies.
+
+
 ## Individual Mega analyses
 
 Mega stats are listed in HP / Attack / Defense / Sp. Atk / Sp. Def / Speed order. The original Generation VI Mega forms below use their Generation VI stat spreads. Mega Raichu X/Y are later *Legends: Z-A* forms and use their Generation IX-era spreads instead; Tail Crew's guide confirms the forms are available but does not publish the numerical stats, so check the in-game comparison if it differs.
@@ -584,6 +603,8 @@ These grades describe game-wide individual viability. For team building, combine
 - [Dugtrio Generation III stats and abilities](https://rotomlabs.net/dex/ruby-sapphire/dugtrio), [Diglett Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Diglett_%28Pok%C3%A9mon%29/Generation_III_learnset) and [Dugtrio Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Dugtrio_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for its 405 BST, 120 Speed, Arena Trap / Sand Veil and Ground moves.
 - [Mr. Mime FireRed/LeafGreen stats, ability and trade details](https://rotomlabs.net/dex/firered-leafgreen/mr-mime) — reference for its 460 BST, Soundproof and Route 2 trade. [Generation III learnset](https://pokemondb.net/pokedex/mr-mime/moves/3) — reference for Confusion, Psybeam, Psychic, screens, Encore and other utility moves.
 - [Official Pokémon Mr. Mime Pokédex](https://www.pokemon.com/us/pokedex/122) — current Psychic/Fairy typing and present-day ability list. Tail Crew's ordinary ability pool remains based on Generation III, so Filter is not assumed as an ordinary ability; Technician is the Generation V Hidden Ability candidate.
+- [Gengar Generation III learnset and TM compatibility](https://pokemondb.net/pokedex/gengar/moves/3) — reference for its level-up moves and access to Psychic, Thunderbolt, Giga Drain, Shadow Ball and Sludge Bomb.
+- [Gengar Pokédex data](https://pokemondb.net/pokedex/gengar) — reference for its Ghost/Poison typing, 500 BST, Levitate and evolution line.
 - [Parasect Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Parasect_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for Spore and support moves.
 - [Tail Crew friendship guide](https://tailcrew.com/articles/friendship-guide) and [evolution guide](https://tailcrew.com/articles/how-evolution-works) — Crobat's friendship evolution and Graveler's Link Stone evolution.
 - Hidden Ability names are listed as conventional reference data and are not all verified in Tail Crew's own UI.
