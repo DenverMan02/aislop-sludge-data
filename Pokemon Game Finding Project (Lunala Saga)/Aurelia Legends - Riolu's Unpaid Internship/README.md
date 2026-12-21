@@ -21,7 +21,7 @@
 | 8 | Mareep | Caught |  |
 | 9 | Budew | Caught |  |
 | 10 | Electrike | Caught |  |
-| 11 | Caterpie | Caught | **Shiny; level 6; Hardy nature.** **Speed 93** (unchanged from level 5). IVs: **SSS HP (+33.9%)** and **S Wisdom (+30%)**. |
+| 11 | Caterpie | Caught | **Shiny; level 8; Hardy nature.** Its level-8 stats are recorded below. On reaching level 6, its only observed stat gain was **+1 HP**; Speed stayed 93. |
 | 12 | Pichu | Caught | Previously found once without being caught; now successfully obtained. |
 | 13 | Gastly | Caught | The user's level 5 Shiny Caterpie used Bug Bite in the encounter. |
 | 14 | Meowth | Caught | Confirms the second suspected night encounter. |
@@ -40,7 +40,7 @@ Levels, genders, natures, abilities, moves, and other shiny statuses are **unkno
 8. **Mareep** — caught.
 9. **Budew** — caught.
 10. **Electrike** — caught.
-11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker. **Level 6, Speed 93 (unchanged from level 5), Hardy nature**, with IVs **SSS HP** and **S Wisdom**.
+11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker. **Level 8, Hardy nature**. At level 8: 41 HP (SSS), 5 Attack (D), 1 Defense (B), 6 Dexterity (C+), 6 Vitality (B), 5 Wisdom (S), and 93 Speed. Its only observed stat gain on reaching level 6 was +1 HP.
 12. **Pichu** — caught; previously only a one-time sighting.
 13. **Gastly** — caught; the user's level 5 Shiny Caterpie used Bug Bite in the encounter.
 14. **Meowth** — caught; the second suspected night encounter.
@@ -72,13 +72,24 @@ The user clarifies that **Shiny and Shadow Pokémon receive exactly one guarante
 | SSS | +33.9% |
 
 The Shiny Caterpie's confirmed observed details are:
-- **Level:** 6 (was level 5 when first recorded)
-- **Speed:** 93 (unchanged after leveling from 5 to 6)
-- **HP IV:** SSS (+33.9%)
-- **Wisdom IV:** S (+30%)
+- **Current level:** 8
 - **Nature:** Hardy
+- **Level 8 stats:**
 
-The ordinary Caterpie is level 5 with **Speed 93**. The Shiny Caterpie was also level 5 with Speed 93, and after it was leveled to **level 6**, its Speed remained **93**. The user initially misread the shiny Caterpie's S-rank IV as Speed because of its position in the stat display; it is **Wisdom**, not Speed.
+| Stat | Value | Rank shown |
+|---|---:|---|
+| HP | 41 | SSS |
+| Attack | 5 | D |
+| Defense | 1 | B |
+| Dexterity | 6 | C+ |
+| Vitality | 6 | B |
+| Wisdom | 5 | S |
+| Speed | 93 | No IV/rank shown |
+
+- **Known IVs:** SSS HP (+33.9%) and S Wisdom (+30%).
+- On reaching **level 6**, its only observed stat increase was **+1 HP**; Speed remained 93.
+
+The ordinary Caterpie is level 5 with **Speed 93**. The Shiny Caterpie was also level 5 with Speed 93, and its Speed remained **93** at levels 6 and 8. The user initially misread the shiny Caterpie's S-rank IV as Speed because of its position in the stat display; it is **Wisdom**, not Speed.
 
 These are player-reported Aurelia Legends mechanics. The full rank scale and whether bonuses stack with other modifiers have not been established.
 
@@ -114,7 +125,7 @@ The user reports that **bulky Pokémon may be more useful than in standard Poké
 
 - The Pokédex lists **Riolu's Speed as 150**, while the user's **level 8 Riolu has Speed 140**.
 - This suggests the stat may increase with level, or it may have hidden individual/genetic variation despite having no visible IV. Neither explanation is confirmed yet.
-- The ordinary Caterpie is **level 5 with Speed 93**. The Shiny Caterpie had the same **93 Speed at level 5**, and still has **93 Speed at level 6**. This shows no visible Speed increase across that level-up; if Speed scales with level, its increases may be very small, rounded away, or occur only at certain levels. The matching level-5 Caterpie values show no observed individual variation in this pair. The Riolu Pokédex/level comparison still leaves open species-based and level-based contributions; the exact formula is unknown.
+- The ordinary Caterpie is **level 5 with Speed 93**. The Shiny Caterpie had the same **93 Speed at level 5**, and still has **93 Speed at levels 6 and 8**. This shows no visible Speed increase across those levels. The user reports that reaching level 6 gave the shiny Caterpie only **+1 HP** as an observed stat gain. This supports very slow or milestone-based growth for at least some stats, but the level-up stat formula remains unknown. The matching level-5 Caterpie values show no observed individual variation in this pair. The Riolu Pokédex/level comparison still leaves open species-based and level-based contributions.
 
 ## Long-term objectives
 
