@@ -19,7 +19,7 @@
 | 6 | Caterpie | Caught; **traded away** | Ordinary (non-shiny) Caterpie; previously level 5 with Speed 93. Traded for a Pichu to complete a quest. |
 | 7 | Shinx | Caught |  |
 | 8 | Mareep | Caught |  |
-| 9 | Budew | Caught; joined active party | **Sassy; Overgrow.** Current reported moveset: **Poison Sting + Razor Leaf**, used as a ranged-physical set. One of the user's three current friendship-evolution candidates. |
+| 9 | Budew | Caught; joined active party | **Sassy; Overgrow.** Current reported moveset: **Poison Sting + Razor Leaf + False Swipe**; the first two are the user's ranged-physical attacks, while False Swipe adds capture support. One of the user's three current friendship-evolution candidates. |
 | 10 | Electrike | Caught |  |
 | 11 | Caterpie | Caught | **Shiny; level 8; Hardy nature.** Its level-8 stats are recorded below. On reaching level 6, its only observed stat gain was **+1 HP**; Speed stayed 93. |
 | 12 | Pichu | Caught | First owned Pichu; originally found once before being caught. |
@@ -133,7 +133,7 @@ The user began hunting on Route 2 while waiting for night-time encounters. Captu
 - The cave initially revealed **four new encounter silhouettes**: **Zubat, Geodude, Cleffa, and one still-unidentified silhouette**.
 - **Zubat, Geodude, and Cleffa have been caught.** Cleffa confirms one of the user's earlier high-confidence silhouette guesses.
 - **Larvitar** (the first stage of the Tyranitar line) has now been encountered, confirming the final suspected silhouette. Budew's **Vine Whip** knocked it out in one hit before capture, so Larvitar is identified but not yet owned.
-- The four cave silhouettes are therefore all identified: Zubat, Geodude, Cleffa, and Larvitar. The first three have been caught; Larvitar has not.
+- The four cave silhouettes are all identified and **all four have been caught**: Zubat, Geodude, Cleffa, and Larvitar.
 - **Riolu and Eevee** are also possible cave spawns. During the night hunt, a wild Riolu fled before capture. A separate wild Eevee was accidentally defeated by a critical hit at low HP before it could be caught.
 
 ## Known world layout
@@ -167,7 +167,7 @@ Current full six-member lineup as reported during team-building. **Partner Poké
 
 1. **Riolu** — starter; Keen Eye. Friendship-evolution candidate.
 2. **Eevee** — Rash nature; Technician. Joined the active party; the user plans to let it evolve into whichever evolution it reaches first, without selecting a target.
-3. **Budew** — Sassy nature; Overgrow; current reported moveset: **Poison Sting + Razor Leaf** (ranged-physical). Joined the active party and is the user's **active partner** to gain additional friendship; one of the user's friendship-evolution candidates.
+3. **Budew** — Sassy nature; Overgrow; current reported moveset: **Poison Sting + Razor Leaf + False Swipe** (ranged-physical attacks plus capture support). Joined the active party and is the user's **active partner** to gain additional friendship; one of the user's friendship-evolution candidates.
 4. **Starly** — replacement individual; Serious nature; Technician; D IVs in every stat except A Dexterity. The original Keen Eye Starly was released.
 5. **Pichu** — **temporary fifth member**; Static.
 6. **Ralts** — male; **Bashful; Trace**; equipped as the sixth party member. One of two retained male Ralts, leaving open the possibility of separate evolution goals including Gallade.
@@ -178,6 +178,10 @@ Current full six-member lineup as reported during team-building. **Partner Poké
 ## Battle-state clarification
 
 - Pokémon that reach 0 HP **faint**; this is not permanent death. A fainted Pokémon is not considered lost or released.
+
+## Capture preparation
+
+- **Budew** has learned **False Swipe**. This is especially notable because Budew previously knocked out a wild Larvitar with one Vine Whip during the first encounter. False Swipe may help avoid accidentally knocking out valuable wild Pokémon during future capture attempts; its exact Aurelia Legends behavior has not yet been separately verified.
 
 ## Early team performance notes
 
