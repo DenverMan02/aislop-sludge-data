@@ -70,6 +70,17 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 - One of the two remaining silhouettes is a **night-time exclusive**. The other silhouette's time availability is not yet known.
 - The user's current **high-confidence guesses** for the two remaining silhouettes are **Cleffa** and **Larvitar** (the first stage of the Tyranitar line). These are visual identifications only and remain unconfirmed until an encounter or capture. Which of the two is the night-time exclusive has not yet been established.
 
+## Known world layout
+
+| Location | Known relationship / description |
+|---|---|
+| **Route 1: Sunny Path** | Starting route / central reference point for the first-area layout. |
+| **Route 1 Cave: Sunlit Grotto** | Cave branching from Sunny Path; contains possible Riolu and Eevee spawns, plus the newly discovered cave encounters. |
+| **Town 2: Brightwater Town** | Located to the **right (east)** of Sunny Path. |
+| **Route 2: Mossgrove Forest** | Foggy forest located **up (north)** from Sunny Path. |
+
+This is the user's reported in-game layout; directions are relative to the displayed map.
+
 ## First area progression
 
 - The user has reached the **third and final NPC trainer** in the first area.
