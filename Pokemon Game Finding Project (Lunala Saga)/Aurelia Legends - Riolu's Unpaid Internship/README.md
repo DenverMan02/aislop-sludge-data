@@ -93,6 +93,7 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 - **Additional wild Eevee in Sunlit Grotto:** encountered at low HP, but an accidental critical hit defeated it before capture. This was not caught; the user now owns five Eevee.
 - **Larvitar in Sunlit Grotto:** the first encounter ended when Budew's **Vine Whip** knocked it out in one hit. The user later encountered Larvitar again and caught it by repeatedly throwing Poké Balls until successful; it is now owned.
 - **Five owned Eevee**, one Pichu, **two retained male Ralts**, Cleffa, and Larvitar are confirmed as owned. The second Pichu (received in trade) and the female Ralts were sold.
+- **Treecko (sunny Route 2):** encountered during the sunshine hunt, but the user ran out of Poké Balls before it could be caught. It is not counted as owned; another attempt may be needed.
 - Individual levels, stats, abilities, natures, and moves for the new Route 2 and cave captures have not yet been supplied.
 
 ## Route 2 captures — Mossgrove Forest
@@ -112,7 +113,7 @@ The user began hunting on Route 2 while waiting for night-time encounters. Captu
 
 - The six sunshine-dependent Route 2 encounters became available when the in-game weather turned **sunny**.
 - The user has now caught **Turtwig, Bulbasaur, and Chikorita** during the sunshine window. Turtwig and Chikorita were easy captures; Bulbasaur was barely caught during a frightening horde encounter.
-- **Three sunshine-dependent Route 2 encounters remain**. Route 2 is still incomplete.
+- **Three sunshine-dependent Route 2 encounters remain**. Treecko has been encountered but not caught because the user ran out of Poké Balls; it remains an outstanding capture target. Route 2 is still incomplete.
 
 ## Selling Pokémon
 
