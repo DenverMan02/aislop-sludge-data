@@ -81,6 +81,7 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 
 - **Wild Riolu in Sunlit Grotto:** encountered, but it fled before the user could catch it. The user's starter Riolu remains owned.
 - **Additional wild Eevee in Sunlit Grotto:** encountered at low HP, but an accidental critical hit defeated it before capture. This was not caught; the user still owns four Eevee.
+- **Wild Larvitar in Sunlit Grotto:** encountered and confirmed the final suspected cave silhouette, but Budew's **Vine Whip** knocked it out in one hit before it could be caught. This is a failed capture, not an owned Larvitar.
 - **Four owned Eevee**, one Pichu, **two retained male Ralts**, and Cleffa are confirmed as owned. The second Pichu (received in trade) and the female Ralts were sold.
 - Individual levels, stats, abilities, natures, and moves for the new Route 2 and cave captures have not yet been supplied.
 
@@ -114,7 +115,8 @@ The user began hunting on Route 2 while waiting for night-time encounters. Captu
 - The cave beside the first area's final NPC trainer has **Riolu and Eevee** among its possible spawns, according to the user's discovery.
 - The cave initially revealed **four new encounter silhouettes**: **Zubat, Geodude, Cleffa, and one still-unidentified silhouette**.
 - **Zubat, Geodude, and Cleffa have been caught.** Cleffa confirms one of the user's earlier high-confidence silhouette guesses.
-- The user's remaining silhouette guess is **Larvitar** (the first stage of the Tyranitar line), but it has not been confirmed by an encounter or capture. The user has not yet established whether this remaining silhouette is the night-time exclusive.
+- **Larvitar** (the first stage of the Tyranitar line) has now been encountered, confirming the final suspected silhouette. Budew's **Vine Whip** knocked it out in one hit before capture, so Larvitar is identified but not yet owned.
+- The four cave silhouettes are therefore all identified: Zubat, Geodude, Cleffa, and Larvitar. The first three have been caught; Larvitar has not.
 - **Riolu and Eevee** are also possible cave spawns. During the night hunt, a wild Riolu fled before capture. A separate wild Eevee was accidentally defeated by a critical hit at low HP before it could be caught.
 
 ## Known world layout
