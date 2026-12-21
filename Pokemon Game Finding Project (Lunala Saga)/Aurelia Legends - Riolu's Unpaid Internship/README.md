@@ -79,6 +79,14 @@ Current lineup as reported during team-building. **Partner Pokémon: Budew** (se
 - The user currently counts **three friendship-evolution candidates** on the team: Riolu, Eevee, and Budew (evolution-method details in Aurelia should be confirmed in-game rather than assumed from the main series).
 - Pichu is explicitly temporary; do not treat the current five-member lineup as the final team.
 
+## Battle-state clarification
+
+- Pokémon that reach 0 HP **faint**; this is not permanent death. A fainted Pokémon is not considered lost or released.
+
+## Early team performance notes
+
+- **Rash Technician Eevee** has made a very strong early impression in battle; the user describes it as a “nuke.” Its exact moveset and damage figures have not yet been recorded, so the reason for its high damage is not confirmed.
+
 ## Rewards and cosmetics
 
 - **Ghost Trail:** Obtained by spending the free mailbox donation coin. Its in-game effect or cosmetic behavior has not yet been documented.
