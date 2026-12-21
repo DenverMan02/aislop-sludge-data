@@ -40,10 +40,17 @@ Player-tested on December 21, 2026:
 - The player currently owns **only two Ditto**.
 - Current RuinThePokedex allocation: **three pastures for starter breeding** (one each for Fire, Water and Grass) plus **one pasture for pseudo-legendary breeding**. This means **4 of 6 pastures are allocated, leaving 2 unassigned** for fossils, generally rare Pokémon and other collection categories.
 - Breeding preference: **use an ordinary compatible male breeder whenever one male can cover the target females' egg groups**; reserve the two Dittos for collections where a single male cannot cover every female or where a universal partner is otherwise useful.
-- Proposed starter layout to test: **Fire starters + one male Nidoking** (Monster/Field); **Grass starters + either two compatible males or one Ditto** because the lines span Monster, Field and Flying; **Water starters + a compatible Field/Water 1 male if PokeClash offers one**, otherwise use Ditto for the outlier(s). The exact male species and pasture pairing behaviour still need in-game confirmation.
+- **Starter pasture breeder plan (standard egg groups; PokeClash compatibility still to test):**
+  - **Fire pasture:** one male **Nidoking** (Monster / Field). Covers Charmander through Monster and the other eight Fire starters through Field.
+  - **Grass pasture:** one male **Nidoking** (Monster / Field) plus one male **Farfetch'd** (Field / Flying). Covers the Monster, Field and Flying groups represented among the Grass starters.
+  - **Water pasture:** one male **Lapras** (Monster / Water 1) plus one male **Farfetch'd** (Field / Flying). Covers Monster, Water 1, Field and Flying groups represented among Water starters.
+  - This requires **two separate Nidoking and two separate Farfetch'd** if all three pastures are populated at once; a single Pokémon cannot occupy two pastures simultaneously. The male species listed are compatibility bridges, not a claim that they are already owned.
+  - Starter pasture population would be **10 Fire + 11 Grass + 11 Water = 32 Pokémon** (27 females plus 5 males). This is two above the observed 30-Pokémon local-area cap if all three are spawned in the same small area; keep at least one pasture elsewhere, use a Ditto in place of a two-male bridge, or test whether pasture storage counts differently from physically spawned Pokémon.
+- **Why two males are needed in Grass and Water:** a Pokémon can belong to at most two egg groups. Grass starters span Monster, Field and Flying; Water starters span Monster, Water 1, Field and Flying. Nidoking bridges Monster / Field, Farfetch'd bridges Field / Flying, and Lapras bridges Monster / Water 1.
+- The player prefers ordinary compatible male breeders whenever possible. One Ditto is earmarked for genderless Beldum in the pseudo-legendary pasture; the other remains a flexible universal breeder for exceptions or a temporary substitution if keeping all starter pastures under the local area cap is more important than using only males.
 - The player prefers one compatible male breeder for multiple female targets where possible. Whether a single male can serve multiple females in one pasture, and how that interacts with the one-egg-at-a-time production limit, still needs testing.
-- **Grass starter breeding requires at least two ordinary male bridges under standard egg-group rules:** the nine Grass starters span Monster (Bulbasaur, Chikorita, Treecko, Turtwig), Field (Snivy, Chespin, Grookey, Sprigatito), and Flying (Rowlet). Nidoking (Monster/Field) covers the first two groups; Farfetch'd (Field/Flying) bridges to Rowlet. Ditto avoids this three-group limitation if its pasture behaviour supports multiple partners.
-- Water starters span Monster, Field, Water 1 and Flying egg groups, so a single ordinary male may not cover the whole set; Ditto is the proposed universal partner for this pasture.
+
+
 - Correction: **there is no `/daycare` command**; do not use or recommend it.
 
 ## Pseudo-legendary breeding plan
