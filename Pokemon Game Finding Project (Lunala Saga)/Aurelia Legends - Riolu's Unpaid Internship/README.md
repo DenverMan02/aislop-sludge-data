@@ -4,7 +4,7 @@
 
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
-**Status:** **Route 1 complete.** The suspected night encounters, Gastly and Meowth, were both caught. Next phase: team-building.  
+**Status:** **Route 1 complete.** During current progression, reached the third and final NPC trainer in the first area; discovered a cave beside this trainer that could have been entered earlier. Whether the trainer has been defeated or the cave explored is not yet recorded.  
 **Recorded history:** 19 individual Pokémon across 14 distinct species. **17 are currently owned**; the original Keen Eye Starly has been released and the ordinary Caterpie was traded away. The roster includes the replacement Technician Starly, three Eevee, and now two Pichu. The session recap separately reported 16 catches; the remaining individual identities have not yet been itemized here.
 
 ## Current roster
@@ -58,6 +58,12 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 ## Other sightings
 
 - No additional uncaught sightings are currently recorded. Three Eevee and two Pichu are now confirmed as owned; their individual levels, stats, natures, and moves have not yet been supplied.
+
+## First area progression
+
+- The user has reached the **third and final NPC trainer** in the first area.
+- A **cave beside the final trainer** was discovered; the user realized it could have been entered at any time rather than being unlocked by reaching this point.
+- Whether the final trainer has been defeated or the cave has been entered/explored has not yet been confirmed.
 
 ## Route progress
 
