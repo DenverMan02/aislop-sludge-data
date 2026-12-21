@@ -1,6 +1,6 @@
 # Tail Crew — Individual Pokémon Viability Guide
 
-**Last revised:** December 20, 2026  
+**Last revised:** December 21, 2026  
 **Scope:** The terminal evolution(s) of the currently tracked owned lines, plus eligible Mega forms. Pre-evolutions and middle stages are deliberately excluded from the viability rankings. Newly acquired lines may be listed separately as pending until their Tail Crew move access and battle value can be assessed.  
 **Data baseline:** Generation III base stats, regular abilities and movepools for Kanto species; Generation V Hidden Abilities; Generation VI stat spreads and abilities for Megas introduced in Generation VI; later Mega forms use the stat spreads from their debut game (Mega Raichu X/Y use their *Legends: Z-A* spreads); and Tail Crew's +10% shiny stat bonus. Do not normalize every Mega to a +100 BST increase: Mega Beedrill and Mega Pidgeot are each +110 against their Generation III Tail Crew base forms.
 **Combat model:** Tail Crew does not use the Generation IV move-by-move physical/special split. It uses Generation III type-based categories: Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost and Steel moves use Attack; Fire, Water, Grass, Electric, Psychic, Ice, Dragon and Dark moves use Special Attack. Tail Crew's guide documents 1.5× STAB. Under the standard Generation III model, physical moves are checked against Defense and special moves against Special Defense, but Tail Crew's defensive-side formula still warrants in-game testing. Fairy typing is officially confirmed, and the player has confirmed that Fairy-type attacks use Special Attack in Tail Crew.
@@ -73,6 +73,7 @@ A shiny grade does **not** automatically rise. A flat +10% stat increase may imp
 | **Bellossom** | Chlorophyll* | **C** | **C+** |
 | **Alakazam** | Magic Guard* | **B+** | **A−** |
 | **Gengar** | Levitate* | **B** | **B+** |
+| **Marowak** | Lightning Rod* | **C+** | **B−** |
 
 * Best-ability choice is provisional where Tail Crew's exact ability slots, availability, or effect have not been fully verified. See each entry and the ability-confidence section.
 
@@ -329,7 +330,7 @@ Arbok is therefore a utility pick rather than a standout sweeper. It can contrib
 
 ## Newly acquired lines — initial ratings (provisional)
 
-The newly acquired Oddish, Abra, Bellsprout, Meowth, Doduo and Gastly lines now have separate terminal-form grades. The Oddish line branches into two distinct final forms, so Vileplume and Bellossom are rated separately. Ratings use Generation III Kanto stats, Generation III move categories and the established Generation V Hidden Ability baseline. Tail Crew's exact TM compatibility, ability access and battle effects still require in-game confirmation.
+The newly acquired Oddish, Abra, Bellsprout, Meowth, Doduo, Gastly and Cubone lines now have separate terminal-form grades. The Oddish line branches into two distinct final forms, so Vileplume and Bellossom are rated separately. Ratings use Generation III Kanto stats, Generation III move categories and the established Generation V Hidden Ability baseline. Tail Crew's exact TM compatibility, ability access and battle effects still require in-game confirmation.
 
 ### Vileplume
 
@@ -492,6 +493,24 @@ Ghost / Poison provides valuable defensive immunities to **Normal and Fighting**
 The **B regular / B+ shiny** grades recognize Gengar's exceptional special offense, Speed, coverage and three potential immunities, while keeping it below Alakazam because its STAB attacks are mismatched to its strongest attacking stat and its bulk is limited. The shiny +10% bonus improves its Special Attack, Speed and survivability, but does not fix the STAB mismatch. Gastly evolves into Haunter at level 25 in the Generation III reference; Haunter's usual trade evolution into Gengar should be checked in Tail Crew rather than assuming the Link Stone or another trade-style method applies.
 
 
+
+### Cubone line → Marowak
+
+**Best ability:** Lightning Rod* (Rock Head is the alternate Generation III regular ability; Battle Armor is the Generation V Hidden Ability candidate)  
+**Rating:** C+ regular / B− shiny — provisional, **not assuming Thick Club**  
+**Type:** Ground  
+**Generation III base stats:** 60 / 80 / 110 / 50 / 80 / 45 — **425 BST**  
+**Role:** Slow physical Ground attacker / physical wall / Electric immunity
+
+Marowak has a useful **110 Defense** and a solid Ground typing, but its offensive ceiling depends heavily on its held item. Ground is physical under Tail Crew's Generation III categories, so Earthquake and other Ground STAB use its **80 Attack**. That is serviceable rather than exceptional, while 45 Speed makes Marowak slow and 60 HP limits how much its Defense can accomplish. Its 80 Special Defense is respectable, but its 50 Special Attack should not be treated as a meaningful secondary attacking stat.
+
+The major question is **Thick Club**. In the standard games, this species-specific item doubles Cubone's and Marowak's Attack. If Tail Crew makes Thick Club obtainable and preserves that effect, Marowak's effective offensive profile changes dramatically; its 80 base Attack would function like 160 before other modifiers. That could justify a substantially higher grade, potentially around B+/A− depending on the actual damage implementation and move access. Thick Club is **not confirmed** in the player's current Tail Crew discoveries, so the baseline C+ / B− grades deliberately do not assume it.
+
+The Generation III reference movepool gives Marowak useful physical options such as **Bonemerang** and **Earthquake**, with Rock coverage such as Rock Slide available through the appropriate tutor reference. Tail Crew's actual level-up list, tutor access and TM compatibility should be checked in-game before planning its moveset. Lightning Rod is the preferred ability candidate because an Electric immunity is useful defensively; Tail Crew has shown a Special Attack boost when Lightning Rod activates on Pikachu, but Marowak's 50 Special Attack makes that offensive boost less valuable. Rock Head is an alternative if Tail Crew offers Marowak a worthwhile recoil move; Battle Armor is the Generation V Hidden Ability candidate and its availability/effect remain unconfirmed.
+
+Marowak's high Defense and Ground STAB give it a real role, but low Speed, middling Attack without Thick Club and limited special offense keep it in the **C+ regular / B− shiny** range for now. Revisit this immediately if Thick Club is found or its effect is confirmed.
+
+
 ## Individual Mega analyses
 
 Mega stats are listed in HP / Attack / Defense / Sp. Atk / Sp. Def / Speed order. The original Generation VI Mega forms below use their Generation VI stat spreads. Mega Raichu X/Y are later *Legends: Z-A* forms and use their Generation IX-era spreads instead; Tail Crew's guide confirms the forms are available but does not publish the numerical stats, so check the in-game comparison if it differs.
@@ -605,6 +624,8 @@ These grades describe game-wide individual viability. For team building, combine
 - [Official Pokémon Mr. Mime Pokédex](https://www.pokemon.com/us/pokedex/122) — current Psychic/Fairy typing and present-day ability list. Tail Crew's ordinary ability pool remains based on Generation III, so Filter is not assumed as an ordinary ability; Technician is the Generation V Hidden Ability candidate.
 - [Gengar Generation III learnset and TM compatibility](https://pokemondb.net/pokedex/gengar/moves/3) — reference for its level-up moves and access to Psychic, Thunderbolt, Giga Drain, Shadow Ball and Sludge Bomb.
 - [Gengar Pokédex data](https://pokemondb.net/pokedex/gengar) — reference for its Ghost/Poison typing, 500 BST, Levitate and evolution line.
+- [Marowak Generation III stats and abilities](https://www.serebii.net/pokedex-rs/105.shtml) and [Marowak Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Marowak_(Pok%C3%A9mon)/Generation_III_learnset) — reference for its 425 BST, abilities and physical Ground moves.
+- [Thick Club](https://bulbapedia.bulbagarden.net/wiki/Thick_Club) — reference for the item doubling Cubone/Marowak's Attack in the standard games; Tail Crew availability and implementation remain unverified.
 - [Parasect Generation III learnset](https://bulbapedia.bulbagarden.net/wiki/Parasect_%28Pok%C3%A9mon%29/Generation_III_learnset) — reference for Spore and support moves.
 - [Tail Crew friendship guide](https://tailcrew.com/articles/friendship-guide) and [evolution guide](https://tailcrew.com/articles/how-evolution-works) — Crobat's friendship evolution and Graveler's Link Stone evolution.
 - Hidden Ability names are listed as conventional reference data and are not all verified in Tail Crew's own UI.
