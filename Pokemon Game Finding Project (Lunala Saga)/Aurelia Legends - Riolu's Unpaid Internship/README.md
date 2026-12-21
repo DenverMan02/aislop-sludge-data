@@ -59,6 +59,12 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 
 - No additional uncaught sightings are currently recorded. Three Eevee and two Pichu are now confirmed as owned; their individual levels, stats, natures, and moves have not yet been supplied.
 
+## Cave discoveries
+
+- The cave beside the first area's final NPC trainer has **Riolu and Eevee** among its possible spawns, according to the user's discovery.
+- The cave also reveals **four new encounter silhouettes**. Two look particularly interesting to the user, but their identities have not yet been determined.
+- These are currently recorded as spawn possibilities / silhouette sightings, not captures.
+
 ## First area progression
 
 - The user has reached the **third and final NPC trainer** in the first area.
