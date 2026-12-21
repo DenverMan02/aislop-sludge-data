@@ -4,7 +4,7 @@
 
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
-**Status:** **Route 1 complete; Route 2's six sunshine-dependent encounters and hidden items are complete** (other Route 2 content is unconfirmed); **Route 3 (Coral Beach) in progress.** The user is waiting for rain to access additional apparent Water-starter encounters and one silhouette that may be Popplio or Seel.  
+**Status:** **Route 1 complete; Route 2's six sunshine-dependent encounters and hidden items are complete** (other Route 2 content is unconfirmed); **Route 3 (Coral Beach) in progress.** Its weather-dependent encounter pool includes the Water-type starters from Generations I–VI except Oshawott; rain or thunderstorms can trigger these encounters, while Lapras is exclusive to thunderstorms.  
 **Recorded history:** 42 captured/owned-history individuals across 33 distinct species. **38 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, Cleffa, Larvitar, Turtwig, Bulbasaur, Chikorita, Treecko, Chespin, Snivy, Tentacool, Sandshrew, Psyduck, and Krabby. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
 
 ## Current roster
@@ -143,11 +143,12 @@ New captures reported from Coral Beach:
 
 Individual levels, genders, natures, abilities, IVs, and moves have not yet been supplied.
 
-### Rain-dependent encounters (pending)
+### Weather-dependent encounters (pending)
 
-- The user is waiting for in-game rain to access additional Coral Beach encounters that appear to be **Water-type starters**.
-- Another silhouette/encounter may be **Popplio or Seel**; the identification is uncertain and should not be treated as confirmed until encountered.
-- No additional captures from this rain-dependent group have been reported yet.
+- The encounter menu revealed that Coral Beach's weather-dependent pool includes the **Water-type starter Pokémon from Generations I–VI, except Oshawott**.
+- These starter encounters can appear during **rain or thunderstorms**.
+- **Lapras** is also in the pool, but appears **only during thunderstorms**.
+- The earlier guess that one silhouette might be Popplio or Seel was made before checking the encounter menu; the menu has now revealed the pool more clearly. None of these weather-dependent Pokémon have been reported caught yet.
 
 ## Selling Pokémon
 
@@ -374,8 +375,9 @@ The Pokédex values do not line up with the individual Pokémon's displayed stat
 
 - The game currently lists **181 moves**, as observed by the user.
 - The user's reported **Very Rare** encounter rate is **1.4%**.
-- The user has noticed a possible pattern that **each route may have a Legendary Pokémon encounter**. This is a working observation, not yet confirmed for every route.
-- **Arceus remains available on Route 1.** The earlier impression that it had stopped appearing was caused by the user checking the wrong menu, not by the spawn being removed. The user previously reported the encounter as **level 80 Arceus**, with a rate of **1 in 8,012 encounters** (approximately **0.0125%**); those spawn details remain player-reported.
+- The user has noticed a possible pattern that **each route may have a Legendary Pokémon encounter**. The currently revealed spawn listings support Legendary availability across multiple areas, but the pattern is not yet confirmed for every route.
+- **Arceus:** **Level 80**, with a reported spawn rate of **1 in 8,012 spawns** (approximately **0.0125%**). The encounter menu lists Arceus in **Route 1, the Route 1 cave (Sunlit Grotto), Route 2, and Route 3**. Arceus remains available; the earlier impression that it had stopped appearing was caused by checking the wrong menu.
+- **Jirachi:** **Level 10**, with a reported spawn rate of **1 in 1,012 spawns** (approximately **0.0988%**), listed for **Route 2**.
 - The user has already confirmed with the developers that Lunala is planned; this is firsthand confirmation, not merely an inference from a Pokédex listing.
 - Track only Aurelia Legends progress here. Pokémon from other games (including shiny Houndoom and shiny Volbeat from Poke2D Arena Z) do not belong in this roster.
 
