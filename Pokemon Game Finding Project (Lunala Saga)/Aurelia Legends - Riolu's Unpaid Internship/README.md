@@ -19,7 +19,7 @@
 | 6 | Caterpie | Caught; **traded away** | Ordinary (non-shiny) Caterpie; previously level 5 with Speed 93. Traded for a Pichu to complete a quest. |
 | 7 | Shinx | Caught |  |
 | 8 | Mareep | Caught |  |
-| 9 | Budew | Caught; joined active party | **Sassy; Overgrow.** One of the user's three current friendship-evolution candidates. |
+| 9 | Budew | Caught; joined active party | **Sassy; Overgrow.** Current reported moveset: **Poison Sting + Razor Leaf**, used as a ranged-physical set. One of the user's three current friendship-evolution candidates. |
 | 10 | Electrike | Caught |  |
 | 11 | Caterpie | Caught | **Shiny; level 8; Hardy nature.** Its level-8 stats are recorded below. On reaching level 6, its only observed stat gain was **+1 HP**; Speed stayed 93. |
 | 12 | Pichu | Caught | First owned Pichu; originally found once before being caught. |
@@ -156,7 +156,7 @@ Current lineup as reported during team-building. **Partner Pokémon: Budew** (se
 
 1. **Riolu** — starter; Keen Eye. Friendship-evolution candidate.
 2. **Eevee** — Rash nature; Technician. Joined the active party; the user plans to let it evolve into whichever evolution it reaches first, without selecting a target.
-3. **Budew** — Sassy nature; Overgrow. Joined the active party and is now the user's **active partner** to gain additional friendship; one of the user's friendship-evolution candidates.
+3. **Budew** — Sassy nature; Overgrow; current reported moveset: **Poison Sting + Razor Leaf** (ranged-physical). Joined the active party and is the user's **active partner** to gain additional friendship; one of the user's friendship-evolution candidates.
 4. **Starly** — replacement individual; Serious nature; Technician; D IVs in every stat except A Dexterity. The original Keen Eye Starly was released.
 5. **Pichu** — **temporary fifth member**; Static.
 6. **Vacant** — the user has not selected a sixth member yet.
