@@ -21,6 +21,17 @@ These are dated playthrough snapshots, not guaranteed current balances or prices
 
 A free-to-use farm with **four Sniffers** was found. Cobblemon may add or alter Sniffer drops compared with vanilla Minecraft, but the exact PokeClash drop table has not yet been confirmed.
 
+## Pasture breeding and population limit
+
+Player-tested on December 21, 2026:
+
+- Up to **six separate pastures** can be used.
+- Each pasture can hold **16 Pokémon** (96 nominal pasture slots across all six).
+- A test placing pasture Pokémon together in one small area hit a limit at **30 Pokémon out at once**. Treat this as a local loaded-area / entity-population cap for now, not proof that the whole account or all six pastures are limited to 30; whether spreading pastures across different areas avoids the cap has not yet been tested.
+- The planned RuinThePokedex setup is to dedicate **three pastures to starter breeding**, split by starter type, with the other three used for generally rare Pokémon, fossils, pseudo-legendaries and general collection breeding.
+- The player is considering using one compatible male breeder with multiple female targets. Whether one male can service multiple females simultaneously in PokeClash's pasture system still needs testing.
+- Correction: **there is no `/daycare` command**; do not use or recommend it.
+
 ## Restricted spawns
 
 PokeClash has two separate restricted-spawn cooldown rules, as reported during play:
