@@ -4,8 +4,8 @@
 
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
-**Status:** **Route 1 complete; Route 2's six sunshine-dependent encounters and hidden items are complete** (other Route 2 content is unconfirmed); **Route 3 (Coral Beach) in progress.** Its weather-dependent encounter pool includes the Water-type starters from Generations I–VI except Oshawott; rain or thunderstorms can trigger these encounters, while Lapras is exclusive to thunderstorms.  
-**Recorded history:** 42 captured/owned-history individuals across 33 distinct species. **38 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, Cleffa, Larvitar, Turtwig, Bulbasaur, Chikorita, Treecko, Chespin, Snivy, Tentacool, Sandshrew, Psyduck, and Krabby. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
+**Status:** **Route 1 complete; Route 2's six sunshine-dependent encounters and hidden items are complete** (other Route 2 content is unconfirmed); **Route 3 (Coral Beach) in progress.** The Route 3 night encounters are complete. Its remaining known weather-dependent pool includes the Water-type starters from Generations I–VI except Oshawott (rain or thunderstorms), plus Lapras (thunderstorms only).  
+**Recorded history:** 44 captured/owned-history individuals across 34 distinct species. **40 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, Cleffa, Larvitar, Turtwig, Bulbasaur, Chikorita, Treecko, Chespin, Snivy, Tentacool, Sandshrew, Psyduck, two Krabby (one held for a future trade), and Staryu. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
 
 ## Current roster
 
@@ -52,7 +52,9 @@
 | 39 | Tentacool | Caught on Route 3: Coral Beach | New Coral Beach capture. |
 | 40 | Sandshrew | Caught on Route 3: Coral Beach | New Coral Beach capture. |
 | 41 | Psyduck | Caught on Route 3: Coral Beach | New Coral Beach capture. |
-| 42 | Krabby | Caught on Route 3: Coral Beach | New Coral Beach capture. |
+| 42 | Krabby | Caught on Route 3: Coral Beach | First recorded Krabby. |
+| 43 | Krabby | Caught on Route 3: Coral Beach | Second Krabby; being held for a future trade. |
+| 44 | Staryu | Caught on Route 3: Coral Beach | New Coral Beach capture; completes the Route 3 night-encounter hunt. |
 
 Levels, genders, natures, moves, and other shiny statuses are **unknown unless recorded later**. Abilities are recorded only where supplied. The level 5 detail belongs to the Shiny Caterpie, not Gastly. The Shiny Caterpie's nature is confirmed as Hardy.
 
@@ -100,6 +102,8 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 40. **Sandshrew** — caught on Route 3, Coral Beach.
 41. **Psyduck** — caught on Route 3, Coral Beach.
 42. **Krabby** — caught on Route 3, Coral Beach.
+43. **Krabby** — second individual caught on Route 3, Coral Beach; being held for a future trade.
+44. **Staryu** — caught on Route 3, Coral Beach; the user reports no further night encounters remain there.
 
 ## Other sightings
 
@@ -139,9 +143,14 @@ New captures reported from Coral Beach:
 - **Tentacool**
 - **Sandshrew**
 - **Psyduck**
-- **Krabby**
+- **Krabby ×2** — the second individual is being held for a future trade.
+- **Staryu**
 
 Individual levels, genders, natures, abilities, IVs, and moves have not yet been supplied.
+
+### Night encounters
+
+- **Complete:** after catching Staryu, the user reports that no further night encounters remain in Route 3.
 
 ### Weather-dependent encounters (pending)
 
