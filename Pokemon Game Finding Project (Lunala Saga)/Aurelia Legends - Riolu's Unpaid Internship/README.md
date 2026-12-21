@@ -19,7 +19,7 @@
 | 6 | Caterpie | Caught | **Level 5; Speed 93.** |
 | 7 | Shinx | Caught |  |
 | 8 | Mareep | Caught |  |
-| 9 | Budew | Caught |  |
+| 9 | Budew | Caught; joined active party | **Sassy; Overgrow.** One of the user's three current friendship-evolution candidates. |
 | 10 | Electrike | Caught |  |
 | 11 | Caterpie | Caught | **Shiny; level 8; Hardy nature.** Its level-8 stats are recorded below. On reaching level 6, its only observed stat gain was **+1 HP**; Speed stayed 93. |
 | 12 | Pichu | Caught | Previously found once without being caught; now successfully obtained. |
@@ -41,7 +41,7 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 6. **Caterpie** — caught.
 7. **Shinx** — caught.
 8. **Mareep** — caught.
-9. **Budew** — caught.
+9. **Budew** — caught; **Sassy nature**, **Overgrow**; joined the active party.
 10. **Electrike** — caught.
 11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker. **Level 8, Hardy nature**. At level 8: 41 HP (SSS), 5 Attack (D), 1 Defense (B), 6 Dexterity (C+), 6 Vitality (B), 5 Wisdom (S), and 93 Speed. Its only observed stat gain on reaching level 6 was +1 HP.
 12. **Pichu** — caught; previously only a one-time sighting.
@@ -62,6 +62,13 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 ## Next phase: team-building
 
 With Route 1 complete, the user is ready to begin team-building. No final team, roles, movesets, or exclusions have been decided yet.
+
+## Current party notes
+
+- **Riolu** — starter; Keen Eye. The user is treating it as a friendship-evolution candidate.
+- **Eevee** — Rash nature; Technician. The user plans to let it evolve into whichever evolution it reaches first, without selecting a target.
+- **Budew** — Sassy nature; Overgrow. Newly added to the active party.
+- The user currently counts **three friendship-evolution candidates** on the team: Riolu, Eevee, and Budew (evolution-method details in Aurelia should be confirmed in-game rather than assumed from the main series).
 
 ## Rewards and cosmetics
 
