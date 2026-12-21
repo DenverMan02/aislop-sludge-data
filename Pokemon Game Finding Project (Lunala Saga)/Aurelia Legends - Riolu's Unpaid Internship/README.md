@@ -4,7 +4,7 @@
 
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
-**Status:** Active trial; only two night encounters remain in the current hunt (species not yet recorded).  
+**Status:** Active trial; two night encounters remain before the user begins team-building. Their silhouettes look like Gastly and Meowth, but both identifications are still tentative.  
 **Recorded captures:** 12 individual Pokémon entries (11 distinct names as currently recorded; one name needs clarification).
 
 ## Current roster
@@ -44,7 +44,11 @@ Levels, genders, natures, abilities, moves, and other shiny statuses are **unkno
 ## Uncaught sightings and current hunts
 
 - **Eevee:** Sighted twice; whether either sighting resulted in a capture has not been confirmed.
-- **Night encounters:** Two remain in the user's current hunt; species not yet recorded.
+- **Night encounters:** Two remain in the current hunt. Based on their silhouettes, the user's guesses are **Gastly** and **Meowth**; neither identification is confirmed yet.
+
+## Next phase: team-building
+
+The user plans to begin team-building after obtaining the two remaining night encounters. No final team, roles, movesets, or exclusions have been decided yet.
 
 ## Long-term objectives
 
