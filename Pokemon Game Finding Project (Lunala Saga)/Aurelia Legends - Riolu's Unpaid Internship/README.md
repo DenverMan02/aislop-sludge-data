@@ -93,7 +93,7 @@ Current lineup as reported during team-building. **Partner Pokémon: Budew** (se
 
 ## Early team performance notes
 
-- **Rash Technician Eevee** has made a very strong early impression in battle; the user describes it as a “nuke.” Its reported attack loop is chaining **Tackle → Quick Attack → repeat**, allowing it to attack almost continuously. Technician boosts moves at or below 60 power by 40%; both moves should benefit if their Aurelia power values meet that threshold. Exact damage figures and move power values have not yet been recorded.
+- **Rash Technician Eevee** initially made a very strong impression in battle; its reported attack loop is chaining **Tackle → Quick Attack → repeat**, allowing it to attack almost continuously. Technician boosts moves at or below 60 power by 40%; both moves should benefit if their Aurelia power values meet that threshold. However, a **level 7 Squirtle** subsequently bullied the Eevee in battle, showing that the strategy is not universally dominant. Exact damage figures, move power values, and the reason for the poor matchup have not yet been recorded.
 
 ## Rewards and cosmetics
 
