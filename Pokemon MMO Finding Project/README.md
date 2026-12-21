@@ -57,7 +57,7 @@ These are online multiplayer games, but their core progression is more automated
 
 | Game | Website | Snapshot status | Notes |
 |---|---|---|---|
-| PokéHunt | https://pkhunt.online/en/ | Reported playable | Hunting, raids, guilds, market, PvP and offline progress advertised. |
+| PokéHunt | https://pkhunt.online/en/ | **Tried; account creation blocked** | User found account creation requires reaching level 20 first. User also found no Generation VII coverage (its advertised roster stops at Generation VI). Placed in the **“20 years of experience on a programming language that came out 6 months ago” tier**. |
 | pokeAFK (pokeafk.io) | https://pokeafk.io/ | **Played; No Glaceon tier** | User tried it and skipped the tutorial; found the interface confusing. User's main objection: advertised Pokédex coverage stops at Generation III, so there is no Generation IV / Glaceon. Distinct from pokeafk.com. |
 | PokeAFK (pokeafk.com) | https://pokeafk.com/ | Reported playable | **Different project** from pokeafk.io; shared city, arena, dungeons, bosses, breeding and guilds advertised. |
 | Sigma Project | https://sigmaproject.online/en | Provisional | Idle MMO systems advertised; launcher endpoint was not independently reachable in prior check. |
@@ -153,3 +153,8 @@ These appeared in the broader historical sweep, but should not be mixed into the
 
 - **pokeAFK (pokeafk.io)** — https://pokeafk.io/  
   User tried the game and skipped the tutorial, then found the interface confusing. The decisive dealbreaker was its Generation I–III Pokédex coverage: no Generation IV means no Glaceon. The user's verdict: **No Gen 4 = bad.**
+
+### “20 years of experience on a programming language that came out 6 months ago” tier
+
+- **PokéHunt** — https://pkhunt.online/en/  
+  User found that creating an account requires reaching level 20 first, making the account gate a major barrier to even starting. The game also has no Generation VII Pokémon; its advertised Pokédex coverage stops at Generation VI. User's verdict: **“20 years of experience on a programming language that came out 6 months ago.”**
