@@ -91,7 +91,10 @@ The user began hunting on Route 2 while waiting for night-time encounters. Captu
 - **Ralts (female)** — caught, then sold for a few hundred currency.
 - **Ralts (male) ×2** — both retained. The user wants the option to pursue separate evolutions, including Gallade.
 
-The user's stated plan was to keep hunting on Route 2 until night. Whether the night-time hunt has begun or the route is complete has not yet been confirmed.
+- **Six Route 2 encounters remain** for the user to obtain; these require **sunshine**.
+- The weather during the user's hunt was specifically **fog**, preventing those sunshine-dependent encounters.
+- The user is therefore pausing the Route 2 hunt and switching to the **night-time encounter in Sunlit Grotto**.
+- Route 2 is still incomplete.
 
 ## Selling Pokémon
 
@@ -105,7 +108,7 @@ The user's stated plan was to keep hunting on Route 2 until night. Whether the n
 
 - The cave beside the first area's final NPC trainer has **Riolu and Eevee** among its possible spawns, according to the user's discovery.
 - The cave initially revealed **four new encounter silhouettes**. **Zubat and Geodude have now been caught**, leaving **two unidentified silhouettes**.
-- One of the two remaining silhouettes is a **night-time exclusive**. The other silhouette's time availability is not yet known.
+- One of the two remaining silhouettes is a **night-time exclusive**. The user is now switching to Sunlit Grotto at night to pursue the night-time encounter. The other silhouette's time availability is not yet known.
 - The user's current **high-confidence guesses** for the two remaining silhouettes are **Cleffa** and **Larvitar** (the first stage of the Tyranitar line). These are visual identifications only and remain unconfirmed until an encounter or capture. Which of the two is the night-time exclusive has not yet been established.
 
 ## Known world layout
