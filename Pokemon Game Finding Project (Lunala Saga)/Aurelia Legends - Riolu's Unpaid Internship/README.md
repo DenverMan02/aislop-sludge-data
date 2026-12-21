@@ -135,6 +135,7 @@ The user began hunting on Route 2 while waiting for night-time encounters. Captu
 ## Hidden items and discoveries
 
 - **Moon Stone:** A hidden Moon Stone was found during the Sunlit Grotto exploration. The exact pickup location within the area has not been recorded.
+- **Silver Powder:** Found as the **last hidden item in Route 2 (Mossgrove Forest)**. The user reports that this was the final hidden item remaining in the route; all Route 2 hidden items are now accounted for.
 
 ## Cave discoveries
 
