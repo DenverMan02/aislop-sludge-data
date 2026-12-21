@@ -68,7 +68,7 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 - The cave beside the first area's final NPC trainer has **Riolu and Eevee** among its possible spawns, according to the user's discovery.
 - The cave initially revealed **four new encounter silhouettes**. **Zubat and Geodude have now been caught**, leaving **two unidentified silhouettes**.
 - One of the two remaining silhouettes is a **night-time exclusive**. The other silhouette's time availability is not yet known.
-- The user has not yet identified either remaining silhouette.
+- The user's current **high-confidence guesses** for the two remaining silhouettes are **Cleffa** and **Larvitar** (the first stage of the Tyranitar line). These are visual identifications only and remain unconfirmed until an encounter or capture. Which of the two is the night-time exclusive has not yet been established.
 
 ## First area progression
 
