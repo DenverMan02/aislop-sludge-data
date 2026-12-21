@@ -4,7 +4,7 @@
 
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
-**Status:** **Route 1 complete; Route 2's six sunshine-dependent encounters and hidden items are complete** (other Route 2 content is unconfirmed); **Route 3 (Coral Beach) in progress.**  
+**Status:** **Route 1 complete; Route 2's six sunshine-dependent encounters and hidden items are complete** (other Route 2 content is unconfirmed); **Route 3 (Coral Beach) in progress.** The user is waiting for rain to access additional apparent Water-starter encounters and one silhouette that may be Popplio or Seel.  
 **Recorded history:** 42 captured/owned-history individuals across 33 distinct species. **38 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, Cleffa, Larvitar, Turtwig, Bulbasaur, Chikorita, Treecko, Chespin, Snivy, Tentacool, Sandshrew, Psyduck, and Krabby. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
 
 ## Current roster
@@ -142,6 +142,12 @@ New captures reported from Coral Beach:
 - **Krabby**
 
 Individual levels, genders, natures, abilities, IVs, and moves have not yet been supplied.
+
+### Rain-dependent encounters (pending)
+
+- The user is waiting for in-game rain to access additional Coral Beach encounters that appear to be **Water-type starters**.
+- Another silhouette/encounter may be **Popplio or Seel**; the identification is uncertain and should not be treated as confirmed until encountered.
+- No additional captures from this rain-dependent group have been reported yet.
 
 ## Selling Pokémon
 
