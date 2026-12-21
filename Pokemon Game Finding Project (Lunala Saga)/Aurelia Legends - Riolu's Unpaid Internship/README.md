@@ -5,14 +5,14 @@
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
 **Status:** **Route 1 complete.** The suspected night encounters, Gastly and Meowth, were both caught. Next phase: team-building.  
-**Recorded roster:** 18 individual Pokémon across 14 distinct species. This includes a second Starly and three owned Eevee. The session recap separately reported 16 catches; the remaining individual identities have not yet been itemized here.
+**Recorded history:** 18 individual Pokémon across 14 distinct species. **17 are currently owned**; the original Keen Eye Starly has been released. This includes the replacement Technician Starly and three owned Eevee. The session recap separately reported 16 catches; the remaining individual identities have not yet been itemized here.
 
 ## Current roster
 
 | # | Pokémon | How obtained | Notes |
 |---:|---|---|---|
 | 1 | Riolu | Existing account's starter | The original employee. |
-| 2 | Starly | Caught | First recorded capture. |
+| 2 | Starly | Caught; **released** | Original Starly; **Keen Eye**. Released after obtaining the second Starly with Technician. |
 | 3 | Rattata | Caught |  |
 | 4 | Togepi | Caught | Previously recorded under the uncertain spelling “Togeprrt”; species now confirmed. Natural Cure. |
 | 5 | Pidgey | Caught |  |
@@ -35,7 +35,7 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 ## Capture log
 
 1. **Riolu** — the account already existed with Riolu as its starter.
-2. **Starly** — caught.
+2. **Starly** — caught; original individual had **Keen Eye** and was later **released** after the second Starly was obtained.
 3. **Rattata** — caught.
 4. **Togepi** — caught; previously recorded under the uncertain spelling “Togeprrt”; species now confirmed. Ability: Natural Cure.
 5. **Pidgey** — caught.
@@ -82,7 +82,7 @@ The user reports the following Aurelia Legends ability effects. These descriptio
 
 | Ability | Pokémon | Reported in-game effect |
 |---|---|---|
-| **Keen Eye** | Riolu; two Eevee | Projectiles move **20% faster**, making it easier to hit fast Pokémon. |
+| **Keen Eye** | Riolu; two Eevee; original Starly (released) | Projectiles move **20% faster**, making it easier to hit fast Pokémon. |
 | **Technician** | One Eevee; Meowth; second Starly | Moves with **60 power or less** receive a **40% boost**. |
 | **Intimidate** | Shinx | The user identifies it as Intimidate; the exact in-game effect has not been separately detailed. |
 | **Overgrow** | Budew | Below **33% HP**, deal **40% more damage** with the ability's boosted type. |
