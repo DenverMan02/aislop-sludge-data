@@ -67,10 +67,17 @@ With Route 1 complete, the user is ready to begin team-building. No final team, 
 
 ## Current party notes
 
-- **Riolu** — starter; Keen Eye. The user is treating it as a friendship-evolution candidate.
-- **Eevee** — Rash nature; Technician. The user plans to let it evolve into whichever evolution it reaches first, without selecting a target.
-- **Budew** — Sassy nature; Overgrow. Newly added to the active party.
+Current lineup as reported during team-building:
+
+1. **Riolu** — starter; Keen Eye. Friendship-evolution candidate.
+2. **Eevee** — Rash nature; Technician. Joined the active party; the user plans to let it evolve into whichever evolution it reaches first, without selecting a target.
+3. **Budew** — Sassy nature; Overgrow. Joined the active party; one of the user's friendship-evolution candidates.
+4. **Starly** — replacement individual; Serious nature; Technician; D IVs in every stat except A Dexterity. The original Keen Eye Starly was released.
+5. **Pichu** — **temporary fifth member**; Static.
+6. **Vacant** — the user has not selected a sixth member yet.
+
 - The user currently counts **three friendship-evolution candidates** on the team: Riolu, Eevee, and Budew (evolution-method details in Aurelia should be confirmed in-game rather than assumed from the main series).
+- Pichu is explicitly temporary; do not treat the current five-member lineup as the final team.
 
 ## Rewards and cosmetics
 
