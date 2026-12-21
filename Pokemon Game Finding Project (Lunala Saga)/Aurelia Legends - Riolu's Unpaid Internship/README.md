@@ -5,7 +5,7 @@
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
 **Status:** **Route 1 complete.** During current progression, reached the third and final NPC trainer in the first area; discovered a cave beside this trainer that could have been entered earlier. Whether the trainer has been defeated or the cave explored is not yet recorded.  
-**Recorded history:** 19 individual Pokémon across 14 distinct species. **17 are currently owned**; the original Keen Eye Starly has been released and the ordinary Caterpie was traded away. The roster includes the replacement Technician Starly, three Eevee, and now two Pichu. The session recap separately reported 16 catches; the remaining individual identities have not yet been itemized here.
+**Recorded history:** 21 individual Pokémon across 16 distinct species. **19 are currently owned**; the original Keen Eye Starly has been released and the ordinary Caterpie was traded away. The roster includes the replacement Technician Starly, three Eevee, two Pichu, Zubat, and Geodude. The session recap separately reported 16 catches; the remaining individual identities have not yet been itemized here.
 
 ## Current roster
 
@@ -30,6 +30,8 @@
 | 16 | Eevee | Owned | Keen Eye. |
 | 17 | Eevee | Owned; joined active party | **Rash; Technician.** Will evolve into whichever evolution it reaches first; no evolution target chosen. |
 | 18 | Starly | Newly caught | **Serious; Technician.** IV ranks: **D in every stat except Dexterity (A)**. Separate individual from the first Starly. |
+| 20 | Zubat | Caught in the cave | New cave encounter. Other details not yet supplied. |
+| 21 | Geodude | Caught in the cave | New cave encounter. Other details not yet supplied. |
 
 Levels, genders, natures, moves, and other shiny statuses are **unknown unless recorded later**. Abilities are recorded only where supplied. The level 5 detail belongs to the Shiny Caterpie, not Gastly. The Shiny Caterpie's nature is confirmed as Hardy.
 
@@ -54,6 +56,8 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 16. **Eevee** — owned; ability: Keen Eye.
 17. **Eevee** — owned; ability: Technician; **Rash nature**; joined the active party. The user plans to let it evolve into whichever evolution it reaches first, without choosing a target in advance.
 18. **Starly** — newly caught; **Serious nature**, **Technician**; IV ranks are **D in all stats except Dexterity, which is A**. This is a second Starly, separate from capture #2.
+20. **Zubat** — caught in the cave.
+21. **Geodude** — caught in the cave.
 
 ## Other sightings
 
@@ -62,8 +66,9 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 ## Cave discoveries
 
 - The cave beside the first area's final NPC trainer has **Riolu and Eevee** among its possible spawns, according to the user's discovery.
-- The cave also reveals **four new encounter silhouettes**. Two look particularly interesting to the user, but their identities have not yet been determined.
-- These are currently recorded as spawn possibilities / silhouette sightings, not captures.
+- The cave initially revealed **four new encounter silhouettes**. **Zubat and Geodude have now been caught**, leaving **two unidentified silhouettes**.
+- One of the two remaining silhouettes is a **night-time exclusive**. The other silhouette's time availability is not yet known.
+- The user has not yet identified either remaining silhouette.
 
 ## First area progression
 
