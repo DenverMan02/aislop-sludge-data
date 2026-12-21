@@ -54,6 +54,13 @@ Player-tested on December 21, 2026:
 
 - Correction: **there is no `/daycare` command**; do not use or recommend it.
 
+## Nidoking breeder hunt
+
+- The planned Fire-starter breeder is a **male 4-IV Nidoking** (Monster / Field).
+- Base Cobblemon 1.8.4 data defines **no wild spawn for Nidoran♂**; the same absence is recorded in the Cobblemon 1.7.3 reference. Servers/datapacks can add custom spawns, so this does not prove PokeClash itself has no custom Nidoran♂ spawn.
+- A practical base-Cobblemon alternative is **Nidorino**: it is always male and can spawn as an uncommon encounter in **Savanna around a placed Poké Snack**, at levels **16–37**. It can also appear as an Alpha leading a herd. A caught Nidorino can evolve into Nidoking with a Moon Stone.
+- Therefore, if PokeClash follows base Cobblemon spawn data, hunt **4-IV male Nidorino directly** using Poké Snacks in a Savanna, then evolve it. Verify PokeClash's live spawn list / server changes before assuming the base rules are exact.
+
 ## Pseudo-legendary breeding plan
 
 Standard main-series egg-group references give the ten pseudo-legendary lines these groups:
