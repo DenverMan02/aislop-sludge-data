@@ -39,10 +39,10 @@
 | 26 | Oddish | Caught on Route 2 | Other details not yet supplied. |
 | 27 | Ralts | Caught on Route 2; **sold** | Female. Sold for **170 currency**. |
 | 28 | Ralts | Caught on Route 2 | Male; retained. Potential evolution project. |
-| 29 | Ralts | Caught on Route 2 | Male; retained. Gives the user two male Ralts for separate evolution goals, including Gallade. |
+| 29 | Ralts | Caught on Route 2 | Male; **Bashful; Trace; equipped as the sixth party member.** One of two retained male Ralts, preserving the option of separate evolution goals including Gallade. |
 | 30 | Cleffa | Caught in Sunlit Grotto | Confirms one of the user's suspected cave silhouettes. |
 | 31 | Eevee | Caught in Sunlit Grotto | **Fifth owned Eevee.** Individual ability, nature, IVs, and level not yet supplied. |
-| 32 | Larvitar | Caught in Sunlit Grotto | Initially knocked out by Budew's Vine Whip during an earlier encounter; later caught by throwing Poké Balls until successful. |
+| 32 | Larvitar | Caught in Sunlit Grotto | **Naive; Sturdy.** Initially knocked out by Budew's Vine Whip during an earlier encounter; later caught by throwing Poké Balls until successful. |
 
 Levels, genders, natures, moves, and other shiny statuses are **unknown unless recorded later**. Abilities are recorded only where supplied. The level 5 detail belongs to the Shiny Caterpie, not Gastly. The Shiny Caterpie's nature is confirmed as Hardy.
 
@@ -154,17 +154,17 @@ With Route 1 complete, the user is ready to begin team-building. No final team, 
 
 ## Current party notes
 
-Current lineup as reported during team-building. **Partner Pokémon: Budew** (selected to gain additional friendship):
+Current full six-member lineup as reported during team-building. **Partner Pokémon: Budew** (selected to gain additional friendship):
 
 1. **Riolu** — starter; Keen Eye. Friendship-evolution candidate.
 2. **Eevee** — Rash nature; Technician. Joined the active party; the user plans to let it evolve into whichever evolution it reaches first, without selecting a target.
 3. **Budew** — Sassy nature; Overgrow; current reported moveset: **Poison Sting + Razor Leaf** (ranged-physical). Joined the active party and is the user's **active partner** to gain additional friendship; one of the user's friendship-evolution candidates.
 4. **Starly** — replacement individual; Serious nature; Technician; D IVs in every stat except A Dexterity. The original Keen Eye Starly was released.
 5. **Pichu** — **temporary fifth member**; Static.
-6. **Vacant** — the user has not selected a sixth member yet.
+6. **Ralts** — male; **Bashful; Trace**; equipped as the sixth party member. One of two retained male Ralts, leaving open the possibility of separate evolution goals including Gallade.
 
 - The user currently counts **three friendship-evolution candidates** on the team: Riolu, Eevee, and Budew (evolution-method details in Aurelia should be confirmed in-game rather than assumed from the main series).
-- Pichu is explicitly temporary; do not treat the current five-member lineup as the final team.
+- The current lineup now fills all **six party slots**. Pichu remains a temporary member.
 
 ## Battle-state clarification
 
@@ -193,8 +193,12 @@ The user reports the following Aurelia Legends ability effects. These descriptio
 | **Levitate** | Gastly | Listed as Levitate; exact in-game behavior has not been separately detailed. |
 | **Guts** | Rattata | Same general behavior as the main-series ability, but with a **40% boost**; exact implementation details have not been separately specified. |
 | **Natural Cure** | Togepi | Switching out cures its status condition. |
+| **Sturdy** | Larvitar; Geodude | Once per battle, if at full HP, survive an otherwise-fatal hit with **1 HP** remaining. |
+| **Chlorophyll** | Oddish; Seedot; Bellsprout | **30% more Speed in sunshine.** |
+| **Shed Skin** | Shroomish | Every **2 seconds**, has a **33% chance** to remove its status condition. |
+| **Trace** | Both retained male Ralts | Listed as Trace; exact copied/triggered effect has not yet been detailed. |
 
-Team-building implications are still provisional: Technician may be especially valuable on Pokémon with strong low-power moves; Keen Eye improves projectile reliability against fast targets; Static offers a defensive paralysis chance; and Overgrow/Swarm provide a sizeable but risky low-HP damage boost. Evaluate abilities alongside each Pokémon's actual stats, moves, and survivability.
+Team-building implications are still provisional: Technician may be especially valuable on Pokémon with strong low-power moves; Keen Eye improves projectile reliability against fast targets; Static offers a defensive paralysis chance; Overgrow/Swarm provide a sizeable but risky low-HP damage boost; Sturdy can prevent one full-health knockout per battle; Chlorophyll gives a Speed bonus in sunshine; and Shed Skin can periodically clear status. Evaluate abilities alongside each Pokémon's actual stats, moves, and survivability.
 
 ## Reported IV mechanics
 
@@ -243,7 +247,7 @@ These are player-reported Aurelia Legends mechanics. The full rank scale and whe
 - **Attack** is used for every damaging move.
 - **Wisdom** (the game's Special Attack stat) determines how quickly moves' charge meters fill.
 - This makes **Adamant** and **Modest** potentially consequential in a different way from standard Pokémon: Adamant's Attack increase can improve damage, while its Wisdom reduction can slow charge generation; Modest's Wisdom increase can speed charge generation, while its Attack reduction can lower damage. Exact nature modifiers have not been supplied.
-- Natures exist despite the game's expanded stat lineup. The Shiny Caterpie's nature is **Hardy**.
+- Natures exist despite the game's expanded stat lineup. The Shiny Caterpie's nature is **Hardy**. The caught Larvitar is **Naive**, and one retained male Ralts is **Bashful**.
 
 ### Expanded stat breakdown
 
