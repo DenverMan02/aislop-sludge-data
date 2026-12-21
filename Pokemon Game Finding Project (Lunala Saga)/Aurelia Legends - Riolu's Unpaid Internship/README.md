@@ -181,6 +181,8 @@ Current full six-member lineup as reported during team-building. **Partner Poké
 
 ## Move behavior notes
 
+- **False Swipe is learned at level 12:** The user reports that Pokémon broadly learn False Swipe at **level 12**. This appears to be a shared level-up milestone rather than a rare or species-specific move unlock. The exact scope (whether literally every species learns it) has not been independently tested across the full roster.
+
 - **False Swipe:** The user reports that it deals acceptable damage, but has **very short range** and **is not a lunge attack**. It therefore does not function as a ranged weakening move or as a gap-closer; the user must get close enough to connect. Consider its practical risk and positioning requirements when assigning it as a capture move.
 
 ## Capture preparation
