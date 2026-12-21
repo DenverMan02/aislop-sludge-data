@@ -10,6 +10,8 @@ This is the working catalog for the search for **playable Pokémon MMOs**. It re
 - A surviving website, old download, directory listing, or announcement is **not** proof that a game is currently playable.
 - Keep uncertain entries, but label them **provisional / needs recheck**. Do not silently promote them to confirmed.
 - Separate conventional shared-world MMOs from idle games and PokéTibia-style games.
+- Prioritize purpose-built Pokémon MMORPGs with their own world, systems and progression; exclude ports or online adaptations of an existing official Pokémon game / ROM (PokeMMO-style projects, ROM-based multiplayer clients, and near-1:1 online remakes).
+- Exclude PokéTibia-style games and servers entirely; the user strongly dislikes their visual style.
 - Recheck the actual client, server status, registration, and recent activity before recommending a game as playable.
 - Record user experience, exclusions, wipes/resets, monetization, legendary availability, fakemon/custom forms, and meaningful PvE as research continues.
 - Do not confuse similarly named projects. In particular, the two PokeAFK projects, the several PokeWorld projects, and PokeMMO versus unrelated games with similar names are separate entries.
