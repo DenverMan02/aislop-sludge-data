@@ -21,7 +21,7 @@
 | 8 | Mareep | Caught |  |
 | 9 | Budew | Caught |  |
 | 10 | Electrike | Caught |  |
-| 11 | Caterpie | Caught | **Shiny; Hardy nature.** Has **SSS HP IV (+33.9%)** and **S Speed IV (+30%)**, as reported by the user. |
+| 11 | Caterpie | Caught | **Shiny; Hardy nature.** Previously reported to have **SSS HP IV (+33.9%)** and **S Speed IV (+30%)**; the exact stat-label mapping for that Speed IV is now uncertain after clarifying that the separate Speed stat has no IV. |
 | 12 | Pichu | Caught | Previously found once without being caught; now successfully obtained. |
 | 13 | Gastly | Caught | The user's level 5 Shiny Caterpie used Bug Bite in the encounter. |
 | 14 | Meowth | Caught | Confirms the second suspected night encounter. |
@@ -40,7 +40,7 @@ Levels, genders, natures, abilities, moves, and other shiny statuses are **unkno
 8. **Mareep** — caught.
 9. **Budew** — caught.
 10. **Electrike** — caught.
-11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker. **Hardy nature**, with reported IVs **SSS HP** and **S Speed**.
+11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker. **Hardy nature**, with previously reported IVs **SSS HP** and **S Speed**. The Speed-IV label needs reconciliation with the later stat explanation.
 12. **Pichu** — caught; previously only a one-time sighting.
 13. **Gastly** — caught; the user's level 5 Shiny Caterpie used Bug Bite in the encounter.
 14. **Meowth** — caught; the second suspected night encounter.
@@ -71,9 +71,9 @@ The user clarifies that **Shiny and Shadow Pokémon receive exactly one guarante
 | S | +30% |
 | SSS | +33.9% |
 
-The Shiny Caterpie's observed IVs are:
+The Shiny Caterpie's previously reported observed IVs are:
 - **HP:** SSS (+33.9%)
-- **Speed:** S (+30%)
+- **Speed:** S (+30%); the label-to-stat mapping is now uncertain because the later stat breakdown says the separate **Speed** stat has no IV.
 - **Nature:** Hardy
 
 These are player-reported Aurelia Legends mechanics. The full rank scale and whether bonuses stack with other modifiers have not been established.
@@ -97,9 +97,15 @@ These are player-reported Aurelia Legends mechanics. The full rank scale and whe
 | **Dexterity** | Speed (possibly?) | Determines move cooldowns. |
 | **Vitality** | Special Defense (possibly?) | Provides passive healing. |
 | **Wisdom** | Special Attack | Fills moves' charge meters faster. What happens when a meter becomes full is still unknown. |
-| **Speed** | No clear equivalent | Currently has no IV, and no known nature affects it. It may be a per-species stat; its actual purpose is unknown. |
+| **Speed** | No clear equivalent | Has no known IV and no known nature effects. Its function is unknown; it may be partly level-based or have hidden individual variation. |
 
 The user reports that **bulky Pokémon may be more useful than in standard Pokémon**, because dodging attacks is difficult. This makes HP, Defense, and Vitality (passive healing) especially worth evaluating when building a team. Dexterity may also be important for action tempo through move cooldowns. Keep **Dexterity** and the separate **Speed** stat distinct; their relationship is not yet understood.
+
+### Speed stat: new observation
+
+- The Pokédex lists **Riolu's Speed as 150**, while the user's **level 8 Riolu has Speed 140**.
+- This suggests the stat may increase with level, or it may have hidden individual/genetic variation despite having no visible IV. Neither explanation is confirmed yet.
+- More comparisons (for example, another Riolu at a different level, or a second Pokémon of the same species and level) would help distinguish level scaling from individual variation.
 
 ## Long-term objectives
 
