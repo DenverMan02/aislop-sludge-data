@@ -61,6 +61,18 @@ Proposed single-pasture setup to test:
 - If one male Gible can service multiple females simultaneously in PokeClash, the pasture can hold the nine female pseudo-legendary targets, one male Gible, Beldum, and one Ditto: **12 Pokémon total**.
 - This is a standard egg-group compatibility plan, not yet confirmed PokeClash-specific behaviour. Verify whether a single male can service multiple females in a pasture and whether Beldum + Ditto produces Beldum eggs.
 
+## Fossil breeding pasture plan
+
+Standard main-series egg groups show **11 breedable fossil lines (21 species including evolutions)**. The four Galarian combination fossils—Dracozolt, Arctozolt, Dracovish and Arctovish—are genderless / in the No Eggs Discovered group and cannot breed.
+
+Proposed single-pasture layout:
+
+- **11 female fossil targets:** Omanyte, Kabuto, Aerodactyl, Lileep, Anorith, Cranidos, Shieldon, Tirtouga, Archen, Tyrunt and Amaura.
+- **Male Archen** (Flying / Water 3) bridges Aerodactyl and Archen (Flying), plus Omanyte, Kabuto, Lileep, Anorith and Tirtouga (Water 3).
+- **Male Gible** (Monster / Dragon) bridges Cranidos, Shieldon and Amaura (Monster), plus Tyrunt (Monster / Dragon).
+- Total: **13 Pokémon in one 16-slot pasture**, leaving 3 spare slots.
+- This relies on one compatible male being able to service multiple female targets in the same pasture at once. That multi-partner behaviour and PokeClash's exact egg-group implementation still need in-game testing.
+
 ## Restricted spawns
 
 PokeClash has two separate restricted-spawn cooldown rules, as reported during play:
