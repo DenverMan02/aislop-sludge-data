@@ -87,7 +87,7 @@ Current lineup as reported during team-building. **Partner Pokémon: Budew** (se
 
 ## Early team performance notes
 
-- **Rash Technician Eevee** has made a very strong early impression in battle; the user describes it as a “nuke.” Its current reported tactic is repeatedly using **Quick Attack**. This pairs naturally with Technician's reported 40% boost to moves with power 60 or below (assuming Quick Attack retains its standard low power in Aurelia). Exact damage figures have not yet been recorded.
+- **Rash Technician Eevee** has made a very strong early impression in battle; the user describes it as a “nuke.” Its reported attack loop is chaining **Tackle → Quick Attack → repeat**, allowing it to attack almost continuously. Technician boosts moves at or below 60 power by 40%; both moves should benefit if their Aurelia power values meet that threshold. Exact damage figures and move power values have not yet been recorded.
 
 ## Rewards and cosmetics
 
