@@ -50,6 +50,10 @@ Levels, genders, natures, abilities, moves, and other shiny statuses are **unkno
 
 The user plans to begin team-building after obtaining the two remaining night encounters. No final team, roles, movesets, or exclusions have been decided yet.
 
+## Rewards and cosmetics
+
+- **Ghost Trail:** Obtained by spending the free mailbox donation coin. Its in-game effect or cosmetic behavior has not yet been documented.
+
 ## Long-term objectives
 
 - **Mew:** The user reports that Mew is the ultimate reward for completing a living Pokédex, including Legendary Pokémon. This is a major collection goal, not a verified route breakdown yet.
