@@ -5,7 +5,7 @@
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
 **Status:** **Route 1 complete; Route 2 (Mossgrove Forest) in progress.** The user is hunting Route 2 encounters while waiting for night-time spawns.  
-**Recorded history:** 31 captured/owned-history individuals across 22 distinct species. **27 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, and Cleffa. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
+**Recorded history:** 32 captured/owned-history individuals across 23 distinct species. **28 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, Cleffa, and Larvitar. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
 
 ## Current roster
 
@@ -42,6 +42,7 @@
 | 29 | Ralts | Caught on Route 2 | Male; retained. Gives the user two male Ralts for separate evolution goals, including Gallade. |
 | 30 | Cleffa | Caught in Sunlit Grotto | Confirms one of the user's suspected cave silhouettes. |
 | 31 | Eevee | Caught in Sunlit Grotto | **Fifth owned Eevee.** Individual ability, nature, IVs, and level not yet supplied. |
+| 32 | Larvitar | Caught in Sunlit Grotto | Initially knocked out by Budew's Vine Whip during an earlier encounter; later caught by throwing Poké Balls until successful. |
 
 Levels, genders, natures, moves, and other shiny statuses are **unknown unless recorded later**. Abilities are recorded only where supplied. The level 5 detail belongs to the Shiny Caterpie, not Gastly. The Shiny Caterpie's nature is confirmed as Hardy.
 
@@ -78,13 +79,14 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 29. **Ralts** — male; caught on Route 2 and retained. The two male Ralts may allow separate evolution goals, including obtaining Gallade.
 30. **Cleffa** — caught in Sunlit Grotto; confirms one of the previously unidentified cave silhouettes.
 31. **Eevee** — caught in Sunlit Grotto; fifth owned Eevee.
+32. **Larvitar** — caught in Sunlit Grotto after an earlier encounter was lost to Budew's one-hit Vine Whip; later secured by repeatedly throwing Poké Balls.
 
 ## Other sightings
 
 - **Wild Riolu in Sunlit Grotto:** encountered, but it fled before the user could catch it. The user's starter Riolu remains owned.
-- **Additional wild Eevee in Sunlit Grotto:** encountered at low HP, but an accidental critical hit defeated it before capture. This was not caught; the user still owns four Eevee.
-- **Wild Larvitar in Sunlit Grotto:** encountered and confirmed the final suspected cave silhouette, but Budew's **Vine Whip** knocked it out in one hit before it could be caught. This is a failed capture, not an owned Larvitar.
-- **Four owned Eevee**, one Pichu, **two retained male Ralts**, and Cleffa are confirmed as owned. The second Pichu (received in trade) and the female Ralts were sold.
+- **Additional wild Eevee in Sunlit Grotto:** encountered at low HP, but an accidental critical hit defeated it before capture. This was not caught; the user now owns five Eevee.
+- **Larvitar in Sunlit Grotto:** the first encounter ended when Budew's **Vine Whip** knocked it out in one hit. The user later encountered Larvitar again and caught it by repeatedly throwing Poké Balls until successful; it is now owned.
+- **Five owned Eevee**, one Pichu, **two retained male Ralts**, Cleffa, and Larvitar are confirmed as owned. The second Pichu (received in trade) and the female Ralts were sold.
 - Individual levels, stats, abilities, natures, and moves for the new Route 2 and cave captures have not yet been supplied.
 
 ## Route 2 captures — Mossgrove Forest
