@@ -2,14 +2,14 @@
 
 **Game:** [Tail Crew](https://tailcrew.com/)  
 **Tracking started:** December 15, 2026  
-**Last updated:** December 20, 2026  
+**Last updated:** December 21, 2026  
 **Status:** Actively played; early Kanto progression
 
 This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, progression, mechanics, events, bugs, and open questions. Distinguish **player-observed facts** from **guide-reported information** and **working hypotheses**; the game has inconsistent documentation/UI and several mechanics are still being reverse-engineered.
 
 ## Current Pokémon roster
 
-**30 Pokémon owned.**
+**32 Pokémon owned.**
 
 | Pokémon | Current level / notes |
 |---|---|
@@ -43,6 +43,8 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Magikarp | Purchased; level not recorded; planned evolution target: Gyarados |
 | Oddish | Newly caught on Route 24; level not recorded; eventual branches: Vileplume or Bellossom |
 | Abra | One remains; two had been owned (one caught on Route 24, one purchased for 10,800 Pokédollars using 12 shards); one exchanged in the Route 2 NPC trade for Mr. Mime |
+| Gastly | Newly caught; level not recorded; eventual evolution: Gengar |
+| Cubone | Newly caught; level not recorded; eventual evolution: Marowak |
 
 Levels not listed above have not yet been recorded. Slowpoke and Psyduck were both found at level 12; Tentacool was caught at level 6 after returning to Pallet; Doduo was obtained at level 18.
 
@@ -55,6 +57,7 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 - After defeating one Nugget Bridge trainer to improve the view of Route 24's grass, the player spotted and caught **Oddish and Abra** early; their levels have not yet been recorded.
 - Later route exploration added **Bellsprout and Meowth**; their levels have not yet been recorded.
 - Further exploration added **Growlithe and Vulpix**; their levels have not yet been recorded. Their terminal forms, Arcanine and Ninetales, are now included in the viability guide.
+- **Gastly and Cubone** were newly caught; their levels have not yet been recorded. Their terminal forms, Gengar and Marowak, are now included in the viability guide.
 - **Drowzee** was newly caught; its level has not yet been recorded. Its terminal form, Hypno, has been added to the viability guide.
 - **Diglett** was caught in Diglett's Cave; its level has not yet been recorded. Its terminal form, Dugtrio, has been added to the viability guide. The cave entrance appears as a door in Tail Crew.
 - **Mr. Mime** was obtained at level 9 through the Route 2 NPC trade, exchanging one Abra. It uses the updated official **Psychic/Fairy** typing in Tail Crew; this is a player-observed acquisition and game-specific type update.
