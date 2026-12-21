@@ -21,12 +21,12 @@
 | 8 | Mareep | Caught |  |
 | 9 | Budew | Caught |  |
 | 10 | Electrike | Caught |  |
-| 11 | Caterpie | Caught | **Shiny**; has **SSS HP IV (+33.9%)** and **S Speed IV (+30%)**, as reported by the user. |
+| 11 | Caterpie | Caught | **Shiny; Hardy nature.** Has **SSS HP IV (+33.9%)** and **S Speed IV (+30%)**, as reported by the user. |
 | 12 | Pichu | Caught | Previously found once without being caught; now successfully obtained. |
 | 13 | Gastly | Caught | The user's level 5 Shiny Caterpie used Bug Bite in the encounter. |
 | 14 | Meowth | Caught | Confirms the second suspected night encounter. |
 
-Levels, genders, natures, abilities, moves, and other shiny statuses are **unknown unless recorded later**. Do not infer them from other games or playthroughs. The level 5 detail belongs to the Shiny Caterpie, not Gastly.
+Levels, genders, natures, abilities, moves, and other shiny statuses are **unknown unless recorded later**. The level 5 detail belongs to the Shiny Caterpie, not Gastly. The Shiny Caterpie's nature is confirmed as Hardy.
 
 ## Capture log
 
@@ -40,7 +40,7 @@ Levels, genders, natures, abilities, moves, and other shiny statuses are **unkno
 8. **Mareep** — caught.
 9. **Budew** — caught.
 10. **Electrike** — caught.
-11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker. Its reported IVs are **SSS HP** and **S Speed**.
+11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker. **Hardy nature**, with reported IVs **SSS HP** and **S Speed**.
 12. **Pichu** — caught; previously only a one-time sighting.
 13. **Gastly** — caught; the user's level 5 Shiny Caterpie used Bug Bite in the encounter.
 14. **Meowth** — caught; the second suspected night encounter.
@@ -74,6 +74,7 @@ The user clarifies that **Shiny and Shadow Pokémon receive exactly one guarante
 The Shiny Caterpie's observed IVs are:
 - **HP:** SSS (+33.9%)
 - **Speed:** S (+30%)
+- **Nature:** Hardy
 
 These are player-reported Aurelia Legends mechanics. The full rank scale and whether bonuses stack with other modifiers have not been established.
 
