@@ -33,12 +33,25 @@ The goal is not to find every title that happens to display Lunala in a Pokédex
 
 ## Confirmed games to try
 
-The user has chosen these two games for hands-on testing:
+The user has chosen these games for hands-on testing or has begun an active trial:
 
 1. **PokéSurvivor** ([pokesurvivor.com](https://pokesurvivor.com/)) — currently being tested. The user spent the 20 free tickets on the Alola banner and pulled Stakataka; the first run ended in a loss. The user named **Meteor Mash** and **Rock Slide** as current moves. Lunala is a 5-star Alola-banner target, so obtaining her requires the species-specific gacha result rather than merely reaching 5-star rarity.
 2. **PMD Online** ([pmd-online.com](https://pmd-online.com/)) — confirmed as a game the user intends to try. Its Lunala recruitment route is documented below.
 
-These are confirmed trial choices, not endorsements that either game is already a keeper.
+These are confirmed trial choices, not endorsements that any game is already a keeper.
+
+## Active game tracker
+
+### Aurelia Legends — Riolu's Unpaid Internship
+
+- **Website:** [aurelialegends.xyz](https://aurelialegends.xyz/)
+- **Status:** Active trial. The user already had an account with **Riolu** as its starter.
+- **Current recorded roster:** Riolu (starter), Starly (caught), Rattata (caught).
+- **Lunala:** **Future addition confirmed directly by the developers to the user via Discord.** The user personally asked and received confirmation. Release timing and acquisition method are not yet known.
+- **Mew:** The user reports that Mew is the ultimate reward for completing a living Pokédex, including Legendary Pokémon.
+- **Moves:** The user observed a list of 181 moves.
+- **Progress tracker:** [Aurelia Legends — Riolu's Unpaid Internship](Aurelia%20Legends%20-%20Riolu's%20Unpaid%20Internship/README.md).
+- **Notes:** Do not confuse this roster with Pokémon from other games. Levels, genders, natures, abilities, movesets, and shiny status remain unrecorded unless the user supplies them.
 
 ## Strong candidates
 
@@ -109,15 +122,6 @@ These fit the requested formats. “Strong” means there is a documented Lunala
 
 These may fit the preferred formats, but Lunala ownership or a species-specific acquisition method is not yet proven.
 
-### Aurelia Legends
-
-- **Wiki:** [Aurelia Legends Wiki](https://aurelialegends.xyz/wiki)
-- **Current Lunala status:** Not currently available / not listed as obtainable.
-- **Why it's interesting:** Four regions and a large selection of legendary Pokémon. Later-generation Pokémon are already present, so a future Lunala addition is plausible.
-- **Current lead:** The user has asked the developers whether they intend to add Lunala.
-- **Next check:** Developer response, roadmap entry, or an update mentioning Alola / Lunala.
-- **Assessment:** Strong future-addition watchlist candidate.
-
 ### PokeWorld MMO
 
 - **Current Lunala status:** Unconfirmed.
@@ -166,6 +170,7 @@ Do not keep recommending these under the current search criteria.
 
 1. **PokéSurvivor** — currently being tested; Lunala is an Alola-banner 5-star target, with species-specific gacha RNG.
 2. **PMD Online** — confirmed next trial; Lunala is a repeatable boss recruitment target.
+3. **Aurelia Legends** — active trial; current recorded roster is Riolu, Starly, and Rattata. The developer confirmed a future Lunala addition directly to the user via Discord. See [Riolu's Unpaid Internship](Aurelia%20Legends%20-%20Riolu's%20Unpaid%20Internship/README.md).
 
 ### Other candidates
 
