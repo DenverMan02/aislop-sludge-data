@@ -21,7 +21,7 @@
 | 8 | Mareep | Caught |  |
 | 9 | Budew | Caught |  |
 | 10 | Electrike | Caught |  |
-| 11 | Caterpie | Caught | **Shiny**; Shiny Pokémon receive SSS IVs according to the user's reported game mechanics. |
+| 11 | Caterpie | Caught | **Shiny**; has **SSS HP IV (+33.9%)** and **S Speed IV (+30%)**, as reported by the user. |
 | 12 | Pichu | Caught | Previously found once without being caught; now successfully obtained. |
 | 13 | Gastly | Caught | The user's level 5 Shiny Caterpie used Bug Bite in the encounter. |
 | 14 | Meowth | Caught | Confirms the second suspected night encounter. |
@@ -40,7 +40,7 @@ Levels, genders, natures, abilities, moves, and other shiny statuses are **unkno
 8. **Mareep** — caught.
 9. **Budew** — caught.
 10. **Electrike** — caught.
-11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker. Shiny Pokémon receive SSS IVs under the user's reported mechanics.
+11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker. Its reported IVs are **SSS HP** and **S Speed**.
 12. **Pichu** — caught; previously only a one-time sighting.
 13. **Gastly** — caught; the user's level 5 Shiny Caterpie used Bug Bite in the encounter.
 14. **Meowth** — caught; the second suspected night encounter.
@@ -63,7 +63,7 @@ With Route 1 complete, the user is ready to begin team-building. No final team, 
 
 ## Reported IV mechanics
 
-The user reports that **Shiny and Shadow Pokémon receive SSS IVs**. IV ranks increase the associated stat by the following percentages:
+The user clarifies that **Shiny and Shadow Pokémon receive exactly one guaranteed SSS IV**—not SSS IVs in every stat. Other IVs can have different ranks.
 
 | IV rank | Stat increase |
 |---|---:|
@@ -71,7 +71,11 @@ The user reports that **Shiny and Shadow Pokémon receive SSS IVs**. IV ranks in
 | S | +30% |
 | SSS | +33.9% |
 
-These are player-reported Aurelia Legends mechanics. The full rank scale and whether bonuses stack with other modifiers have not been established. Under this rule, the Shiny Caterpie is expected to have SSS IVs.
+The Shiny Caterpie's observed IVs are:
+- **HP:** SSS (+33.9%)
+- **Speed:** S (+30%)
+
+These are player-reported Aurelia Legends mechanics. The full rank scale and whether bonuses stack with other modifiers have not been established.
 
 ## Long-term objectives
 
