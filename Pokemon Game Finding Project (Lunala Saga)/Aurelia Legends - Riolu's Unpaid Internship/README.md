@@ -5,7 +5,7 @@
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
 **Status:** **Route 1 complete; Route 2 (Mossgrove Forest) in progress.** The user is hunting Route 2 encounters while waiting for night-time spawns.  
-**Recorded history:** 29 individual Pokémon across 21 distinct species. **26 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and a female Ralts was sold. The current collection includes four Eevee, two Pichu, and two male Ralts. The session recap separately reported 16 catches; the remaining individual identities have not yet been itemized here.
+**Recorded history:** 29 individual Pokémon across 21 distinct species. **25 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes four Eevee, one Pichu, and two male Ralts. The two recorded Pokémon sales total **440 currency**. The session recap separately reported 16 catches; the remaining individual identities have not yet been itemized here.
 
 ## Current roster
 
@@ -23,7 +23,7 @@
 | 10 | Electrike | Caught |  |
 | 11 | Caterpie | Caught | **Shiny; level 8; Hardy nature.** Its level-8 stats are recorded below. On reaching level 6, its only observed stat gain was **+1 HP**; Speed stayed 93. |
 | 12 | Pichu | Caught | First owned Pichu; originally found once before being caught. |
-| 19 | Pichu | Received in trade | Traded for the ordinary Caterpie as part of a quest. Separate individual from the first Pichu. |
+| 19 | Pichu | Received in trade; **sold** | Received for the ordinary Caterpie as part of a quest; later sold for **270 currency**. Separate individual from the first Pichu. |
 | 13 | Gastly | Caught | The user's level 5 Shiny Caterpie used Bug Bite in the encounter. |
 | 14 | Meowth | Caught | Confirms the second suspected night encounter. Technician. |
 | 15 | Eevee | Owned | Keen Eye. |
@@ -37,7 +37,7 @@
 | 24 | Shroomish | Caught on Route 2 | Extremely tanky against the user's Budew in battle. |
 | 25 | Eevee | Caught on Route 2 | Fourth owned Eevee; reportedly took around 20 Poké Balls to catch at red health. User spent approximately 4,000 additional currency on Poké Balls. |
 | 26 | Oddish | Caught on Route 2 | Other details not yet supplied. |
-| 27 | Ralts | Caught on Route 2; **sold** | Female. Sold for a few hundred currency after the user discovered Pokémon can be sold instead of released. |
+| 27 | Ralts | Caught on Route 2; **sold** | Female. Sold for **170 currency**. |
 | 28 | Ralts | Caught on Route 2 | Male; retained. Potential evolution project. |
 | 29 | Ralts | Caught on Route 2 | Male; retained. Gives the user two male Ralts for separate evolution goals, including Gallade. |
 
@@ -57,7 +57,7 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 10. **Electrike** — caught.
 11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker. **Level 8, Hardy nature**. At level 8: 41 HP (SSS), 5 Attack (D), 1 Defense (B), 6 Dexterity (C+), 6 Vitality (B), 5 Wisdom (S), and 93 Speed. Its only observed stat gain on reaching level 6 was +1 HP.
 12. **Pichu** — caught; previously only a one-time sighting.
-19. **Pichu** — received in a trade for the ordinary Caterpie as part of a quest; distinct from the first Pichu.
+19. **Pichu** — received in a trade for the ordinary Caterpie as part of a quest; distinct from the first Pichu. Later sold for **270 currency**.
 13. **Gastly** — caught; the user's level 5 Shiny Caterpie used Bug Bite in the encounter.
 14. **Meowth** — caught; the second suspected night encounter. Ability: Technician.
 15. **Eevee** — owned; ability: Keen Eye.
@@ -71,13 +71,13 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 24. **Shroomish** — caught on Route 2; proved extremely tanky against the user's Budew.
 25. **Eevee** — caught on Route 2; fourth owned Eevee. Took around 20 Poké Balls to catch despite being at red health; the user spent approximately 4,000 additional currency on Poké Balls.
 26. **Oddish** — caught on Route 2.
-27. **Ralts** — female; caught on Route 2, then sold for a few hundred currency after the user discovered Pokémon can be sold rather than only released.
+27. **Ralts** — female; caught on Route 2, then sold for **170 currency**.
 28. **Ralts** — male; caught on Route 2 and retained.
 29. **Ralts** — male; caught on Route 2 and retained. The two male Ralts may allow separate evolution goals, including obtaining Gallade.
 
 ## Other sightings
 
-- No additional uncaught sightings are currently recorded. **Four Eevee**, two Pichu, and **two retained male Ralts** are now confirmed as owned. The third Ralts (female) was sold. Individual levels, stats, abilities, natures, and moves for the new Route 2 captures have not yet been supplied.
+- No additional uncaught sightings are currently recorded. **Four Eevee**, one Pichu, and **two retained male Ralts** are now confirmed as owned. The second Pichu (received in trade) and the third Ralts (female) were sold. Individual levels, stats, abilities, natures, and moves for the new Route 2 captures have not yet been supplied.
 
 ## Route 2 captures — Mossgrove Forest
 
@@ -96,7 +96,9 @@ The user's stated plan was to keep hunting on Route 2 until night. Whether the n
 ## Selling Pokémon
 
 - The user discovered that Pokémon can be **sold for currency**, rather than only released.
-- The female Route 2 Ralts was sold for a few hundred currency. This was the first recorded use of the sell feature; exact proceeds were not supplied.
+- The female Route 2 Ralts was sold for **170 currency**.
+- The Pichu received in the quest trade for the ordinary Caterpie was later sold for **270 currency**.
+- **Total recorded proceeds: 440 currency** from these two sales.
 - Treat sold Pokémon as no longer owned, but preserve them in the historical roster/capture log.
 
 ## Cave discoveries
