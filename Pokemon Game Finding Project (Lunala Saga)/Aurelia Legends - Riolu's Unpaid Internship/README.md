@@ -4,8 +4,8 @@
 
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
-**Status:** **Route 1 complete; Route 2 (Mossgrove Forest) in progress.** In-game weather is now reported as **sunny**, allowing the user to resume hunting the six sunshine-dependent Route 2 encounters.  
-**Recorded history:** 36 captured/owned-history individuals across 27 distinct species. **32 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, Cleffa, Larvitar, Turtwig, Bulbasaur, Chikorita, and Treecko. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
+**Status:** **Route 1 complete; Route 2 (Mossgrove Forest) in progress.** In-game weather is now reported as **sunny**, allowing the user to hunt the sunshine-dependent Route 2 encounters. Only **Snivy remains** from that group.  
+**Recorded history:** 37 captured/owned-history individuals across 28 distinct species. **33 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, Cleffa, Larvitar, Turtwig, Bulbasaur, Chikorita, Treecko, and Chespin. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
 
 ## Current roster
 
@@ -47,6 +47,7 @@
 | 34 | Bulbasaur | Caught on sunny Route 2 | Difficult catch; the user described the horde as scary. |
 | 35 | Chikorita | Caught on sunny Route 2 | Easily defeated during the sunny-weather hunt. |
 | 36 | Treecko | Caught on sunny Route 2 | Finally secured after an earlier attempt ran out of Poké Balls. |
+| 37 | Chespin | Caught on sunny Route 2 | Captured during the sunshine-dependent encounter hunt; only Snivy remains from that group. |
 
 Levels, genders, natures, moves, and other shiny statuses are **unknown unless recorded later**. Abilities are recorded only where supplied. The level 5 detail belongs to the Shiny Caterpie, not Gastly. The Shiny Caterpie's nature is confirmed as Hardy.
 
@@ -88,6 +89,7 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 34. **Bulbasaur** — caught on Route 2 during sunny weather; the horde encounter was dangerous and the catch was close.
 35. **Chikorita** — caught on Route 2 during sunny weather; the encounter was an easy win.
 36. **Treecko** — caught on sunny Route 2 after an earlier attempt ended when the user ran out of Poké Balls.
+37. **Chespin** — caught on sunny Route 2; the only remaining sunshine-dependent encounter is now **Snivy**.
 
 ## Other sightings
 
@@ -113,10 +115,11 @@ The user began hunting on Route 2 while waiting for night-time encounters. Captu
 - **Bulbasaur** — caught during a scary horde encounter; the catch was close.
 - **Chikorita** — caught during the sunny-weather hunt.
 - **Treecko** — caught during the sunny-weather hunt after an earlier failed attempt when the user ran out of Poké Balls.
+- **Chespin** — caught during the sunny-weather hunt; **Snivy is the sole remaining sunshine-dependent encounter**.
 
 - The six sunshine-dependent Route 2 encounters became available when the in-game weather turned **sunny**.
-- The user has now caught **Turtwig, Bulbasaur, Chikorita, and Treecko** during the sunshine window. Turtwig and Chikorita were easy captures; Bulbasaur was barely caught during a frightening horde encounter. Treecko was finally caught after an earlier attempt ran out of Poké Balls.
-- **Two sunshine-dependent Route 2 encounters remain**. Route 2 is still incomplete.
+- The user has now caught **Turtwig, Bulbasaur, Chikorita, Treecko, and Chespin** during the sunshine window. Turtwig and Chikorita were easy captures; Bulbasaur was barely caught during a frightening horde encounter. Treecko was finally caught after an earlier attempt ran out of Poké Balls.
+- **One sunshine-dependent Route 2 encounter remains: Snivy.** Route 2 is still incomplete.
 
 ## Selling Pokémon
 
@@ -135,7 +138,7 @@ The user began hunting on Route 2 while waiting for night-time encounters. Captu
 - The cave beside the first area's final NPC trainer has **Riolu and Eevee** among its possible spawns, according to the user's discovery.
 - The cave initially revealed **four new encounter silhouettes**: **Zubat, Geodude, Cleffa, and one still-unidentified silhouette**.
 - **Zubat, Geodude, and Cleffa have been caught.** Cleffa confirms one of the user's earlier high-confidence silhouette guesses.
-- **Larvitar** (the first stage of the Tyranitar line) has now been encountered, confirming the final suspected silhouette. Budew's **Vine Whip** knocked it out in one hit before capture, so Larvitar is identified but not yet owned.
+- **Larvitar** (the first stage of the Tyranitar line) was encountered, confirming the final suspected silhouette. Budew's **Vine Whip** knocked it out in one hit during the first encounter, but the user later caught Larvitar on a subsequent encounter.
 - The four cave silhouettes are all identified and **all four have been caught**: Zubat, Geodude, Cleffa, and Larvitar.
 - **Riolu and Eevee** are also possible cave spawns. During the night hunt, a wild Riolu fled before capture. A separate wild Eevee was accidentally defeated by a critical hit at low HP before it could be caught.
 
