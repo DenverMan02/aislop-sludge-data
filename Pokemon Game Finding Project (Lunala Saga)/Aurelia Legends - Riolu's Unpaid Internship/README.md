@@ -179,6 +179,10 @@ Current full six-member lineup as reported during team-building. **Partner Poké
 
 - Pokémon that reach 0 HP **faint**; this is not permanent death. A fainted Pokémon is not considered lost or released.
 
+## Move behavior notes
+
+- **False Swipe:** The user reports that it deals acceptable damage, but has **very short range** and **is not a lunge attack**. It therefore does not function as a ranged weakening move or as a gap-closer; the user must get close enough to connect. Consider its practical risk and positioning requirements when assigning it as a capture move.
+
 ## Capture preparation
 
 - **Budew** has learned **False Swipe**. This is especially notable because Budew previously knocked out a wild Larvitar with one Vine Whip during the first encounter. False Swipe may help avoid accidentally knocking out valuable wild Pokémon during future capture attempts; its exact Aurelia Legends behavior has not yet been separately verified.
