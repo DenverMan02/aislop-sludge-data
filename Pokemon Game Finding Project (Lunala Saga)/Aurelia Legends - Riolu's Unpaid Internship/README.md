@@ -67,11 +67,11 @@ With Route 1 complete, the user is ready to begin team-building. No final team, 
 
 ## Current party notes
 
-Current lineup as reported during team-building:
+Current lineup as reported during team-building. **Partner Pokémon: Budew** (selected to gain additional friendship):
 
 1. **Riolu** — starter; Keen Eye. Friendship-evolution candidate.
 2. **Eevee** — Rash nature; Technician. Joined the active party; the user plans to let it evolve into whichever evolution it reaches first, without selecting a target.
-3. **Budew** — Sassy nature; Overgrow. Joined the active party; one of the user's friendship-evolution candidates.
+3. **Budew** — Sassy nature; Overgrow. Joined the active party and is now the user's **active partner** to gain additional friendship; one of the user's friendship-evolution candidates.
 4. **Starly** — replacement individual; Serious nature; Technician; D IVs in every stat except A Dexterity. The original Keen Eye Starly was released.
 5. **Pichu** — **temporary fifth member**; Static.
 6. **Vacant** — the user has not selected a sixth member yet.
