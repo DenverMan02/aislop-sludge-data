@@ -58,7 +58,7 @@ These are online multiplayer games, but their core progression is more automated
 | Game | Website | Snapshot status | Notes |
 |---|---|---|---|
 | PokéHunt | https://pkhunt.online/en/ | Reported playable | Hunting, raids, guilds, market, PvP and offline progress advertised. |
-| pokeAFK (pokeafk.io) | https://pokeafk.io/ | Reported playable | Separate project; 844 Pokémon, regions, bosses, guild wars, trading and offline hunting advertised. |
+| pokeAFK (pokeafk.io) | https://pokeafk.io/ | **Played; No Glaceon tier** | User tried it and skipped the tutorial; found the interface confusing. User's main objection: advertised Pokédex coverage stops at Generation III, so there is no Generation IV / Glaceon. Distinct from pokeafk.com. |
 | PokeAFK (pokeafk.com) | https://pokeafk.com/ | Reported playable | **Different project** from pokeafk.io; shared city, arena, dungeons, bosses, breeding and guilds advertised. |
 | Sigma Project | https://sigmaproject.online/en | Provisional | Idle MMO systems advertised; launcher endpoint was not independently reachable in prior check. |
 | Poke Idle World | https://poke.idleworld.online/ | Reported playable; population claim unverified | Idle RPG with catching, automated combat, trading and rankings. Self-reported player numbers should not be treated as verified. |
@@ -149,3 +149,7 @@ These appeared in the broader historical sweep, but should not be mixed into the
 
   **Verdict:** The user felt the game mastered the art of making them not care. The tier name is a joke: playing it required endurance because the experience was so tedious.
 
+### No Glaceon tier
+
+- **pokeAFK (pokeafk.io)** — https://pokeafk.io/  
+  User tried the game and skipped the tutorial, then found the interface confusing. The decisive dealbreaker was its Generation I–III Pokédex coverage: no Generation IV means no Glaceon. The user's verdict: **No Gen 4 = bad.**
