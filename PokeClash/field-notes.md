@@ -99,15 +99,16 @@ Proposed single-pasture layout:
 
 ## Combee honey production
 
-Cobblemon documented behaviour:
+Cobblemon documented behaviour and PokeClash planning notes:
 
 - Combee can gather nectar from flowers and deliver it to **Saccharine Leaves or beehives**.
 - **Beehive interactions are restricted to wild Combee.** A caught/pastured Combee cannot stock a normal Minecraft beehive, but it can pollinate Saccharine Leaves.
 - Pollinated Saccharine Leaves become **Slathered Saccharine Leaves**. Using a Glass Bottle on them collects a Honey Bottle and restores the leaves to normal.
-- A player can potentially build a **personal honeycomb apiary** without relying on the public farm: find a naturally occupied hive/nest with wild Combee inside, wait until the Combee return (night/rain), then use a **Silk Touch** tool to move the occupied hive/nest to the desired location. Re-place it and allow its Combee to continue working. This follows vanilla bee-nest transport behaviour and Cobblemon's wild-Combee hive interaction; verify it works on PokeClash before dismantling a valuable public hive.
-- Cobblemon's item tables also list Honeycomb drops from Combee (**0–1**) and Vespiquen (**0–3**). The quantity can be zero; the drop table's roll is not a guarantee of receiving a nonzero amount. If PokeClash has an automatic pasture-loot collector, test whether it collects these species drops; do not assume passive honeycomb production without testing.
+- A personal renewable honeycomb apiary may be possible without depending on the public farm: place beehives/bee nests near flowers or Saccharine Trees in an area where wild Combee spawn, then let wild Combee discover and occupy them. In Cobblemon 1.8.4 reference data, ordinary Combee are common in the Overworld near Flowers or Saccharine Trees, during daytime, with sky light 8–15 and no rain. PokeClash may customize its spawn rules, so test this locally.
+- Another possible shortcut is to relocate an occupied hive/nest with Silk Touch after all wild Combee have returned inside. This uses vanilla Minecraft bee-nest transport behaviour; verify the server permits it before moving a public hive.
+- Cobblemon's item tables list Honeycomb drops from Combee (**0–1**) and Vespiquen (**0–3**); nonzero drops are not guaranteed. If PokeClash has an automatic pasture-loot collector, test whether it collects these species drops rather than assuming passive honeycomb production.
 - For a conventional hive farm, wild Combee are required. Once the hive reaches harvestable honey level, shear it for Honeycomb.
-- Cobblemon 1.7.1 fixed Combees failing to deposit honey when leaving a hive after entering with nectar. PokeClash's exact Cobblemon version/server configuration should still be checked if behaviour differs in-game.
+- Cobblemon's changelog says Combees were enabled to gather nectar and deliver it to Saccharine Leaves or beehives, while explicitly restricting beehive interactions to wild Combees. Cobblemon 1.7.1 also fixed a hive deposit bug; the server's exact version/configuration should be checked if the behaviour differs in-game.
 
 
 ## Restricted spawns
