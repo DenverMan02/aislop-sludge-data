@@ -30,6 +30,8 @@ Player-tested on December 21, 2026:
 - A test placing pasture Pokémon together in one small area hit a limit at **30 Pokémon out at once**. Treat this as a local loaded-area / entity-population cap for now, not proof that the whole account or all six pastures are limited to 30; whether spreading pastures across different areas avoids the cap has not yet been tested.
 - The planned RuinThePokedex setup is to dedicate **three pastures to starter breeding**, split by starter type, with the other three used for generally rare Pokémon, fossils, pseudo-legendaries and general collection breeding.
 - The player is considering using one compatible male breeder with multiple female targets. Whether one male can service multiple females simultaneously in PokeClash's pasture system still needs testing.
+- **Grass starter breeding requires at least two ordinary male bridges under standard egg-group rules:** the nine Grass starters span Monster (Bulbasaur, Chikorita, Treecko, Turtwig), Field (Snivy, Chespin, Grookey, Sprigatito), and Flying (Rowlet). Nidoking (Monster/Field) covers the first two groups; Farfetch'd (Field/Flying) bridges to Rowlet. This means 9 females + 2 males = 11 Pokémon in the Grass pasture.
+- **Ditto is the standard universal-partner alternative** for breedable Pokémon regardless of egg group, but it is genderless, not a male. Whether PokeClash's custom pasture breeding supports one Ditto servicing multiple females simultaneously still needs in-game testing.
 - Correction: **there is no `/daycare` command**; do not use or recommend it.
 
 ## Restricted spawns
