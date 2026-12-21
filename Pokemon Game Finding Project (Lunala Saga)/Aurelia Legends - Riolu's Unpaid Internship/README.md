@@ -16,12 +16,12 @@
 | 3 | Rattata | Caught |  |
 | 4 | Togeprrt *(name as reported; verify spelling/species)* | Caught | Preserved exactly as reported until clarified. |
 | 5 | Pidgey | Caught |  |
-| 6 | Caterpie | Caught |  |
+| 6 | Caterpie | Caught | **Level 5; Speed 93.** |
 | 7 | Shinx | Caught |  |
 | 8 | Mareep | Caught |  |
 | 9 | Budew | Caught |  |
 | 10 | Electrike | Caught |  |
-| 11 | Caterpie | Caught | **Shiny; Hardy nature.** Previously reported to have **SSS HP IV (+33.9%)** and **S Speed IV (+30%)**; the exact stat-label mapping for that Speed IV is now uncertain after clarifying that the separate Speed stat has no IV. |
+| 11 | Caterpie | Caught | **Shiny; level 5; Hardy nature.** **Speed 93.** IVs: **SSS HP (+33.9%)** and **S Wisdom (+30%)**. |
 | 12 | Pichu | Caught | Previously found once without being caught; now successfully obtained. |
 | 13 | Gastly | Caught | The user's level 5 Shiny Caterpie used Bug Bite in the encounter. |
 | 14 | Meowth | Caught | Confirms the second suspected night encounter. |
@@ -40,7 +40,7 @@ Levels, genders, natures, abilities, moves, and other shiny statuses are **unkno
 8. **Mareep** — caught.
 9. **Budew** — caught.
 10. **Electrike** — caught.
-11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker. **Hardy nature**, with previously reported IVs **SSS HP** and **S Speed**. The Speed-IV label needs reconciliation with the later stat explanation.
+11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker. **Level 5, Speed 93, Hardy nature**, with IVs **SSS HP** and **S Wisdom**.
 12. **Pichu** — caught; previously only a one-time sighting.
 13. **Gastly** — caught; the user's level 5 Shiny Caterpie used Bug Bite in the encounter.
 14. **Meowth** — caught; the second suspected night encounter.
@@ -71,10 +71,14 @@ The user clarifies that **Shiny and Shadow Pokémon receive exactly one guarante
 | S | +30% |
 | SSS | +33.9% |
 
-The Shiny Caterpie's previously reported observed IVs are:
-- **HP:** SSS (+33.9%)
-- **Speed:** S (+30%); the label-to-stat mapping is now uncertain because the later stat breakdown says the separate **Speed** stat has no IV.
+The Shiny Caterpie's confirmed observed details are:
+- **Level:** 5
+- **Speed:** 93
+- **HP IV:** SSS (+33.9%)
+- **Wisdom IV:** S (+30%)
 - **Nature:** Hardy
+
+The ordinary Caterpie is also level 5 with **Speed 93**. The user initially misread the shiny Caterpie's S-rank IV as Speed because of its position in the stat display; it is **Wisdom**, not Speed.
 
 These are player-reported Aurelia Legends mechanics. The full rank scale and whether bonuses stack with other modifiers have not been established.
 
@@ -105,7 +109,7 @@ The user reports that **bulky Pokémon may be more useful than in standard Poké
 
 - The Pokédex lists **Riolu's Speed as 150**, while the user's **level 8 Riolu has Speed 140**.
 - This suggests the stat may increase with level, or it may have hidden individual/genetic variation despite having no visible IV. Neither explanation is confirmed yet.
-- More comparisons (for example, another Riolu at a different level, or a second Pokémon of the same species and level) would help distinguish level scaling from individual variation.
+- Both of the user's Caterpie (one shiny, one ordinary) are **level 5 and have Speed 93**. Their matching values provide an initial same-species, same-level comparison with no observed individual Speed difference. Alongside the Riolu observation, this is consistent with Speed being influenced by level and/or species, but it does not yet establish the exact formula.
 
 ## Long-term objectives
 
