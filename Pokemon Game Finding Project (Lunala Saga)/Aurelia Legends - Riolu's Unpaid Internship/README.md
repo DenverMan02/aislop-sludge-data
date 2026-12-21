@@ -5,7 +5,7 @@
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
 **Status:** **Route 1 complete.** The suspected night encounters, Gastly and Meowth, were both caught. Next phase: team-building.  
-**Recorded history:** 18 individual Pokémon across 14 distinct species. **17 are currently owned**; the original Keen Eye Starly has been released. This includes the replacement Technician Starly and three owned Eevee. The session recap separately reported 16 catches; the remaining individual identities have not yet been itemized here.
+**Recorded history:** 19 individual Pokémon across 14 distinct species. **17 are currently owned**; the original Keen Eye Starly has been released and the ordinary Caterpie was traded away. The roster includes the replacement Technician Starly, three Eevee, and now two Pichu. The session recap separately reported 16 catches; the remaining individual identities have not yet been itemized here.
 
 ## Current roster
 
@@ -16,13 +16,14 @@
 | 3 | Rattata | Caught |  |
 | 4 | Togepi | Caught | Previously recorded under the uncertain spelling “Togeprrt”; species now confirmed. Natural Cure. |
 | 5 | Pidgey | Caught |  |
-| 6 | Caterpie | Caught | **Level 5; Speed 93.** |
+| 6 | Caterpie | Caught; **traded away** | Ordinary (non-shiny) Caterpie; previously level 5 with Speed 93. Traded for a Pichu to complete a quest. |
 | 7 | Shinx | Caught |  |
 | 8 | Mareep | Caught |  |
 | 9 | Budew | Caught; joined active party | **Sassy; Overgrow.** One of the user's three current friendship-evolution candidates. |
 | 10 | Electrike | Caught |  |
 | 11 | Caterpie | Caught | **Shiny; level 8; Hardy nature.** Its level-8 stats are recorded below. On reaching level 6, its only observed stat gain was **+1 HP**; Speed stayed 93. |
-| 12 | Pichu | Caught | Previously found once without being caught; now successfully obtained. |
+| 12 | Pichu | Caught | First owned Pichu; originally found once before being caught. |
+| 19 | Pichu | Received in trade | Traded for the ordinary Caterpie as part of a quest. Separate individual from the first Pichu. |
 | 13 | Gastly | Caught | The user's level 5 Shiny Caterpie used Bug Bite in the encounter. |
 | 14 | Meowth | Caught | Confirms the second suspected night encounter. Technician. |
 | 15 | Eevee | Owned | Keen Eye. |
@@ -39,13 +40,14 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 3. **Rattata** — caught.
 4. **Togepi** — caught; previously recorded under the uncertain spelling “Togeprrt”; species now confirmed. Ability: Natural Cure.
 5. **Pidgey** — caught.
-6. **Caterpie** — caught.
+6. **Caterpie** — caught; ordinary (non-shiny) individual, later **traded away for a Pichu** to complete a quest.
 7. **Shinx** — caught.
 8. **Mareep** — caught.
 9. **Budew** — caught; **Sassy nature**, **Overgrow**; joined the active party.
 10. **Electrike** — caught.
 11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker. **Level 8, Hardy nature**. At level 8: 41 HP (SSS), 5 Attack (D), 1 Defense (B), 6 Dexterity (C+), 6 Vitality (B), 5 Wisdom (S), and 93 Speed. Its only observed stat gain on reaching level 6 was +1 HP.
 12. **Pichu** — caught; previously only a one-time sighting.
+19. **Pichu** — received in a trade for the ordinary Caterpie as part of a quest; distinct from the first Pichu.
 13. **Gastly** — caught; the user's level 5 Shiny Caterpie used Bug Bite in the encounter.
 14. **Meowth** — caught; the second suspected night encounter. Ability: Technician.
 15. **Eevee** — owned; ability: Keen Eye.
@@ -55,7 +57,7 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 
 ## Other sightings
 
-- No additional uncaught sightings are currently recorded. Three Eevee are now confirmed as owned; their individual levels, stats, natures, and moves have not yet been supplied.
+- No additional uncaught sightings are currently recorded. Three Eevee and two Pichu are now confirmed as owned; their individual levels, stats, natures, and moves have not yet been supplied.
 
 ## Route progress
 
@@ -145,6 +147,7 @@ These are player-reported Aurelia Legends mechanics. The full rank scale and whe
 
 ### EVs / effort values
 
+- The ordinary Caterpie was traded away for a Pichu as part of a quest; the shiny Caterpie remains in the roster.
 - The user has not found evidence of an **EV system** in Aurelia Legends. Current working assumption: EVs do not exist, or at least there is no visible/known EV-training mechanic.
 - Treat this as an in-game observation rather than a developer-confirmed fact. The known stat customization/progression systems currently include IV ranks and natures; ordinary level-based stat changes may still occur independently.
 
