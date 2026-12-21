@@ -27,7 +27,7 @@
 | 14 | Meowth | Caught | Confirms the second suspected night encounter. Technician. |
 | 15 | Eevee | Owned | Keen Eye. |
 | 16 | Eevee | Owned | Keen Eye. |
-| 17 | Eevee | Owned | Technician. |
+| 17 | Eevee | Owned; joined active party | **Rash; Technician.** Will evolve into whichever evolution it reaches first; no evolution target chosen. |
 
 Levels, genders, natures, moves, and other shiny statuses are **unknown unless recorded later**. Abilities are recorded only where supplied. The level 5 detail belongs to the Shiny Caterpie, not Gastly. The Shiny Caterpie's nature is confirmed as Hardy.
 
@@ -49,7 +49,7 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 14. **Meowth** — caught; the second suspected night encounter. Ability: Technician.
 15. **Eevee** — owned; ability: Keen Eye.
 16. **Eevee** — owned; ability: Keen Eye.
-17. **Eevee** — owned; ability: Technician.
+17. **Eevee** — owned; ability: Technician; **Rash nature**; joined the active party. The user plans to let it evolve into whichever evolution it reaches first, without choosing a target in advance.
 
 ## Other sightings
 
