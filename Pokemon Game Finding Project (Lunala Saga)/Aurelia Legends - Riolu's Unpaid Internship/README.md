@@ -4,8 +4,8 @@
 
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
-**Status:** **Route 1 complete; Route 2's six sunshine-dependent encounters and hidden items are complete** (other Route 2 content is unconfirmed); **Route 3 (Coral Beach) in progress.** The Route 3 night encounters are complete. Weather-dependent encounters remain pending: although rain was reported, it was **not raining at Coral Beach** when the user checked.  
-**Recorded history:** 44 captured/owned-history individuals across 34 distinct species. **40 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, Cleffa, Larvitar, Turtwig, Bulbasaur, Chikorita, Treecko, Chespin, Snivy, Tentacool, Sandshrew, Psyduck, two Krabby (one held for a future trade), and Staryu. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
+**Status:** **Route 1 complete; Route 2's six sunshine-dependent encounters and hidden items are complete** (other Route 2 content is unconfirmed); **Route 3 (Coral Beach) in progress.** The Route 3 night encounters are complete. The weather-dependent hunt is underway; **Piplup** has been caught, while the other rain/thunderstorm encounters and thunderstorm-only Lapras remain pending.  
+**Recorded history:** 45 captured/owned-history individuals across 35 distinct species. **41 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, Cleffa, Larvitar, Turtwig, Bulbasaur, Chikorita, Treecko, Chespin, Snivy, Tentacool, Sandshrew, Psyduck, two Krabby (one held for a future trade), Staryu, and Piplup. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
 
 ## Current roster
 
@@ -55,6 +55,7 @@
 | 42 | Krabby | Caught on Route 3: Coral Beach | First recorded Krabby. |
 | 43 | Krabby | Caught on Route 3: Coral Beach | Second Krabby; being held for a future trade. |
 | 44 | Staryu | Caught on Route 3: Coral Beach | New Coral Beach capture; completes the Route 3 night-encounter hunt. |
+| 45 | Piplup | Caught on Route 3: Coral Beach | First reported catch from the weather-dependent Water-starter encounter pool. |
 
 Levels, genders, natures, moves, and other shiny statuses are **unknown unless recorded later**. Abilities are recorded only where supplied. The level 5 detail belongs to the Shiny Caterpie, not Gastly. The Shiny Caterpie's nature is confirmed as Hardy.
 
@@ -104,6 +105,7 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 42. **Krabby** — caught on Route 3, Coral Beach.
 43. **Krabby** — second individual caught on Route 3, Coral Beach; being held for a future trade.
 44. **Staryu** — caught on Route 3, Coral Beach; the user reports no further night encounters remain there.
+45. **Piplup** — caught on Route 3, Coral Beach; first reported catch from the weather-dependent Water-starter encounter pool.
 
 ## Other sightings
 
@@ -145,6 +147,7 @@ New captures reported from Coral Beach:
 - **Psyduck**
 - **Krabby ×2** — the second individual is being held for a future trade.
 - **Staryu**
+- **Piplup** — first catch from the weather-dependent Water-starter encounter pool.
 
 Individual levels, genders, natures, abilities, IVs, and moves have not yet been supplied.
 
@@ -156,9 +159,9 @@ Individual levels, genders, natures, abilities, IVs, and moves have not yet been
 
 - The encounter menu revealed that Coral Beach's weather-dependent pool includes the **Water-type starter Pokémon from Generations I–VI, except Oshawott**.
 - These starter encounters can appear during **rain or thunderstorms**.
-- A rain indication appeared, but **Coral Beach itself was not raining** when the user checked. The rain-eligible starter hunt remains blocked until rain reaches Coral Beach.
+- **Piplup has now been caught**, confirming the user has started collecting from the weather-dependent starter pool. The weather-dependent hunt remains in progress.
 - **Lapras** is also in the pool, but appears **only during thunderstorms**.
-- The earlier guess that one silhouette might be Popplio or Seel was made before checking the encounter menu; the menu has now revealed the pool more clearly. No captures from this weather-dependent group have been reported yet.
+- The earlier guess that one silhouette might be Popplio or Seel was made before checking the encounter menu; the menu has now revealed the pool more clearly.
 
 ## Selling Pokémon
 
