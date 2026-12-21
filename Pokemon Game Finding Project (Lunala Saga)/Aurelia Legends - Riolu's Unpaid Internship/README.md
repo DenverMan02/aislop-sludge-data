@@ -5,7 +5,7 @@
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
 **Status:** **Route 1 complete; Route 2 (Mossgrove Forest) in progress.** The user is hunting Route 2 encounters while waiting for night-time spawns.  
-**Recorded history:** 30 captured/owned-history individuals across 22 distinct species. **26 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes four Eevee, one Pichu, two male Ralts, and Cleffa. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
+**Recorded history:** 31 captured/owned-history individuals across 22 distinct species. **27 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, and Cleffa. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
 
 ## Current roster
 
@@ -41,6 +41,7 @@
 | 28 | Ralts | Caught on Route 2 | Male; retained. Potential evolution project. |
 | 29 | Ralts | Caught on Route 2 | Male; retained. Gives the user two male Ralts for separate evolution goals, including Gallade. |
 | 30 | Cleffa | Caught in Sunlit Grotto | Confirms one of the user's suspected cave silhouettes. |
+| 31 | Eevee | Caught in Sunlit Grotto | **Fifth owned Eevee.** Individual ability, nature, IVs, and level not yet supplied. |
 
 Levels, genders, natures, moves, and other shiny statuses are **unknown unless recorded later**. Abilities are recorded only where supplied. The level 5 detail belongs to the Shiny Caterpie, not Gastly. The Shiny Caterpie's nature is confirmed as Hardy.
 
@@ -76,6 +77,7 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 28. **Ralts** — male; caught on Route 2 and retained.
 29. **Ralts** — male; caught on Route 2 and retained. The two male Ralts may allow separate evolution goals, including obtaining Gallade.
 30. **Cleffa** — caught in Sunlit Grotto; confirms one of the previously unidentified cave silhouettes.
+31. **Eevee** — caught in Sunlit Grotto; fifth owned Eevee.
 
 ## Other sightings
 
@@ -109,6 +111,10 @@ The user began hunting on Route 2 while waiting for night-time encounters. Captu
 - The Pichu received in the quest trade for the ordinary Caterpie was later sold for **270 currency**.
 - **Total recorded proceeds: 440 currency** from these two sales.
 - Treat sold Pokémon as no longer owned, but preserve them in the historical roster/capture log.
+
+## Hidden items and discoveries
+
+- **Moon Stone:** A hidden Moon Stone was found during the Sunlit Grotto exploration. The exact pickup location within the area has not been recorded.
 
 ## Cave discoveries
 
