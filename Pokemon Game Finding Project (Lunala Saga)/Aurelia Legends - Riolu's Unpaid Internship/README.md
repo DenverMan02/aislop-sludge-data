@@ -4,8 +4,8 @@
 
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
-**Status:** **Route 1 complete.** During current progression, reached the third and final NPC trainer in the first area; discovered a cave beside this trainer that could have been entered earlier. Whether the trainer has been defeated or the cave explored is not yet recorded.  
-**Recorded history:** 21 individual Pokémon across 16 distinct species. **19 are currently owned**; the original Keen Eye Starly has been released and the ordinary Caterpie was traded away. The roster includes the replacement Technician Starly, three Eevee, two Pichu, Zubat, and Geodude. The session recap separately reported 16 catches; the remaining individual identities have not yet been itemized here.
+**Status:** **Route 1 complete; Route 2 (Mossgrove Forest) in progress.** The user is hunting Route 2 encounters while waiting for night-time spawns.  
+**Recorded history:** 29 individual Pokémon across 21 distinct species. **26 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and a female Ralts was sold. The current collection includes four Eevee, two Pichu, and two male Ralts. The session recap separately reported 16 catches; the remaining individual identities have not yet been itemized here.
 
 ## Current roster
 
@@ -32,6 +32,14 @@
 | 18 | Starly | Newly caught | **Serious; Technician.** IV ranks: **D in every stat except Dexterity (A)**. Separate individual from the first Starly. |
 | 20 | Zubat | Caught in the cave | New cave encounter. Other details not yet supplied. |
 | 21 | Geodude | Caught in the cave | New cave encounter. Other details not yet supplied. |
+| 22 | Bellsprout | Caught on Route 2 | Other details not yet supplied. |
+| 23 | Seedot | Caught on Route 2 | Put up an impressive fight in a horde battle. |
+| 24 | Shroomish | Caught on Route 2 | Extremely tanky against the user's Budew in battle. |
+| 25 | Eevee | Caught on Route 2 | Fourth owned Eevee; reportedly took around 20 Poké Balls to catch at red health. User spent approximately 4,000 additional currency on Poké Balls. |
+| 26 | Oddish | Caught on Route 2 | Other details not yet supplied. |
+| 27 | Ralts | Caught on Route 2; **sold** | Female. Sold for a few hundred currency after the user discovered Pokémon can be sold instead of released. |
+| 28 | Ralts | Caught on Route 2 | Male; retained. Potential evolution project. |
+| 29 | Ralts | Caught on Route 2 | Male; retained. Gives the user two male Ralts for separate evolution goals, including Gallade. |
 
 Levels, genders, natures, moves, and other shiny statuses are **unknown unless recorded later**. Abilities are recorded only where supplied. The level 5 detail belongs to the Shiny Caterpie, not Gastly. The Shiny Caterpie's nature is confirmed as Hardy.
 
@@ -58,10 +66,38 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 18. **Starly** — newly caught; **Serious nature**, **Technician**; IV ranks are **D in all stats except Dexterity, which is A**. This is a second Starly, separate from capture #2.
 20. **Zubat** — caught in the cave.
 21. **Geodude** — caught in the cave.
+22. **Bellsprout** — caught on Route 2.
+23. **Seedot** — caught on Route 2; put up an impressive fight in a horde battle.
+24. **Shroomish** — caught on Route 2; proved extremely tanky against the user's Budew.
+25. **Eevee** — caught on Route 2; fourth owned Eevee. Took around 20 Poké Balls to catch despite being at red health; the user spent approximately 4,000 additional currency on Poké Balls.
+26. **Oddish** — caught on Route 2.
+27. **Ralts** — female; caught on Route 2, then sold for a few hundred currency after the user discovered Pokémon can be sold rather than only released.
+28. **Ralts** — male; caught on Route 2 and retained.
+29. **Ralts** — male; caught on Route 2 and retained. The two male Ralts may allow separate evolution goals, including obtaining Gallade.
 
 ## Other sightings
 
-- No additional uncaught sightings are currently recorded. Three Eevee and two Pichu are now confirmed as owned; their individual levels, stats, natures, and moves have not yet been supplied.
+- No additional uncaught sightings are currently recorded. **Four Eevee**, two Pichu, and **two retained male Ralts** are now confirmed as owned. The third Ralts (female) was sold. Individual levels, stats, abilities, natures, and moves for the new Route 2 captures have not yet been supplied.
+
+## Route 2 captures — Mossgrove Forest
+
+The user began hunting on Route 2 while waiting for night-time encounters. Captures recorded from this session:
+
+- **Bellsprout**
+- **Seedot** — notably put up an impressive fight during a horde battle.
+- **Shroomish** — unusually tanky when fighting the user's Budew.
+- **Eevee** — the **fourth owned Eevee**. It took around **20 Poké Balls** to catch despite being at red health; the user spent approximately **4,000 additional currency** on Poké Balls.
+- **Oddish**
+- **Ralts (female)** — caught, then sold for a few hundred currency.
+- **Ralts (male) ×2** — both retained. The user wants the option to pursue separate evolutions, including Gallade.
+
+The user's stated plan was to keep hunting on Route 2 until night. Whether the night-time hunt has begun or the route is complete has not yet been confirmed.
+
+## Selling Pokémon
+
+- The user discovered that Pokémon can be **sold for currency**, rather than only released.
+- The female Route 2 Ralts was sold for a few hundred currency. This was the first recorded use of the sell feature; exact proceeds were not supplied.
+- Treat sold Pokémon as no longer owned, but preserve them in the historical roster/capture log.
 
 ## Cave discoveries
 
