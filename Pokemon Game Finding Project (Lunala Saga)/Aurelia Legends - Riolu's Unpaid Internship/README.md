@@ -5,7 +5,7 @@
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
 **Status:** **Route 1 complete; Route 2 (Mossgrove Forest) in progress.** In-game weather is now reported as **sunny**, allowing the user to resume hunting the six sunshine-dependent Route 2 encounters.  
-**Recorded history:** 35 captured/owned-history individuals across 26 distinct species. **31 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, Cleffa, Larvitar, Turtwig, Bulbasaur, and Chikorita. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
+**Recorded history:** 36 captured/owned-history individuals across 27 distinct species. **32 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, Cleffa, Larvitar, Turtwig, Bulbasaur, Chikorita, and Treecko. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
 
 ## Current roster
 
@@ -19,7 +19,7 @@
 | 6 | Caterpie | Caught; **traded away** | Ordinary (non-shiny) Caterpie; previously level 5 with Speed 93. Traded for a Pichu to complete a quest. |
 | 7 | Shinx | Caught |  |
 | 8 | Mareep | Caught |  |
-| 9 | Budew | Caught; joined active party | **Sassy; Overgrow.** Current reported moveset: **Poison Sting + Razor Leaf + Sleep Powder**; Poison Sting and Razor Leaf provide ranged physical damage and knockback, while Sleep Powder adds status control. Budew replaced False Swipe with Sleep Powder. One of the user's three current friendship-evolution candidates. |
+| 9 | Budew | Caught; joined active party | **Sassy; Overgrow.** Current reported moveset: **Acid + Razor Leaf + Sleep Powder**; Acid replaced Poison Sting, while Sleep Powder had previously replaced False Swipe. Razor Leaf and the formerly equipped Poison Sting were reported to provide ranged physical damage and knockback; Acid's range and knockback behavior have not yet been tested. One of the user's three current friendship-evolution candidates. |
 | 10 | Electrike | Caught |  |
 | 11 | Caterpie | Caught | **Shiny; level 8; Hardy nature.** Its level-8 stats are recorded below. On reaching level 6, its only observed stat gain was **+1 HP**; Speed stayed 93. |
 | 12 | Pichu | Caught | First owned Pichu; originally found once before being caught. |
@@ -46,6 +46,7 @@
 | 33 | Turtwig | Caught on sunny Route 2 | Easily defeated during the sunny-weather hunt. |
 | 34 | Bulbasaur | Caught on sunny Route 2 | Difficult catch; the user described the horde as scary. |
 | 35 | Chikorita | Caught on sunny Route 2 | Easily defeated during the sunny-weather hunt. |
+| 36 | Treecko | Caught on sunny Route 2 | Finally secured after an earlier attempt ran out of Poké Balls. |
 
 Levels, genders, natures, moves, and other shiny statuses are **unknown unless recorded later**. Abilities are recorded only where supplied. The level 5 detail belongs to the Shiny Caterpie, not Gastly. The Shiny Caterpie's nature is confirmed as Hardy.
 
@@ -86,6 +87,7 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 33. **Turtwig** — caught on Route 2 during sunny weather; the encounter was an easy win.
 34. **Bulbasaur** — caught on Route 2 during sunny weather; the horde encounter was dangerous and the catch was close.
 35. **Chikorita** — caught on Route 2 during sunny weather; the encounter was an easy win.
+36. **Treecko** — caught on sunny Route 2 after an earlier attempt ended when the user ran out of Poké Balls.
 
 ## Other sightings
 
@@ -93,7 +95,7 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 - **Additional wild Eevee in Sunlit Grotto:** encountered at low HP, but an accidental critical hit defeated it before capture. This was not caught; the user now owns five Eevee.
 - **Larvitar in Sunlit Grotto:** the first encounter ended when Budew's **Vine Whip** knocked it out in one hit. The user later encountered Larvitar again and caught it by repeatedly throwing Poké Balls until successful; it is now owned.
 - **Five owned Eevee**, one Pichu, **two retained male Ralts**, Cleffa, and Larvitar are confirmed as owned. The second Pichu (received in trade) and the female Ralts were sold.
-- **Treecko (sunny Route 2):** encountered during the sunshine hunt, but the user ran out of Poké Balls before it could be caught. It is not counted as owned; another attempt may be needed.
+- **Treecko (sunny Route 2):** encountered during the sunshine hunt and initially escaped capture when the user ran out of Poké Balls. The user has since caught Treecko; it is now owned.
 - Individual levels, stats, abilities, natures, and moves for the new Route 2 and cave captures have not yet been supplied.
 
 ## Route 2 captures — Mossgrove Forest
@@ -110,10 +112,11 @@ The user began hunting on Route 2 while waiting for night-time encounters. Captu
 - **Turtwig** — caught during the sunny-weather hunt.
 - **Bulbasaur** — caught during a scary horde encounter; the catch was close.
 - **Chikorita** — caught during the sunny-weather hunt.
+- **Treecko** — caught during the sunny-weather hunt after an earlier failed attempt when the user ran out of Poké Balls.
 
 - The six sunshine-dependent Route 2 encounters became available when the in-game weather turned **sunny**.
-- The user has now caught **Turtwig, Bulbasaur, and Chikorita** during the sunshine window. Turtwig and Chikorita were easy captures; Bulbasaur was barely caught during a frightening horde encounter.
-- **Three sunshine-dependent Route 2 encounters remain**. Treecko has been encountered but not caught because the user ran out of Poké Balls; it remains an outstanding capture target. Route 2 is still incomplete.
+- The user has now caught **Turtwig, Bulbasaur, Chikorita, and Treecko** during the sunshine window. Turtwig and Chikorita were easy captures; Bulbasaur was barely caught during a frightening horde encounter. Treecko was finally caught after an earlier attempt ran out of Poké Balls.
+- **Two sunshine-dependent Route 2 encounters remain**. Route 2 is still incomplete.
 
 ## Selling Pokémon
 
@@ -167,7 +170,7 @@ Current full six-member lineup as reported during team-building. **Partner Poké
 
 1. **Riolu** — starter; Keen Eye. Friendship-evolution candidate.
 2. **Eevee** — Rash nature; Technician; current moves: **Tackle, Headbutt, and False Swipe** (Quick Attack replaced by Headbutt). Joined the active party; the user plans to let it evolve into whichever evolution it reaches first, without selecting a target.
-3. **Budew** — Sassy nature; Overgrow; current reported moveset: **Poison Sting + Razor Leaf + Sleep Powder** (ranged-physical attacks plus sleep-based crowd control; False Swipe was replaced). Joined the active party and is the user's **active partner** to gain additional friendship; one of the user's friendship-evolution candidates.
+3. **Budew** — Sassy nature; Overgrow; current reported moveset: **Acid + Razor Leaf + Sleep Powder** (ranged attack plus sleep-based crowd control; Acid replaced Poison Sting, and False Swipe was previously replaced by Sleep Powder). Joined the active party and is the user's **active partner** to gain additional friendship; one of the user's friendship-evolution candidates.
 4. **Starly** — replacement individual; Serious nature; Technician; D IVs in every stat except A Dexterity. The original Keen Eye Starly was released.
 5. **Pichu** — **temporary fifth member**; Static.
 6. **Ralts** — male; **Bashful; Trace**; equipped as the sixth party member. One of two retained male Ralts, leaving open the possibility of separate evolution goals including Gallade.
@@ -184,11 +187,11 @@ Current full six-member lineup as reported during team-building. **Partner Poké
 - **False Swipe is learned at level 12:** The user reports that Pokémon broadly learn False Swipe at **level 12**. This appears to be a shared level-up milestone rather than a rare or species-specific move unlock. The exact scope (whether literally every species learns it) has not been independently tested across the full roster.
 
 - **False Swipe:** The user reports that it deals acceptable damage, but has **very short range** and **is not a lunge attack**. It therefore does not function as a ranged weakening move or as a gap-closer; the user must get close enough to connect. Consider its practical risk and positioning requirements when assigning it as a capture move.
-- **Budew's ranged knockback:** The user reports that both **Poison Sting** and **Razor Leaf** generate enough knockback that Pokémon without a ranged move may be unable to reach Budew. Some melee-only opponents can be knocked back repeatedly and defeated before they ever get into attack range. This makes Budew's Poison Sting/Razor Leaf combination effective for keeping melee threats away, not merely for dealing ranged damage.
+- **Budew's previously observed ranged knockback:** Before learning Acid, the user reported that **Poison Sting** and **Razor Leaf** generated enough knockback that Pokémon without a ranged move could be unable to reach Budew. Some melee-only opponents could be knocked back repeatedly and defeated before they ever got into attack range. Poison Sting has since been replaced by **Acid**; whether Acid provides similar range or knockback has not yet been established.
 
 ## Capture preparation
 
-- **Budew** previously learned **False Swipe**, but has since replaced it with **Sleep Powder**. The active Rash Technician Eevee still has False Swipe. Budew's current role is therefore focused on ranged knockback and sleep-based status control rather than capture support.
+- **Budew** previously learned **False Swipe**, then replaced it with **Sleep Powder**; it has now also replaced **Poison Sting with Acid**. The active Rash Technician Eevee still has False Swipe. Budew's current role is focused on ranged damage and sleep-based status control rather than capture support; Acid's exact range and knockback are not yet known.
 
 ## Early team performance notes
 
