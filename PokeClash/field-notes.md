@@ -37,6 +37,30 @@ Player-tested on December 21, 2026:
 - Water starters span Monster, Field, Water 1 and Flying egg groups, so a single ordinary male may not cover the whole set; Ditto is the proposed universal partner for this pasture.
 - Correction: **there is no `/daycare` command**; do not use or recommend it.
 
+## Pseudo-legendary breeding plan
+
+Standard main-series egg-group references give the ten pseudo-legendary lines these groups:
+
+| Line | Egg groups |
+|---|---|
+| Dratini | Dragon / Water 1 |
+| Larvitar | Monster |
+| Bagon | Dragon |
+| Beldum | Mineral; genderless |
+| Gible | Monster / Dragon |
+| Deino | Dragon |
+| Goomy | Dragon |
+| Jangmo-o | Dragon |
+| Dreepy | Dragon / Amorphous |
+| Frigibax | Dragon / Mineral |
+
+Proposed single-pasture setup to test:
+
+- Use **one male Gible** as the shared breeder. Its Monster / Dragon pairing covers all nine gendered pseudo-legendary lines: the eight Dragon-group lines plus Larvitar through Monster.
+- **Beldum is the exception:** it is genderless and in the Mineral Egg Group, so it needs Ditto under standard breeding rules.
+- If one male Gible can service multiple females simultaneously in PokeClash, the pasture can hold the nine female pseudo-legendary targets, one male Gible, Beldum, and one Ditto: **12 Pokémon total**.
+- This is a standard egg-group compatibility plan, not yet confirmed PokeClash-specific behaviour. Verify whether a single male can service multiple females in a pasture and whether Beldum + Ditto produces Beldum eggs.
+
 ## Restricted spawns
 
 PokeClash has two separate restricted-spawn cooldown rules, as reported during play:
