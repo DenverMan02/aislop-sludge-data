@@ -4,8 +4,8 @@
 
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
-**Status:** **Route 1 complete; Route 2 (Mossgrove Forest) in progress.** All **six sunshine-dependent Route 2 encounters** have now been caught; the rest of Route 2's completion status has not been confirmed.  
-**Recorded history:** 38 captured/owned-history individuals across 29 distinct species. **34 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, Cleffa, Larvitar, Turtwig, Bulbasaur, Chikorita, Treecko, Chespin, and Snivy. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
+**Status:** **Route 1 complete; Route 2's six sunshine-dependent encounters and hidden items are complete** (other Route 2 content is unconfirmed); **Route 3 (Coral Beach) in progress.**  
+**Recorded history:** 42 captured/owned-history individuals across 33 distinct species. **38 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, Cleffa, Larvitar, Turtwig, Bulbasaur, Chikorita, Treecko, Chespin, Snivy, Tentacool, Sandshrew, Psyduck, and Krabby. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
 
 ## Current roster
 
@@ -49,6 +49,10 @@
 | 36 | Treecko | Caught on sunny Route 2 | Finally secured after an earlier attempt ran out of Poké Balls. |
 | 37 | Chespin | Caught on sunny Route 2 | Captured during the sunshine-dependent encounter hunt. |
 | 38 | Snivy | Caught on sunny Route 2 | Final sunshine-dependent Route 2 encounter; completes the six-Pokémon sunny-weather set. |
+| 39 | Tentacool | Caught on Route 3: Coral Beach | New Coral Beach capture. |
+| 40 | Sandshrew | Caught on Route 3: Coral Beach | New Coral Beach capture. |
+| 41 | Psyduck | Caught on Route 3: Coral Beach | New Coral Beach capture. |
+| 42 | Krabby | Caught on Route 3: Coral Beach | New Coral Beach capture. |
 
 Levels, genders, natures, moves, and other shiny statuses are **unknown unless recorded later**. Abilities are recorded only where supplied. The level 5 detail belongs to the Shiny Caterpie, not Gastly. The Shiny Caterpie's nature is confirmed as Hardy.
 
@@ -92,6 +96,10 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 36. **Treecko** — caught on sunny Route 2 after an earlier attempt ended when the user ran out of Poké Balls.
 37. **Chespin** — caught on sunny Route 2.
 38. **Snivy** — caught on sunny Route 2; completes the six sunshine-dependent encounters.
+39. **Tentacool** — caught on Route 3, Coral Beach.
+40. **Sandshrew** — caught on Route 3, Coral Beach.
+41. **Psyduck** — caught on Route 3, Coral Beach.
+42. **Krabby** — caught on Route 3, Coral Beach.
 
 ## Other sightings
 
@@ -123,6 +131,17 @@ The user began hunting on Route 2 while waiting for night-time encounters. Captu
 - The six sunshine-dependent Route 2 encounters became available when the in-game weather turned **sunny**.
 - The user has now caught all six sunshine-dependent Route 2 encounters: **Turtwig, Bulbasaur, Chikorita, Treecko, Chespin, and Snivy**. Turtwig and Chikorita were easy captures; Bulbasaur was barely caught during a frightening horde encounter. Treecko was finally caught after an earlier attempt ran out of Poké Balls.
 - The sunshine-dependent encounter set is **complete**. Route 2 itself may still have other unfinished content.
+
+## Route 3 captures — Coral Beach
+
+New captures reported from Coral Beach:
+
+- **Tentacool**
+- **Sandshrew**
+- **Psyduck**
+- **Krabby**
+
+Individual levels, genders, natures, abilities, IVs, and moves have not yet been supplied.
 
 ## Selling Pokémon
 
@@ -197,6 +216,7 @@ Current full six-member lineup as reported during team-building. **Partner Poké
 ## Move behavior notes
 
 - **False Swipe is learned at level 12:** The user reports that Pokémon broadly learn False Swipe at **level 12**. This appears to be a shared level-up milestone rather than a rare or species-specific move unlock. The exact scope (whether literally every species learns it) has not been independently tested across the full roster.
+- **Double Team at level 16 (tentative):** The user is checking whether Double Team is another shared level-up milestone. Treat level 16 as a hypothesis, not a confirmed universal learn level, until more Pokémon have been checked.
 
 - **False Swipe:** The user reports that it deals acceptable damage, but has **very short range** and **is not a lunge attack**. It therefore does not function as a ranged weakening move or as a gap-closer; the user must get close enough to connect. Consider its practical risk and positioning requirements when assigning it as a capture move.
 - **Budew's previously observed ranged knockback:** Before learning Acid, the user reported that **Poison Sting** and **Razor Leaf** generated enough knockback that Pokémon without a ranged move could be unable to reach Budew. Some melee-only opponents could be knocked back repeatedly and defeated before they ever got into attack range. Poison Sting has since been replaced by **Acid**; whether Acid provides similar range or knockback has not yet been established.
