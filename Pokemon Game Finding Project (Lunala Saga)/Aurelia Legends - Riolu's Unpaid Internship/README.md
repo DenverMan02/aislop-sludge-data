@@ -4,8 +4,8 @@
 
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
-**Status:** **Route 1 complete; Route 2's six sunshine-dependent encounters and hidden items are complete** (other Route 2 content is unconfirmed); **Route 3 (Coral Beach) in progress.** The Route 3 night encounters are complete. The weather-dependent hunt is underway; **Piplup and Froakie** have been caught, while the other rain/thunderstorm encounters and thunderstorm-only Lapras remain pending.  
-**Recorded history:** 46 captured/owned-history individuals across 36 distinct species. **42 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, Cleffa, Larvitar, Turtwig, Bulbasaur, Chikorita, Treecko, Chespin, Snivy, Tentacool, Sandshrew, Psyduck, two Krabby (one held for a future trade), Staryu, Piplup, and Froakie. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
+**Status:** **Route 1 complete; Route 2's six sunshine-dependent encounters and hidden items are complete** (other Route 2 content is unconfirmed); **Route 3 (Coral Beach) in progress.** The Route 3 night encounters are complete. The weather-dependent hunt is underway; **Piplup, Froakie, Squirtle, and Mudkip** have been caught from the starter pool. **Corsola** has also been caught on Coral Beach. Other listed starter encounters and thunderstorm-only Lapras remain pending.  
+**Recorded history:** 49 captured/owned-history individuals across 39 distinct species. **45 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, Cleffa, Larvitar, Turtwig, Bulbasaur, Chikorita, Treecko, Chespin, Snivy, Tentacool, Sandshrew, Psyduck, two Krabby (one held for a future trade), Staryu, Piplup, Froakie, Corsola, Squirtle, and Mudkip. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
 
 ## Current roster
 
@@ -57,6 +57,9 @@
 | 44 | Staryu | Caught on Route 3: Coral Beach | New Coral Beach capture; completes the Route 3 night-encounter hunt. |
 | 45 | Piplup | Caught on Route 3: Coral Beach | First reported catch from the weather-dependent Water-starter encounter pool. |
 | 46 | Froakie | Caught on Route 3: Coral Beach | Another catch from the weather-dependent Water-starter encounter pool. |
+| 47 | Corsola | Caught on Route 3: Coral Beach | New Coral Beach capture; weather dependency not specified. |
+| 48 | Squirtle | Caught on Route 3: Coral Beach | Weather-dependent Water-starter encounter; capture confirmed after initial mention. |
+| 49 | Mudkip | Caught on Route 3: Coral Beach | Weather-dependent Water-starter encounter. |
 
 Levels, genders, natures, moves, and other shiny statuses are **unknown unless recorded later**. Abilities are recorded only where supplied. The level 5 detail belongs to the Shiny Caterpie, not Gastly. The Shiny Caterpie's nature is confirmed as Hardy.
 
@@ -108,6 +111,9 @@ Levels, genders, natures, moves, and other shiny statuses are **unknown unless r
 44. **Staryu** — caught on Route 3, Coral Beach; the user reports no further night encounters remain there.
 45. **Piplup** — caught on Route 3, Coral Beach; first reported catch from the weather-dependent Water-starter encounter pool.
 46. **Froakie** — caught on Route 3, Coral Beach; another weather-dependent Water-starter encounter.
+47. **Corsola** — caught on Route 3, Coral Beach; weather dependency not specified.
+48. **Squirtle** — caught on Route 3, Coral Beach; weather-dependent Water-starter encounter.
+49. **Mudkip** — caught on Route 3, Coral Beach; weather-dependent Water-starter encounter.
 
 ## Other sightings
 
@@ -151,6 +157,9 @@ New captures reported from Coral Beach:
 - **Staryu**
 - **Piplup** — first catch from the weather-dependent Water-starter encounter pool.
 - **Froakie** — another weather-dependent Water-starter encounter caught.
+- **Corsola** — caught on Coral Beach; whether it depends on weather has not been specified.
+- **Squirtle** — caught from the weather-dependent Water-starter encounter pool.
+- **Mudkip** — caught from the weather-dependent Water-starter encounter pool.
 
 Individual levels, genders, natures, abilities, IVs, and moves have not yet been supplied.
 
@@ -162,7 +171,7 @@ Individual levels, genders, natures, abilities, IVs, and moves have not yet been
 
 - The encounter menu revealed that Coral Beach's weather-dependent pool includes the **Water-type starter Pokémon from Generations I–VI, except Oshawott**.
 - These starter encounters can appear during **rain or thunderstorms**.
-- **Piplup and Froakie have now been caught**, confirming the weather-dependent starter hunt is underway. Other listed starter encounters and thunderstorm-only Lapras remain pending.
+- **Piplup, Froakie, Squirtle, and Mudkip have now been caught** from the weather-dependent starter pool. **Corsola** has also been caught on Coral Beach, though its weather requirement has not been established. Other listed starter encounters and thunderstorm-only Lapras remain pending.
 - **Lapras** is also in the pool, but appears **only during thunderstorms**.
 - The earlier guess that one silhouette might be Popplio or Seel was made before checking the encounter menu; the menu has now revealed the pool more clearly.
 
