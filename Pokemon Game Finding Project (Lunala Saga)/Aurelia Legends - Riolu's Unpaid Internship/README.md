@@ -167,6 +167,10 @@ This is the user's reported in-game layout; directions are relative to the displ
 
 - **Route 1: Complete.** The two remaining night encounters, identified by silhouette guesses as Gastly and Meowth, have both been caught.
 
+## Gym 1 intel
+
+- **Gym 1's types are Bug and Grass.** The gym's exact Pokémon roster, levels, and battle format have not yet been reported.
+
 ## Next phase: team-building
 
 With Route 1 complete, the user is ready to begin team-building. No final team, roles, movesets, or exclusions have been decided yet.
