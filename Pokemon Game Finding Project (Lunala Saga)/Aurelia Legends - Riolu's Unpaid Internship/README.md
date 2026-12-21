@@ -4,7 +4,7 @@
 
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
-**Status:** **Route 1 complete; Route 2 (Mossgrove Forest) in progress.** The user is hunting Route 2 encounters while waiting for night-time spawns.  
+**Status:** **Route 1 complete; Route 2 (Mossgrove Forest) in progress.** In-game weather is now reported as **sunny**, allowing the user to resume hunting the six sunshine-dependent Route 2 encounters.  
 **Recorded history:** 32 captured/owned-history individuals across 23 distinct species. **28 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, Cleffa, and Larvitar. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
 
 ## Current roster
@@ -102,9 +102,8 @@ The user began hunting on Route 2 while waiting for night-time encounters. Captu
 - **Ralts (male) ×2** — both retained. The user wants the option to pursue separate evolutions, including Gallade.
 
 - **Six Route 2 encounters remain** for the user to obtain; these require **sunshine**.
-- The weather during the user's hunt was specifically **fog**, preventing those sunshine-dependent encounters.
-- The user is therefore pausing the Route 2 hunt and switching to the **night-time encounter in Sunlit Grotto**.
-- Route 2 is still incomplete.
+- The weather was previously **fog**, preventing those sunshine-dependent encounters. The user has now reported that the in-game weather has turned **sunny**, reopening the opportunity to hunt all six.
+- Route 2 is still incomplete; the six sunshine-dependent encounters have not yet been recorded as caught.
 
 ## Selling Pokémon
 
