@@ -37,7 +37,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Sandshrew | Newly caught; level not recorded |
 | Ekans | Newly caught; level not recorded |
 | Bellsprout | Newly caught; level not recorded; eventual evolution: Victreebel |
-| Growlithe | Newly caught; level not recorded; eventual evolution: Arcanine |
+| Growlithe | **Level 22**; eventual evolution: Arcanine |
 | Vulpix | Newly caught; level not recorded; eventual evolution: Ninetales |
 | Meowth | Newly caught; level not recorded; eventual evolution: Persian |
 | Magikarp | Purchased; level not recorded; planned evolution target: Gyarados |
