@@ -4,8 +4,8 @@
 
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
-**Status:** Active trial; two night encounters remain before the user begins team-building. Their silhouettes look like Gastly and Meowth, but both identifications are still tentative.  
-**Recorded captures:** 12 individual Pokémon entries (11 distinct names as currently recorded; one name needs clarification).
+**Status:** **Route 1 complete.** The suspected night encounters, Gastly and Meowth, were both caught. Next phase: team-building.  
+**Recorded captures:** 14 individual Pokémon entries (13 distinct names as currently recorded; one name needs clarification).
 
 ## Current roster
 
@@ -23,8 +23,10 @@
 | 10 | Electrike | Caught |  |
 | 11 | Caterpie | Caught | **Shiny**; separate individual from the regular Caterpie entry. |
 | 12 | Pichu | Caught | Previously found once without being caught; now successfully obtained. |
+| 13 | Gastly | Caught | The user's level 5 Shiny Caterpie used Bug Bite in the encounter. |
+| 14 | Meowth | Caught | Confirms the second suspected night encounter. |
 
-Levels, genders, natures, abilities, moves, and other shiny statuses are **unknown unless recorded later**. Do not infer them from other games or playthroughs.
+Levels, genders, natures, abilities, moves, and other shiny statuses are **unknown unless recorded later**. Do not infer them from other games or playthroughs. The level 5 detail belongs to the Shiny Caterpie, not Gastly.
 
 ## Capture log
 
@@ -40,15 +42,20 @@ Levels, genders, natures, abilities, moves, and other shiny statuses are **unkno
 10. **Electrike** — caught.
 11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker.
 12. **Pichu** — caught; previously only a one-time sighting.
+13. **Gastly** — caught; the user's level 5 Shiny Caterpie used Bug Bite in the encounter.
+14. **Meowth** — caught; the second suspected night encounter.
 
-## Uncaught sightings and current hunts
+## Other sightings
 
-- **Eevee:** Sighted twice; whether either sighting resulted in a capture has not been confirmed.
-- **Night encounters:** Two remain in the current hunt. Based on their silhouettes, the user's guesses are **Gastly** and **Meowth**; neither identification is confirmed yet.
+- **Eevee:** Sighted three times in total. Whether any of the sightings resulted in a capture has not been confirmed.
+
+## Route progress
+
+- **Route 1: Complete.** The two remaining night encounters, identified by silhouette guesses as Gastly and Meowth, have both been caught.
 
 ## Next phase: team-building
 
-The user plans to begin team-building after obtaining the two remaining night encounters. No final team, roles, movesets, or exclusions have been decided yet.
+With Route 1 complete, the user is ready to begin team-building. No final team, roles, movesets, or exclusions have been decided yet.
 
 ## Rewards and cosmetics
 
@@ -65,7 +72,6 @@ The user plans to begin team-building after obtaining the two remaining night en
 - The user's reported **Very Rare** encounter rate is **1.4%**.
 - The user reports that **level 80 Arceus** can spawn on **Route 1** at a rate of **1 in 8,012 encounters** (approximately **0.0125%**).
 - The user has already confirmed with the developers that Lunala is planned; this is firsthand confirmation, not merely an inference from a Pokédex listing.
-- The user previously found two Eevees; capture status is still unconfirmed.
 - Track only Aurelia Legends progress here. Pokémon from other games (including shiny Houndoom and shiny Volbeat from Poke2D Arena Z) do not belong in this roster.
 
 ## Update format
