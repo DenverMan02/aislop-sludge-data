@@ -21,7 +21,7 @@
 | 8 | Mareep | Caught |  |
 | 9 | Budew | Caught |  |
 | 10 | Electrike | Caught |  |
-| 11 | Caterpie | Caught | **Shiny**; separate individual from the regular Caterpie entry. |
+| 11 | Caterpie | Caught | **Shiny**; Shiny Pokémon receive SSS IVs according to the user's reported game mechanics. |
 | 12 | Pichu | Caught | Previously found once without being caught; now successfully obtained. |
 | 13 | Gastly | Caught | The user's level 5 Shiny Caterpie used Bug Bite in the encounter. |
 | 14 | Meowth | Caught | Confirms the second suspected night encounter. |
@@ -40,7 +40,7 @@ Levels, genders, natures, abilities, moves, and other shiny statuses are **unkno
 8. **Mareep** — caught.
 9. **Budew** — caught.
 10. **Electrike** — caught.
-11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker.
+11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker. Shiny Pokémon receive SSS IVs under the user's reported mechanics.
 12. **Pichu** — caught; previously only a one-time sighting.
 13. **Gastly** — caught; the user's level 5 Shiny Caterpie used Bug Bite in the encounter.
 14. **Meowth** — caught; the second suspected night encounter.
@@ -60,6 +60,18 @@ With Route 1 complete, the user is ready to begin team-building. No final team, 
 ## Rewards and cosmetics
 
 - **Ghost Trail:** Obtained by spending the free mailbox donation coin. Its in-game effect or cosmetic behavior has not yet been documented.
+
+## Reported IV mechanics
+
+The user reports that **Shiny and Shadow Pokémon receive SSS IVs**. IV ranks increase the associated stat by the following percentages:
+
+| IV rank | Stat increase |
+|---|---:|
+| D | +6.8% |
+| S | +30% |
+| SSS | +33.9% |
+
+These are player-reported Aurelia Legends mechanics. The full rank scale and whether bonuses stack with other modifiers have not been established. Under this rule, the Shiny Caterpie is expected to have SSS IVs.
 
 ## Long-term objectives
 
