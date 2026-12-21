@@ -19,7 +19,7 @@
 | 6 | Caterpie | Caught; **traded away** | Ordinary (non-shiny) Caterpie; previously level 5 with Speed 93. Traded for a Pichu to complete a quest. |
 | 7 | Shinx | Caught |  |
 | 8 | Mareep | Caught |  |
-| 9 | Budew | Caught; joined active party | **Sassy; Overgrow.** Current reported moveset: **Acid + Razor Leaf + Sleep Powder**; Acid replaced Poison Sting, while Sleep Powder had previously replaced False Swipe. Razor Leaf and the formerly equipped Poison Sting were reported to provide ranged physical damage and knockback; Acid's range and knockback behavior have not yet been tested. One of the user's three current friendship-evolution candidates. |
+| 9 | Budew | Caught; joined active party | **Sassy; Overgrow.** Current reported moveset: **Acid + Razor Leaf + Sleep Powder**; Acid replaced Poison Sting, while Sleep Powder had previously replaced False Swipe. The user reports Budew is getting close to evolving into **Roselia**; it has not evolved yet. Razor Leaf and the formerly equipped Poison Sting were reported to provide ranged physical damage and knockback; Acid's range and knockback behavior have not yet been tested. One of the user's three current friendship-evolution candidates. |
 | 10 | Electrike | Caught |  |
 | 11 | Caterpie | Caught | **Shiny; level 8; Hardy nature.** Its level-8 stats are recorded below. On reaching level 6, its only observed stat gain was **+1 HP**; Speed stayed 93. |
 | 12 | Pichu | Caught | First owned Pichu; originally found once before being caught. |
