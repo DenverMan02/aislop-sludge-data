@@ -4,7 +4,7 @@
 
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
-**Status:** **Route 1 complete; Route 2's six sunshine-dependent encounters and hidden items are complete** (other Route 2 content is unconfirmed); **Route 3 (Coral Beach) in progress.** The Route 3 night encounters are complete. In-game **rain has arrived**, opening the rain-eligible Water-starter encounters; Lapras remains exclusive to thunderstorms.  
+**Status:** **Route 1 complete; Route 2's six sunshine-dependent encounters and hidden items are complete** (other Route 2 content is unconfirmed); **Route 3 (Coral Beach) in progress.** The Route 3 night encounters are complete. Weather-dependent encounters remain pending: although rain was reported, it was **not raining at Coral Beach** when the user checked.  
 **Recorded history:** 44 captured/owned-history individuals across 34 distinct species. **40 are currently owned**; the original Keen Eye Starly has been released, the ordinary Caterpie was traded away, and the female Ralts plus the quest-trade Pichu were sold. The current collection includes **five Eevee**, one Pichu, two male Ralts, Cleffa, Larvitar, Turtwig, Bulbasaur, Chikorita, Treecko, Chespin, Snivy, Tentacool, Sandshrew, Psyduck, two Krabby (one held for a future trade), and Staryu. The two recorded Pokémon sales total **440 currency**. An additional wild Riolu fled and a wild Eevee was accidentally defeated before capture; neither is counted as an owned Pokémon.
 
 ## Current roster
@@ -156,7 +156,7 @@ Individual levels, genders, natures, abilities, IVs, and moves have not yet been
 
 - The encounter menu revealed that Coral Beach's weather-dependent pool includes the **Water-type starter Pokémon from Generations I–VI, except Oshawott**.
 - These starter encounters can appear during **rain or thunderstorms**.
-- **Rain is currently active in-game**, so the rain-eligible starter encounters can now be hunted.
+- A rain indication appeared, but **Coral Beach itself was not raining** when the user checked. The rain-eligible starter hunt remains blocked until rain reaches Coral Beach.
 - **Lapras** is also in the pool, but appears **only during thunderstorms**.
 - The earlier guess that one silhouette might be Popplio or Seel was made before checking the encounter menu; the menu has now revealed the pool more clearly. No captures from this weather-dependent group have been reported yet.
 
