@@ -374,7 +374,8 @@ The Pokédex values do not line up with the individual Pokémon's displayed stat
 
 - The game currently lists **181 moves**, as observed by the user.
 - The user's reported **Very Rare** encounter rate is **1.4%**.
-- The user previously reported that **level 80 Arceus** could spawn on **Route 1** at a rate of **1 in 8,012 encounters** (approximately **0.0125%**). **Arceus is no longer appearing on Route 1**; the user suspects the spawn was tied to a limited-time event, but this has not been confirmed.
+- The user has noticed a possible pattern that **each route may have a Legendary Pokémon encounter**. This is a working observation, not yet confirmed for every route.
+- **Arceus remains available on Route 1.** The earlier impression that it had stopped appearing was caused by the user checking the wrong menu, not by the spawn being removed. The user previously reported the encounter as **level 80 Arceus**, with a rate of **1 in 8,012 encounters** (approximately **0.0125%**); those spawn details remain player-reported.
 - The user has already confirmed with the developers that Lunala is planned; this is firsthand confirmation, not merely an inference from a Pokédex listing.
 - Track only Aurelia Legends progress here. Pokémon from other games (including shiny Houndoom and shiny Volbeat from Poke2D Arena Z) do not belong in this roster.
 
