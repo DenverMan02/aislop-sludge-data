@@ -4,8 +4,8 @@
 
 **Game:** [Aurelia Legends](https://aurelialegends.xyz/)  
 **Started tracking:** 2026-12-20  
-**Status:** Active trial; user is considering stopping because ultra-rare encounters have become frustrating.  
-**Recorded captures:** 11 individual Pokémon entries (10 distinct names as currently recorded; one name needs clarification).
+**Status:** Active trial; only two night encounters remain in the current hunt (species not yet recorded).  
+**Recorded captures:** 12 individual Pokémon entries (11 distinct names as currently recorded; one name needs clarification).
 
 ## Current roster
 
@@ -22,6 +22,7 @@
 | 9 | Budew | Caught |  |
 | 10 | Electrike | Caught |  |
 | 11 | Caterpie | Caught | **Shiny**; separate individual from the regular Caterpie entry. |
+| 12 | Pichu | Caught | Previously found once without being caught; now successfully obtained. |
 
 Levels, genders, natures, abilities, moves, and other shiny statuses are **unknown unless recorded later**. Do not infer them from other games or playthroughs.
 
@@ -38,12 +39,12 @@ Levels, genders, natures, abilities, moves, and other shiny statuses are **unkno
 9. **Budew** — caught.
 10. **Electrike** — caught.
 11. **Shiny Caterpie** — caught; first recorded shiny in this Aurelia Legends tracker.
+12. **Pichu** — caught; previously only a one-time sighting.
 
 ## Uncaught sightings and current hunts
 
-- **Pichu:** Found once, but not caught. The user has been unable to find it again.
-- **Eevee:** Not yet found.
-- The user is frustrated that a shiny Caterpie appeared before another ultra-rare-tier Pokémon encounter (Pichu), and is considering stopping the game. This is a player-experience note, not evidence of actual encounter odds.
+- **Eevee:** Sighted twice; whether either sighting resulted in a capture has not been confirmed.
+- **Night encounters:** Two remain in the user's current hunt; species not yet recorded.
 
 ## Long-term objectives
 
@@ -54,6 +55,7 @@ Levels, genders, natures, abilities, moves, and other shiny statuses are **unkno
 
 - The game currently lists **181 moves**, as observed by the user.
 - The user has already confirmed with the developers that Lunala is planned; this is firsthand confirmation, not merely an inference from a Pokédex listing.
+- The user previously found two Eevees; capture status is still unconfirmed.
 - Track only Aurelia Legends progress here. Pokémon from other games (including shiny Houndoom and shiny Volbeat from Poke2D Arena Z) do not belong in this roster.
 
 ## Update format
