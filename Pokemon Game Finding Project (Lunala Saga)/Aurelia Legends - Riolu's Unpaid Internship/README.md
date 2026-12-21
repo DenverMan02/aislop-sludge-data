@@ -19,7 +19,7 @@
 | 6 | Caterpie | Caught; **traded away** | Ordinary (non-shiny) Caterpie; previously level 5 with Speed 93. Traded for a Pichu to complete a quest. |
 | 7 | Shinx | Caught |  |
 | 8 | Mareep | Caught |  |
-| 9 | Budew | Caught; joined active party | **Sassy; Overgrow.** Current reported moveset: **Poison Sting + Razor Leaf + False Swipe**; the first two are the user's ranged-physical attacks, while False Swipe adds capture support. One of the user's three current friendship-evolution candidates. |
+| 9 | Budew | Caught; joined active party | **Sassy; Overgrow.** Current reported moveset: **Poison Sting + Razor Leaf + Sleep Powder**; Poison Sting and Razor Leaf provide ranged physical damage and knockback, while Sleep Powder adds status control. Budew replaced False Swipe with Sleep Powder. One of the user's three current friendship-evolution candidates. |
 | 10 | Electrike | Caught |  |
 | 11 | Caterpie | Caught | **Shiny; level 8; Hardy nature.** Its level-8 stats are recorded below. On reaching level 6, its only observed stat gain was **+1 HP**; Speed stayed 93. |
 | 12 | Pichu | Caught | First owned Pichu; originally found once before being caught. |
@@ -167,7 +167,7 @@ Current full six-member lineup as reported during team-building. **Partner Poké
 
 1. **Riolu** — starter; Keen Eye. Friendship-evolution candidate.
 2. **Eevee** — Rash nature; Technician; current moves: **Tackle, Headbutt, and False Swipe** (Quick Attack replaced by Headbutt). Joined the active party; the user plans to let it evolve into whichever evolution it reaches first, without selecting a target.
-3. **Budew** — Sassy nature; Overgrow; current reported moveset: **Poison Sting + Razor Leaf + False Swipe** (ranged-physical attacks plus capture support). Joined the active party and is the user's **active partner** to gain additional friendship; one of the user's friendship-evolution candidates.
+3. **Budew** — Sassy nature; Overgrow; current reported moveset: **Poison Sting + Razor Leaf + Sleep Powder** (ranged-physical attacks plus sleep-based crowd control; False Swipe was replaced). Joined the active party and is the user's **active partner** to gain additional friendship; one of the user's friendship-evolution candidates.
 4. **Starly** — replacement individual; Serious nature; Technician; D IVs in every stat except A Dexterity. The original Keen Eye Starly was released.
 5. **Pichu** — **temporary fifth member**; Static.
 6. **Ralts** — male; **Bashful; Trace**; equipped as the sixth party member. One of two retained male Ralts, leaving open the possibility of separate evolution goals including Gallade.
@@ -188,7 +188,7 @@ Current full six-member lineup as reported during team-building. **Partner Poké
 
 ## Capture preparation
 
-- **Budew** has learned **False Swipe**. This is especially notable because Budew previously knocked out a wild Larvitar with one Vine Whip during the first encounter. False Swipe may help avoid accidentally knocking out valuable wild Pokémon during future capture attempts; its exact Aurelia Legends behavior has not yet been separately verified.
+- **Budew** previously learned **False Swipe**, but has since replaced it with **Sleep Powder**. The active Rash Technician Eevee still has False Swipe. Budew's current role is therefore focused on ranged knockback and sleep-based status control rather than capture support.
 
 ## Early team performance notes
 
