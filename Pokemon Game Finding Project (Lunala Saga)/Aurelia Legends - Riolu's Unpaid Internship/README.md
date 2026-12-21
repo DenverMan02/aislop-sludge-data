@@ -28,7 +28,7 @@
 | 14 | Meowth | Caught | Confirms the second suspected night encounter. Technician. |
 | 15 | Eevee | Owned | Keen Eye. |
 | 16 | Eevee | Owned | Keen Eye. |
-| 17 | Eevee | Owned; joined active party | **Rash; Technician.** Known moves: **Tackle, Quick Attack, False Swipe**. Will evolve into whichever evolution it reaches first; no evolution target chosen. |
+| 17 | Eevee | Owned; joined active party | **Rash; Technician.** Current moves: **Tackle, Headbutt, False Swipe**; Quick Attack has been replaced by Headbutt. Will evolve into whichever evolution it reaches first; no evolution target chosen. |
 | 18 | Starly | Newly caught | **Serious; Technician.** IV ranks: **D in every stat except Dexterity (A)**. Separate individual from the first Starly. |
 | 20 | Zubat | Caught in the cave | New cave encounter. Other details not yet supplied. |
 | 21 | Geodude | Caught in the cave | New cave encounter. Other details not yet supplied. |
@@ -166,7 +166,7 @@ With Route 1 complete, the user is ready to begin team-building. No final team, 
 Current full six-member lineup as reported during team-building. **Partner Pokémon: Budew** (selected to gain additional friendship):
 
 1. **Riolu** — starter; Keen Eye. Friendship-evolution candidate.
-2. **Eevee** — Rash nature; Technician; known moves include **Tackle, Quick Attack, and False Swipe**. Joined the active party; the user plans to let it evolve into whichever evolution it reaches first, without selecting a target.
+2. **Eevee** — Rash nature; Technician; current moves: **Tackle, Headbutt, and False Swipe** (Quick Attack replaced by Headbutt). Joined the active party; the user plans to let it evolve into whichever evolution it reaches first, without selecting a target.
 3. **Budew** — Sassy nature; Overgrow; current reported moveset: **Poison Sting + Razor Leaf + False Swipe** (ranged-physical attacks plus capture support). Joined the active party and is the user's **active partner** to gain additional friendship; one of the user's friendship-evolution candidates.
 4. **Starly** — replacement individual; Serious nature; Technician; D IVs in every stat except A Dexterity. The original Keen Eye Starly was released.
 5. **Pichu** — **temporary fifth member**; Static.
@@ -185,7 +185,7 @@ Current full six-member lineup as reported during team-building. **Partner Poké
 
 ## Early team performance notes
 
-- **Rash Technician Eevee** initially made a very strong impression in battle; its reported attack loop is chaining **Tackle → Quick Attack → repeat**, allowing it to attack almost continuously. Technician boosts moves at or below 60 power by 40%; both moves should benefit if their Aurelia power values meet that threshold. It has now also learned **False Swipe**, giving the active Eevee a capture-support option alongside its attack loop. However, a **level 7 Squirtle** subsequently bullied the Eevee in battle, showing that the strategy is not universally dominant. Exact damage figures, move power values, and the reason for the poor matchup have not yet been recorded.
+- **Rash Technician Eevee** initially made a very strong impression in battle; its earlier reported attack loop chained **Tackle → Quick Attack → repeat**, allowing it to attack almost continuously. The user has now replaced Quick Attack with **Headbutt**; the current set is Tackle, Headbutt, and False Swipe. Technician boosts moves at or below 60 power by 40%; both moves should benefit if their Aurelia power values meet that threshold. It has now also learned **False Swipe**, giving the active Eevee a capture-support option alongside its attack loop. However, a **level 7 Squirtle** subsequently bullied the Eevee in battle, showing that the strategy is not universally dominant. Exact damage figures, move power values, and the reason for the poor matchup have not yet been recorded.
 
 ## Rewards and cosmetics
 
