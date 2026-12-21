@@ -82,6 +82,11 @@ The ordinary Caterpie is level 5 with **Speed 93**. The Shiny Caterpie was also 
 
 These are player-reported Aurelia Legends mechanics. The full rank scale and whether bonuses stack with other modifiers have not been established.
 
+### EVs / effort values
+
+- The user has not found evidence of an **EV system** in Aurelia Legends. Current working assumption: EVs do not exist, or at least there is no visible/known EV-training mechanic.
+- Treat this as an in-game observation rather than a developer-confirmed fact. The known stat customization/progression systems currently include IV ranks and natures; ordinary level-based stat changes may still occur independently.
+
 ## Reported battle, nature, and stat mechanics
 
 ### Nature and combat mechanics
