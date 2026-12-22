@@ -69,9 +69,9 @@ These are online multiplayer games, but their core progression is more automated
 | Sigma Project | https://sigmaproject.online/en | Provisional | Idle MMO systems advertised; launcher endpoint was not independently reachable in prior check. |
 | Poke Idle World | https://poke.idleworld.online/ | Reported playable; population claim unverified | Idle RPG with catching, automated combat, trading and rankings. Self-reported player numbers should not be treated as verified. |
 
-## C. PokéTibia / Open Tibia Pokémon MMORPG servers
+## C. Excluded PokéTibia / Open Tibia servers (archive only)
 
-These are individual servers in the Pokémon-themed Tibia ecosystem. They count as playable MMO candidates, but are a distinct gameplay style. Server names, operators, populations and availability can change quickly.
+These entries are retained for historical catalog completeness, but are excluded from active searching and recommendations. The user strongly dislikes the Tibia visual style. Server names, operators, populations and availability can change quickly.
 
 | Server / game | Website | Snapshot status | Notes |
 |---|---|---|---|
@@ -136,7 +136,7 @@ These appeared in the broader historical sweep, but should not be mixed into the
 - PokeIsrael was previously interesting to the user, but its suitability and legendary acquisition should be evaluated rather than assumed.
 - Keep the Lunala-specific game search in the separate **Pokemon Game Finding Project (Lunala Saga)** folder. This catalog is for the broader MMO hunt; a game appearing here does not mean Lunala is obtainable in it.
 
-## I. Online-focused Pokémon games (not necessarily MMOs)
+## G. Online-focused Pokémon games (not necessarily MMOs)
 
 The search expanded on December 21, 2026: the user is now open to online-focused Pokémon games even when they are not persistent-world MMOs. Prioritize original mechanics and meaningful online play. Do not include ROM/network ports of existing games, PokéTibia aesthetics, Minecraft servers/modpacks, or games already tried/rejected.
 
@@ -168,7 +168,7 @@ The search expanded on December 21, 2026: the user is now open to online-focused
 - **PokéSurvivor** — already familiar / previously tested; do not present as new.
 - **PokéTibia-style servers** — excluded wholesale for visual style, not merely deprioritized.
 
-## G. Next research tasks
+## H. Next research tasks
 
 1. Recheck the browser/client launch and current server status for every provisional entry.
 2. Investigate more PokéTibia directories and individual servers; this ecosystem likely contains many additional projects.
@@ -176,7 +176,7 @@ The search expanded on December 21, 2026: the user is now open to online-focused
 4. For each promising game, verify: playable client, current server activity, wipe policy, F2P progression, PvE depth, Legendary availability, fakemon/forms, and monetization.
 5. Promote an entry to **confirmed playable** only after a successful client/server check or strong current primary-source evidence.
 
-## H. User experience tiers
+## I. User experience tiers
 
 ### Endurance Test tier
 
