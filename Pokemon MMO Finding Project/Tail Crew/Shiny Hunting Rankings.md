@@ -17,6 +17,7 @@
 
 ## Newly acquired lines awaiting odds and ranking
 
+- **Voltorb → Electrode** — caught; exact base shiny odds have not yet been recorded from Tail Crew's Pokédex. Viability and hunt relevance remain pending until its in-game move/ability access and displayed odds are checked.
 - **Clefairy → Clefable** — caught; base shiny odds not yet recorded from Tail Crew's Pokédex.
 - **Sandshrew → Sandslash** — caught; base shiny odds not yet recorded from Tail Crew's Pokédex.
 - **Ekans → Arbok** — caught; base shiny odds not yet recorded from Tail Crew's Pokédex.
