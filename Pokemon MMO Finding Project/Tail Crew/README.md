@@ -76,6 +76,7 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 - **Trainer ambush / respawn:** the player was defeated by an old-man trainer with a level 20 Pokémon and a little-girl trainer with level 24 Pokémon; the defeat sent the player back to **Saffron City**.
 - **TM acquisition:** the player obtained **TM Return**. Its exact source and purchase cost have not yet been recorded.
 - **HM Fly obtained:** Fly unlocks a jetpack-style overworld flight mode. The player can fly across the map while ignoring collision and land on apparently any tile that is not a tree. This is a direct player-observed mechanic, not conventional Pokémon fast travel.
+- **Accidental Fuchsia City visit:** The player accidentally reached Fuchsia City ahead of the expected progression. The exact route, whether this was enabled by jetpack flight, and what progression/content is accessible there have not yet been recorded; treat this as an early-access discovery, not confirmation that Fuchsia's normal route requirements were completed.
 - After Rival 1.5, the trainer-battle camera reportedly failed to return to its normal overworld orientation. This also rotated the effective movement directions and made movement difficult. Whether a reload fully fixes this is not yet confirmed.
 
 ## Player-observed upgrade and utility prices
