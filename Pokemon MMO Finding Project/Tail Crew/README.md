@@ -2,7 +2,7 @@
 
 **Game:** [Tail Crew](https://tailcrew.com/)  
 **Tracking started:** December 15, 2026  
-**Last updated:** December 21, 2026  
+**Last updated:** December 22, 2026  
 **Status:** Actively played; early Kanto progression
 
 This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, progression, mechanics, events, bugs, and open questions. Distinguish **player-observed facts** from **guide-reported information** and **working hypotheses**; the game has inconsistent documentation/UI and several mechanics are still being reverse-engineered.
@@ -454,4 +454,8 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 - **Player-observed:** Voltorb has been caught. Its level, nature, IVs, and exact shiny odds shown by Tail Crew's Pokédex have not yet been recorded.
 - **Evolution:** Voltorb evolves into Electrode at level 30 in the Generation III reference data; confirm Tail Crew's displayed evolution requirement in-game.
 - **Generation III reference stats (HP / Atk / Def / Sp. Atk / Sp. Def / Speed):** Voltorb 40 / 30 / 50 / 55 / 55 / 100 (**330 BST**); Electrode 60 / 50 / 70 / 80 / 80 / 140 (**480 BST**).
-- **Combat implication:** Electric is a special type under Tail Crew's Generation III type-based category system, so Electrode's Electric STAB uses its 80 Special Attack, while its standout 140 Speed gives it a clear fast-attacker / utility profile. Its actual Tail Crew moves, ability options and PvE performance still need checking before assigning a viability grade.
+- **Generation III level-up reference for Electrode:** Charge, Tackle, Screech and SonicBoom at level 1; Screech at 8; SonicBoom at 15; Spark at 21; Self-Destruct at 27; Rollout at 34; Light Screen at 41; Swift at 48; Explosion at 54; Mirror Coat at 59. The listed level-up progression is a reference baseline; Tail Crew's displayed learnset should take precedence if it differs.
+- **Generation III TM reference:** Thunderbolt (TM24, 95 BP / 100% accuracy), Thunder (TM25, 120 BP / 70%), and Shock Wave (TM34, 60 BP / never misses) are Electrode-compatible Electric attacks. Other useful options include Light Screen (TM16), Rain Dance (TM18), Taunt (TM12), Toxic (TM06), and Thief (TM46). Generation III tutor compatibility includes Thunder Wave, Mimic and Substitute; tutor availability is game-specific. Electrode has no Egg moves in the Generation III reference.
+- **Apply Tail Crew's type-based categories, not the move-by-move labels on modern database pages:** Electric moves are special and use Electrode's 80 Special Attack; Normal moves are physical and use its 50 Attack; Rock moves are physical; Dark moves such as Thief are special. Thus Spark/Thunderbolt/Thunder/Shock Wave are the meaningful STAB attacks, while Self-Destruct, Explosion, Swift and Hyper Beam use the much lower Attack and do not receive STAB. Explosion's 250-BP reference power is high, but it is still a self-sacrificing option; Tail Crew's exact damage implementation should be tested.
+- **Abilities:** Soundproof and Static are the Generation III regular abilities; Aftermath is the Generation V Hidden Ability for this line. Static is the leading utility candidate because Tail Crew has already been observed allowing Static to paralyze Electric-types; Aftermath and Soundproof remain alternatives with more conditional value. Exact availability and ability behavior should be checked in the in-game Summary/battle.
+- **Provisional role:** exceptionally fast Electric special attacker / utility support. Its 140 Speed is outstanding, but its STAB damage is limited by 80 Special Attack and its meaningful coverage is narrow. Light Screen, Thunder Wave, Taunt and Toxic offer utility if Tail Crew preserves those move options.
