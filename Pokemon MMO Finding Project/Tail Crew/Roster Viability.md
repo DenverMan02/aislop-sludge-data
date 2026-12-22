@@ -1,6 +1,6 @@
 # Tail Crew — Individual Pokémon Viability Guide
 
-**Last revised:** December 21, 2026  
+**Last revised:** December 22, 2026  
 **Scope:** The terminal evolution(s) of the currently tracked owned lines, plus eligible Mega forms. Pre-evolutions and middle stages are deliberately excluded from the viability rankings. Newly acquired lines may be listed separately as pending until their Tail Crew move access and battle value can be assessed.  
 **Data baseline:** Generation III base stats, regular abilities and movepools for Kanto species; Generation V Hidden Abilities; Generation VI stat spreads and abilities for Megas introduced in Generation VI; later Mega forms use the stat spreads from their debut game (Mega Raichu X/Y use their *Legends: Z-A* spreads); and Tail Crew's +10% shiny stat bonus. Do not normalize every Mega to a +100 BST increase: Mega Beedrill and Mega Pidgeot are each +110 against their Generation III Tail Crew base forms.
 **Combat model:** Tail Crew does not use the Generation IV move-by-move physical/special split. It uses Generation III type-based categories: Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost and Steel moves use Attack; Fire, Water, Grass, Electric, Psychic, Ice, Dragon and Dark moves use Special Attack. Tail Crew's guide documents 1.5× STAB. Under the standard Generation III model, physical moves are checked against Defense and special moves against Special Defense, but Tail Crew's defensive-side formula still warrants in-game testing. Fairy typing is officially confirmed, and the player has confirmed that Fairy-type attacks use Special Attack in Tail Crew.
@@ -290,14 +290,19 @@ Effect Spore is its Generation III regular ability candidate and can punish cont
 
 ## Newly acquired lines — initial ratings (provisional)
 
-### Voltorb line → Electrode — pending in-game verification
+### Voltorb line → Electrode
 
-**Provisional assessment:** Not graded yet.  
+**Best ability:** Static* (Soundproof is the other Generation III regular ability; Aftermath is the Generation V Hidden Ability)  
+**Rating:** C+ regular / B− shiny — provisional  
 **Type:** Electric  
 **Terminal form Generation III base stats:** 60 / 50 / 70 / 80 / 80 / 140 — **480 BST**  
-**Role candidate:** Very fast Electric attacker / utility support
+**Role:** Very fast special attacker / utility support
 
-Electrode's 140 Speed is excellent, but its 80 Special Attack is only moderate; Electric is a special type under Tail Crew's Generation III category rules, so its Electric STAB is tied to that 80 Special Attack rather than its Speed. Its Generation III movepool and TM options suggest a possible fast utility role (including screen support), but Tail Crew's actual move access and ability options must be checked before assigning a game-wide grade. The player's Voltorb has just been caught; its level, nature, IVs and Pokédex shiny odds are not recorded yet.
+Electrode's 140 Speed is exceptional, but its 80 Special Attack is only moderate. Under Tail Crew's Generation III type-based categories, Electric is special, so its Electric STAB uses that 80 Special Attack; it does not benefit from the later move-by-move physical/special split. Generation III level-up access includes Spark (65 BP) at level 21, followed by Self-Destruct, Rollout, Light Screen, Swift, Explosion and Mirror Coat at their listed levels. More importantly, its Generation III TM compatibility includes Thunderbolt (95 BP), Thunder (120 BP) and Shock Wave (60 BP, never misses). Thunderbolt is the most dependable main attack if Tail Crew preserves the reference TM access; Thunder offers more power at lower accuracy, while Shock Wave is a reliable lower-power option.
+
+Electrode's Normal-type attacks are physical and use its 50 Attack, so Self-Destruct and Explosion do not exploit its stronger offensive stat or receive STAB. Explosion's 250-BP reference value still gives it a high-risk emergency burst option, but Tail Crew's exact damage handling needs in-game testing. Its best contribution is likely a very fast Electric attacker that can also provide Light Screen, Thunder Wave (Generation III tutor option), Taunt or Toxic if those options are available in Tail Crew. Dark-type Thief is special under the type-based rules but has only 40 BP and no STAB, so its coverage is limited.
+
+Static is the leading ability choice because its contact-triggered paralysis provides recurring utility, and the player has directly observed Static paralyzing Electric-types in Tail Crew. Soundproof is matchup-specific; Aftermath is a more conditional Hidden Ability because it only punishes a contact move that knocks Electrode out. Ability access and exact in-game move availability still need confirmation. The C+ / B− grades are deliberately provisional: exceptional Speed and useful support give Electrode a defined niche, but moderate Special Attack, narrow offensive coverage and only average bulk keep it below stronger Electric attackers such as Raichu. The player's Voltorb level, nature, IVs and Pokédex shiny odds remain unrecorded.
 
 These three evolutionary lines now have first-pass game-wide grades. The grades use Generation III Kanto stats and move compatibility as the reference baseline, but Tail Crew's own TM availability, displayed abilities and battle performance still need in-game confirmation. The grades should be revisited if Tail Crew's actual move lists differ.
 
