@@ -290,6 +290,15 @@ Effect Spore is its Generation III regular ability candidate and can punish cont
 
 ## Newly acquired lines — initial ratings (provisional)
 
+### Voltorb line → Electrode — pending in-game verification
+
+**Provisional assessment:** Not graded yet.  
+**Type:** Electric  
+**Terminal form Generation III base stats:** 60 / 50 / 70 / 80 / 80 / 140 — **480 BST**  
+**Role candidate:** Very fast Electric attacker / utility support
+
+Electrode's 140 Speed is excellent, but its 80 Special Attack is only moderate; Electric is a special type under Tail Crew's Generation III category rules, so its Electric STAB is tied to that 80 Special Attack rather than its Speed. Its Generation III movepool and TM options suggest a possible fast utility role (including screen support), but Tail Crew's actual move access and ability options must be checked before assigning a game-wide grade. The player's Voltorb has just been caught; its level, nature, IVs and Pokédex shiny odds are not recorded yet.
+
 These three evolutionary lines now have first-pass game-wide grades. The grades use Generation III Kanto stats and move compatibility as the reference baseline, but Tail Crew's own TM availability, displayed abilities and battle performance still need in-game confirmation. The grades should be revisited if Tail Crew's actual move lists differ.
 
 ### Clefairy line → Clefable
