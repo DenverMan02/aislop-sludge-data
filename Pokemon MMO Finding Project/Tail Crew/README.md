@@ -75,6 +75,7 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 - **Game Corner:** eggs and Pokémon can be purchased through shard exchanges. The player spent 10,800 Pokédollars on 12 Abra shards (900 each) and received a second Abra. Porygon and Dratini were among the familiar prize Pokémon observed.
 - **Trainer ambush / respawn:** the player was defeated by an old-man trainer with a level 20 Pokémon and a little-girl trainer with level 24 Pokémon; the defeat sent the player back to **Saffron City**.
 - **TM acquisition:** the player obtained **TM Return**. Its exact source and purchase cost have not yet been recorded.
+- **HM Fly obtained:** Fly unlocks a jetpack-style overworld flight mode. The player can fly across the map while ignoring collision and land on apparently any tile that is not a tree. This is a direct player-observed mechanic, not conventional Pokémon fast travel.
 - After Rival 1.5, the trainer-battle camera reportedly failed to return to its normal overworld orientation. This also rotated the effective movement directions and made movement difficult. Whether a reload fully fixes this is not yet confirmed.
 
 ## Player-observed upgrade and utility prices
@@ -283,6 +284,13 @@ Sources checked: [Clefairy Generation III learnset](https://bulbapedia.bulbagard
 - Comparison note: FireRed/LeafGreen do include both Slowking and Crobat, but block cross-generation evolutions into Generation II/III species until the player obtains the National Pokédex.
 
 ## Other game systems and observations
+
+### HM Fly: jetpack-style overworld flight
+
+- **Player-observed:** Obtaining HM Fly unlocks a jetpack-like flight mode that lets the player traverse the map directly.
+- While flying, the player can ignore normal collision and cross obstacles rather than following the ground route.
+- The player can land on apparently any tile that is **not a tree**. Trees are the observed landing restriction; other terrain/obstacle restrictions have not been reported.
+- This functions more like free-form overworld traversal than the traditional Fly fast-travel menu. It may bypass ordinary ground-route navigation, but should not be assumed to bypass progression flags, NPC battles, or every map boundary without testing.
 
 - Wild encounters and rival battles use different battle styles (real-time wild battles versus turn-based rival battles).
 - Settings interaction can trigger a blue graphics flicker; the flicker can also happen randomly.
