@@ -290,6 +290,42 @@ Effect Spore is its Generation III regular ability candidate and can punish cont
 
 ## Newly acquired lines — initial ratings (provisional)
 
+### Venonat line → Venomoth — pending evaluation
+
+**Rating:** Pending Tail Crew move/ability verification  
+**Type:** Bug / Poison  
+**Terminal form Generation III base stats:** 70 / 65 / 60 / 90 / 75 / 90 — **450 BST**  
+**Role candidate:** Fast status utility / special coverage
+
+Venomoth's 90 Special Attack and 90 Speed look useful, but Bug and Poison are physical types in Tail Crew's Generation III category system. Its STAB attacks therefore use only 65 Attack. Its Special Attack is better suited to non-STAB special coverage such as Psychic. Sleep Powder, Stun Spore and other status options may define its value more than its direct STAB damage. Verify the actual Tail Crew learnset, ability access and whether pre-evolution moves need to be retained before assigning a grade.
+
+### Rhyhorn line → Rhydon — pending evaluation
+
+**Rating:** Pending Tail Crew move/ability verification  
+**Type:** Ground / Rock  
+**Terminal form Generation III base stats:** 105 / 130 / 120 / 45 / 45 / 40 — **485 BST**  
+**Role candidate:** Slow physical wallbreaker
+
+Rhydon's 130 Attack, 120 Defense and 105 HP make it a formidable physical attacker under the Generation III categories: both Ground and Rock STAB use Attack. The drawbacks are severe as well: 40 Speed, 45 Special Defense, and 4× weaknesses to Water and Grass. Generation III TM/HM compatibility includes Surf, but Water is special in Tail Crew and Rhydon's 45 Special Attack makes that a poor offensive option. Rhyperior is not included; its evolution was introduced after Generation III. Check actual Tail Crew evolution, ability, and move availability before assigning a grade.
+
+### Exeggcute line → Exeggutor — pending evaluation
+
+**Rating:** Pending Tail Crew move/ability verification  
+**Type:** Grass / Psychic  
+**Terminal form Generation III base stats:** 95 / 95 / 85 / 125 / 65 / 55 — **520 BST**  
+**Role candidate:** Bulky special attacker / status support
+
+Exeggutor has an excellent 125 Special Attack, and both Grass and Psychic are special types under Tail Crew's Generation III category rules, so both STAB types use its strongest offensive stat. Its 95 HP and 85 Defense provide some bulk, but 55 Speed, 65 Special Defense and a 4× Bug weakness are meaningful limitations. Chlorophyll is its Generation III regular ability; Harvest is the Generation V Hidden Ability candidate. Its level-up and pre-evolution status options may be important, so confirm what Tail Crew actually lets it retain after using a Leaf Stone.
+
+### Pinsir — pending evaluation
+
+**Rating:** Pending Tail Crew move/ability verification  
+**Type:** Bug  
+**Generation III base stats:** 65 / 125 / 100 / 55 / 70 / 85 — **500 BST**  
+**Role candidate:** Physical attacker
+
+Pinsir's 125 Attack powers its Bug STAB under the Generation III category rules, while 100 Defense and 85 Speed give it a solid physical profile. Generation III level-up options include Brick Break, Revenge, Submission, Guillotine and Swords Dance; Earthquake is a TM option and Rock Slide is a tutor option where available. Its movepool has useful physical coverage, but its STAB is limited to Bug and it has no evolution in this baseline. Hyper Cutter is the Generation III regular ability; Moxie is the Generation V Hidden Ability candidate. Confirm Tail Crew's actual move and ability availability before assigning a grade.
+
 ### Voltorb line → Electrode
 
 **Best ability:** Static* (Soundproof is the other Generation III regular ability; Aftermath is the Generation V Hidden Ability)  
