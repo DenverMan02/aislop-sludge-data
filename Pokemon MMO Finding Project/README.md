@@ -1,8 +1,8 @@
 # Pokémon MMO Finding Project
 
-**Catalog snapshot: December 20, 2026**
+**Catalog snapshot: December 21, 2026**
 
-This is the working catalog for the search for **playable Pokémon MMOs**. It records every distinct candidate surfaced in the December 15 research pass, including conventional shared-world MMOs, idle MMOs, and PokéTibia servers.
+This is the working catalog for the search for **playable Pokémon MMOs and other online-focused Pokémon games**. The scope now includes shared-world RPGs, online co-op adventures, real-time PvP battlers, browser arena games, and other fan projects with meaningful online play. Games do not need to be MMOs.
 
 ## Rules for this catalog
 
@@ -43,7 +43,7 @@ This is the working catalog for the search for **playable Pokémon MMOs**. It re
 | Pokémon Engine | https://mmo.sgrillo.net/ | Provisional; verify | Small browser Kanto MMO project with shared map and real-time combat claims. |
 | PopoSafari | https://poposafari.net/ | Provisional; verify | Browser exploration/catching game; shared-world claim needs independent verification. |
 | Pokéngine | https://pokengine.org/ | Reported playable | Community-created regions and fakemon; browser-based multiplayer platform. |
-| PokeZen | https://playpokezen.com/ | Reported open beta | Windows/Android; Sinnoh adventure and Hoenn remake; trading, PvP and Battle Frontier advertised. |
+| PokeZen | https://playpokezen.com/ | **Tried by user December 20, 2026; not a new discovery** | Windows/Android; Sinnoh adventure and Hoenn remake; trading, PvP and Battle Frontier advertised. User has already tested it; do not present as untried. Further verdict not yet recorded. |
 | PokeNexus | https://poke-nexus.com/ | Provisional; registration/site available, population unverified | Browser MMO claims five regions, 800+ Pokémon, clans, ranked PvP and trading. |
 | PokéVerse (pokeverse.cc) | https://www.pokeverse.cc/ | **Tried; do not recommend as new** | User has already tried this distinct project. Do not confuse it with the separately tracked PokeVerse MMO by AngelFox Studios. |
 | PokeIsrael | https://www.pokeisrael.net/en/ | Reported playable | Browser RPG with shared town/chat, trading, clans and raids. Hebrew community elements; English interface available. |
@@ -135,6 +135,38 @@ These appeared in the broader historical sweep, but should not be mixed into the
 - The user has already tried PokeWorld MMO and found severe lag / very rare legendaries; Pokémon Blaze Online was played and the user got stuck; Pokémon Revolution Online was rejected due to its EXP/evolution system.
 - PokeIsrael was previously interesting to the user, but its suitability and legendary acquisition should be evaluated rather than assumed.
 - Keep the Lunala-specific game search in the separate **Pokemon Game Finding Project (Lunala Saga)** folder. This catalog is for the broader MMO hunt; a game appearing here does not mean Lunala is obtainable in it.
+
+## I. Online-focused Pokémon games (not necessarily MMOs)
+
+The search expanded on December 21, 2026: the user is now open to online-focused Pokémon games even when they are not persistent-world MMOs. Prioritize original mechanics and meaningful online play. Do not include ROM/network ports of existing games, PokéTibia aesthetics, Minecraft servers/modpacks, or games already tried/rejected.
+
+| Game | Website | Status / online model | Notes |
+|---|---|---|---|
+| Pokémon Gauntlet 2.0 | https://pokegauntlet.net/ | **Browser game; playable page; online modes advertised** | Original real-time battle engine: move, aim, dodge and attack. Includes solo gauntlets, Battle Tower, Legend Hunt, wild encounters, breeding, transfer market, raids, ranked 3v3 against real players, and private 3v3 friend rooms. Account login saves progress across devices; guest saves locally. Current player population and ranked matchmaking activity unverified. |
+| PokéVersus | https://chacoon.itch.io/pokeversus | **Released October 22, 2026; browser game** | Brawl Stars-style 3v3 action brawler, 490 Pokémon, five modes including 10-player battle royale and Voltorball, online matchmaking/private rooms, bots fill empty slots, clans, rankings and season pass. Free; no ads or payments. Developer discloses AI assistance for code/text. |
+| Pokémon Apex Arena | https://pokemonapexarena.com/ | **Released; browser game** | Real-time 6v6 arena battles with aiming, dodging and switching; 1,258 Pokémon, Quick Match and private lobbies, Johto Journey story mode. No sign-up required. Ranked leaderboards are announced as coming soon, so do not imply the ladder is already fully live. Developer credits Gemini-generated menu/arena art; game data references Pokémon Showdown and trainer roster references SoulGold ROM-hack documentation. |
+| Pokémon Royale | https://pokemonroyale.com/ | **Released October 10, 2026; browser game** | Real-time tower-battle strategy: deploy a six-Pokémon team, use TMs/items, evolve mid-match and destroy opposing towers. Ranked online matches, private rooms and bot practice. Collection progression spans Kanto through Unova. Player population and current matchmaking activity unverified. |
+| Pokémon Fight | https://www.pokemonfight.com/ | **Released October 15, 2026; browser game** | New 3D browser action RPG with a single-player Kanto/Orange Islands story and 152 Pokémon. Direct real-time third-person combat: steer, dodge, guard and use cooldown moves. Separate online Battle Mode supports direct invite matches with a friend; no shared world or random matchmaking. Free; Google sign-in required. |
+| PokeRival | https://pokerival.com/ | **Browser-based online RPG; playable claim** | Original Horos region, 14–15 settlements, eight gyms, 1,025 species (850+ wild), Generation IX mechanics, live player trading and PvP. Turn-based battles, not real-time action. FAQ says free with no ads, purchases or premium currency. Current population appears small/unverified. |
+| Super Pokémon Online | https://retro-remix-games.itch.io/spo | **Open alpha opened December 17, 2026** | Shared browser world in original Fiore region; PTU tabletop rules, tactical grid-based turn-based battles, homestead/farming, jobs, racing league, contests, trade and auction hall. Purpose-built online sandbox, but expect alpha bugs. |
+| PokéCard Battle | https://megabitstudio.itch.io/pokecard-battle | **Released; browser card battler** | Original strategy-card format using 151 Kanto Pokémon, ranked online PvP, seasons, friend-code challenges, rematches and live spectating. Campaign has 18 bosses; free with no real-money purchases. Developer discloses AI assistance for code/graphics; low-sample itch rating 2.3/5 (three ratings at last check). |
+| Pokémon Journey (Alphaisthebest) | https://alphaisthebest.itch.io/pokemon-journey | **In development; version 0.A2 last posted October 31, 2026** | Browser creature-collector with public/private lobbies for up to six players, catching, shinies, research, raids, Shadow Pokémon, events, trading and co-op battles. Turn-based; host must stay online. AI-assisted code and graphics disclosed; update activity has been quiet since October. |
+| Pokeborne | https://pokeborne.fun/ | **Pre-playtest / not yet playable** | Original 3D action roguelite with online co-op for up to four. Play as Lucario or Blaziken; combo, dodge, guard and parry through roguelite chapters featuring Zekrom and Reshiram. First playtest still advertised as coming soon. |
+| Pocketmon Clash | https://pocketmonclash.itch.io/pocketmon-clash | **In development / testing** | Clash Royale-style real-time 1v1 PvP and Chaos mode; deck-building, Pokémon deployment, evolution and Mega Evolution, friendly matches and clans. Adventure and tower-defense modes are planned. Last indexed update September 19, 2026; current activity needs recheck. Developer explicitly says no generative AI was used. |
+| Pokémon 2D · Real-Time Arena & Story Mode | https://quandev185.itch.io/pokemon-battleground | **Paid in-development Windows game** | $5.99 minimum; real-time 2D action arena, three-Pokémon squads, mouse-aimed attacks, dodge and switch; short story journey and invite-code 1v1 online PvP. AI-assisted text disclosed. |
+| PDMN – Pokémon Donjon Mystère Navigateur | https://henthusiast.itch.io/pdmn | **In development; co-op browser game, but French-only** | Original Mystery Dungeon-style game with generated dungeons, nearly 200 Pokémon, cloud saves and invite-code two-player co-op. Menus/dialogue currently French only; likely poor fit for an English-first player. |
+| Poke-round | https://takstudio.itch.io/pokeround | **In development; v0.3; Korean-only** | Browser 16-player real-time battle royale with catchable teams, active skills, legendary/world events and bots filling empty slots. User-facing language is listed as Korean only, so not recommended unless English support is added. |
+
+### New user exclusions / quality notes
+
+- **PokéGround** — https://www.pokeground.com/ — user reports the interface/text is not readable for them; do not recommend unless accessibility/language issue is resolved.
+- **PokeUltraz** — https://pokeultraz.com/ — user rejects its PokéTibia/Tibia-style visuals; exclude.
+- **PokéVerse (pokeverse.cc)** — already tried; do not present as new.
+- **PokéZen** — tried December 20, 2026; do not present as untried.
+- **Pokémon Endurance Online** — user quit and strongly rejected; Endurance Test tier.
+- **Poke2D Arena Z** — already on the user's trial list; do not present as a new discovery.
+- **PokéSurvivor** — already familiar / previously tested; do not present as new.
+- **PokéTibia-style servers** — excluded wholesale for visual style, not merely deprioritized.
 
 ## G. Next research tasks
 
