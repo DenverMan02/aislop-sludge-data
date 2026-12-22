@@ -17,6 +17,7 @@
 
 ## Newly acquired lines awaiting odds and ranking
 
+- **Ditto** — caught; no evolution in the Generation III baseline. Exact base shiny odds have not yet been recorded from Tail Crew's Pokédex. Hunt relevance is pending; its Transform-based viability needs separate testing.
 - **Venonat → Venomoth** — caught in the Safari Zone; exact base shiny odds not yet recorded. Terminal-form viability and hunt priority are pending Tail Crew learnset/ability verification.
 - **Rhyhorn → Rhydon** — caught in the Safari Zone; exact base shiny odds not yet recorded. Terminal-form viability and hunt priority are pending Tail Crew learnset/ability verification.
 - **Exeggcute → Exeggutor** — caught in the Safari Zone; exact base shiny odds not yet recorded. Terminal-form viability and hunt priority are pending Tail Crew learnset/ability verification.
