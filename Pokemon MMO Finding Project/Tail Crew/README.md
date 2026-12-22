@@ -9,7 +9,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 
 ## Current Pokémon roster
 
-**33 Pokémon owned.**
+**37 Pokémon owned.**
 
 | Pokémon | Current level / notes |
 |---|---|
@@ -46,6 +46,10 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Gastly | Newly caught; level not recorded; eventual evolution: Gengar |
 | Cubone | Newly caught; level not recorded; eventual evolution: Marowak |
 | Voltorb | Newly caught; level not recorded; eventual evolution: Electrode (level 30 in the Generation III reference) |
+| Venonat | Newly caught in the Safari Zone; level not recorded; eventual evolution: Venomoth (level 31 in the Generation III reference) |
+| Rhyhorn | Newly caught in the Safari Zone; level not recorded; eventual evolution: Rhydon (level 42 in the Generation III reference; Rhyperior is outside the Gen III baseline) |
+| Exeggcute | Newly caught in the Safari Zone; level not recorded; eventual evolution: Exeggutor (Leaf Stone in the Generation III reference) |
+| Pinsir | Newly caught in the Safari Zone; level not recorded; no evolution in the Generation III baseline |
 
 Levels not listed above have not yet been recorded. Slowpoke and Psyduck were both found at level 12; Tentacool was caught at level 6 after returning to Pallet; Doduo was obtained at level 18.
 
@@ -75,6 +79,8 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 - **Game Corner:** eggs and Pokémon can be purchased through shard exchanges. The player spent 10,800 Pokédollars on 12 Abra shards (900 each) and received a second Abra. Porygon and Dratini were among the familiar prize Pokémon observed.
 - **Trainer ambush / respawn:** the player was defeated by an old-man trainer with a level 20 Pokémon and a little-girl trainer with level 24 Pokémon; the defeat sent the player back to **Saffron City**.
 - **TM acquisition:** the player obtained **TM Return**. Its exact source and purchase cost have not yet been recorded.
+- **Safari Zone catches:** The player caught **Venonat, Rhyhorn, Exeggcute and Pinsir** in the Safari Zone. Their levels and Pokédex shiny odds have not yet been recorded.
+- **HM Surf obtained:** The player obtained HM Surf during the Safari Zone visit. Its exact field-use behavior, badge requirement and whether it follows the standard Surf water-traversal behavior in Tail Crew have not yet been tested.
 - **HM Fly obtained:** Fly unlocks a jetpack-style overworld flight mode. The player can fly across the map while ignoring collision and land on apparently any tile that is not a tree. This is a direct player-observed mechanic, not conventional Pokémon fast travel.
 - **Accidental Fuchsia City visit:** The player accidentally reached Fuchsia City ahead of the expected progression. The exact route, whether this was enabled by jetpack flight, and what progression/content is accessible there have not yet been recorded; treat this as an early-access discovery, not confirmation that Fuchsia's normal route requirements were completed.
 - After Rival 1.5, the trainer-battle camera reportedly failed to return to its normal overworld orientation. This also rotated the effective movement directions and made movement difficult. Whether a reload fully fixes this is not yet confirmed.
@@ -469,3 +475,41 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 - **Apply Tail Crew's type-based categories, not the move-by-move labels on modern database pages:** Electric moves are special and use Electrode's 80 Special Attack; Normal moves are physical and use its 50 Attack; Rock moves are physical; Dark moves such as Thief are special. Thus Spark/Thunderbolt/Thunder/Shock Wave are the meaningful STAB attacks, while Self-Destruct, Explosion, Swift and Hyper Beam use the much lower Attack and do not receive STAB. Explosion's 250-BP reference power is high, but it is still a self-sacrificing option; Tail Crew's exact damage implementation should be tested.
 - **Abilities:** Soundproof and Static are the Generation III regular abilities; Aftermath is the Generation V Hidden Ability for this line. Static is the leading utility candidate because Tail Crew has already been observed allowing Static to paralyze Electric-types; Aftermath and Soundproof remain alternatives with more conditional value. Exact availability and ability behavior should be checked in the in-game Summary/battle.
 - **Provisional role:** exceptionally fast Electric special attacker / utility support. Its 140 Speed is outstanding, but its STAB damage is limited by 80 Special Attack and its meaningful coverage is narrow. Light Screen, Thunder Wave, Taunt and Toxic offer utility if Tail Crew preserves those move options.
+
+
+## New Safari Zone catches: Venonat, Rhyhorn, Exeggcute and Pinsir
+
+All four Pokémon were caught during the same Safari Zone visit on December 22, 2026. Their individual levels, natures, IVs and exact Pokédex shiny odds have not yet been recorded. Keep their reference analysis on the Generation III Kanto baseline.
+
+### Venonat → Venomoth
+
+- **Player-observed:** Venonat was caught in the Safari Zone.
+- **Evolution:** Venonat evolves into Venomoth at level 31 in the Generation III reference.
+- **Generation III base stats (HP / Atk / Def / Sp. Atk / Sp. Def / Speed):** Venonat 60 / 55 / 50 / 40 / 55 / 45 (**305 BST**); Venomoth 70 / 65 / 60 / 90 / 75 / 90 (**450 BST**).
+- **Combat implications under Tail Crew's categories:** Bug and Poison are physical types, so Venomoth's same-type attacks use its 65 Attack rather than its 90 Special Attack. The stronger Special Attack is better used for special coverage such as Psychic, while its speed and status options may be a more interesting part of its role. Do not apply modern move-by-move categories.
+- **Pending:** Verify Tail Crew's displayed ability, actual move access and shiny odds before assigning a final viability grade or hunt priority.
+
+### Rhyhorn → Rhydon
+
+- **Player-observed:** Rhyhorn was caught in the Safari Zone.
+- **Evolution:** Rhyhorn evolves into Rhydon at level 42 in the Generation III reference. Rhyperior is a Generation IV evolution and is not part of the current Kanto Gen III baseline.
+- **Generation III base stats (HP / Atk / Def / Sp. Atk / Sp. Def / Speed):** Rhyhorn 80 / 85 / 95 / 30 / 30 / 25 (**345 BST**); Rhydon 105 / 130 / 120 / 45 / 45 / 40 (**485 BST**).
+- **Combat implications under Tail Crew's categories:** Ground and Rock are physical, so Rhydon's 130 Attack powers both STAB types. It has substantial HP, Attack and Defense, but only 45 Special Attack, 45 Special Defense and 40 Speed. Water and Grass are 4× weaknesses. Rhydon is also compatible with HM Surf in the Generation III reference, but Surf is a special Water move and would use its very poor 45 Special Attack under Tail Crew's type-based categories; compatibility does not make it a good attacking choice.
+- **Pending:** Verify whether Tail Crew preserves the reference level-42 evolution, ability availability, actual move access and shiny odds.
+
+### Exeggcute → Exeggutor
+
+- **Player-observed:** Exeggcute was caught in the Safari Zone.
+- **Evolution:** Exeggcute evolves into Exeggutor with a Leaf Stone in the Generation III reference.
+- **Generation III base stats (HP / Atk / Def / Sp. Atk / Sp. Def / Speed):** Exeggcute 60 / 40 / 80 / 60 / 45 / 40 (**325 BST**); Exeggutor 95 / 95 / 85 / 125 / 65 / 55 (**520 BST**).
+- **Combat implications under Tail Crew's categories:** Grass and Psychic are special types, so Exeggutor's 125 Special Attack directly powers both STAB types. Its 95 HP and 85 Defense give it a useful bulky-attacker profile, while 55 Speed and 65 Special Defense are limitations. It has a 4× Bug weakness. Chlorophyll is its Generation III regular ability; the Generation V Hidden Ability baseline is Harvest.
+- **Pending:** Check whether Tail Crew preserves the Leaf Stone evolution, displayed ability options, move access and Pokédex shiny odds before assigning its final grade.
+
+### Pinsir
+
+- **Player-observed:** Pinsir was caught in the Safari Zone.
+- **Evolution:** Pinsir does not evolve in the Generation III baseline.
+- **Generation III base stats (HP / Atk / Def / Sp. Atk / Sp. Def / Speed):** 65 / 125 / 100 / 55 / 70 / 85 (**500 BST**).
+- **Combat implications under Tail Crew's categories:** Bug is physical, so its STAB uses its strong 125 Attack. Its Generation III level-up pool includes Brick Break, Revenge, Submission, Guillotine and Swords Dance; useful physical coverage options include Earthquake by TM and Rock Slide by tutor where available. It is a straightforward physical attacker with 100 Defense and 85 Speed, but only one STAB type and no evolution in this ruleset.
+- **Abilities:** Hyper Cutter is the Generation III regular ability. Mold Breaker is not part of Pinsir's Generation III ability set; Moxie belongs to the later Hidden Ability baseline.
+- **Pending:** Verify Tail Crew's displayed ability, TM/tutor availability, actual moves and shiny odds before finalizing the viability grade or hunt priority.
