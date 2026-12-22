@@ -302,6 +302,13 @@ Sources checked: [Clefairy Generation III learnset](https://bulbapedia.bulbagard
 - This functions more like free-form overworld traversal than the traditional Fly fast-travel menu. It may bypass ordinary ground-route navigation, but should not be assumed to bypass progression flags, NPC battles, or every map boundary without testing.
 - **Route 17 gate / apparent workaround:** The game reportedly now responds, “You haven't been to Route 17 yet, get there on foot first,” when the player attempts the relevant access. However, the player reports that jetpack flight can drop them off right next to Route 17. This appears to make the new on-foot requirement easy to satisfy by landing beside the route and entering it on foot, rather than navigating there through the normal ground route. Whether the gate tracks the actual route-entry trigger or a longer on-foot journey remains untested.
 
+### HM Fly: out-of-bounds exploration and distant-region sighting
+
+- **Player-observed exploit:** The jetpack can be flown far beyond the intended playable area, escaping the normal map bounds. During an extreme out-of-bounds flight, the player reported seeing nothing but trees for an effectively enormous distance; the quoted distance ("948923492394999 lightyears") is an expressive estimate, not a measured game distance.
+- **Possible Johto sighting:** From **Route 22**, the player flew outward and zoomed the camera all the way out. They believe they could see part of what looked like **Johto's trees** in the distance.
+- **Confidence:** The out-of-bounds flight and tree-only surroundings are player-observed. The distant trees resembling Johto are a **working hypothesis / visual identification**, not confirmed region geometry. No Johto map transition, collision, landing, named landmark, or accessible content has been confirmed from this sighting.
+- **Follow-up checks:** Try to identify a distinctive Johto landmark or coastline from the same vantage point; compare the tree silhouettes/layout to a known Johto map; test whether the distant area becomes clearer from another edge or camera zoom. Do not conclude that Kanto and Johto are physically connected until a landmark or transition confirms it.
+
 - Wild encounters and rival battles use different battle styles (real-time wild battles versus turn-based rival battles).
 - Settings interaction can trigger a blue graphics flicker; the flicker can also happen randomly.
 - The game has expanded its regions rapidly. Earlier observations recorded Kanto, Johto, Hoenn, Sinnoh, and Unova content; current region availability should be checked in-game because updates are frequent.
