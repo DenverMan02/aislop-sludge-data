@@ -17,6 +17,11 @@
 
 ## Newly acquired lines awaiting odds and ranking
 
+- **Venonat → Venomoth** — caught in the Safari Zone; exact base shiny odds not yet recorded. Terminal-form viability and hunt priority are pending Tail Crew learnset/ability verification.
+- **Rhyhorn → Rhydon** — caught in the Safari Zone; exact base shiny odds not yet recorded. Terminal-form viability and hunt priority are pending Tail Crew learnset/ability verification.
+- **Exeggcute → Exeggutor** — caught in the Safari Zone; exact base shiny odds not yet recorded. Terminal-form viability and hunt priority are pending Tail Crew learnset/ability verification.
+- **Pinsir** — caught in the Safari Zone; exact base shiny odds not yet recorded. Its Generation III baseline has no evolution; viability and hunt priority are pending Tail Crew learnset/ability verification.
+
 - **Voltorb → Electrode** — caught; exact base shiny odds have not yet been recorded from Tail Crew's Pokédex. Provisional terminal-form viability is **C+ regular / B− shiny**, with Static as the leading ability candidate. Its Generation III reference movepool gives it exceptional Speed, Electric special STAB options (including Thunderbolt/Thunder/Shock Wave TMs), and Light Screen / Thunder Wave utility, but Tail Crew's exact access and performance still need in-game confirmation. Hunt relevance remains pending until the Pokédex odds are recorded.
 - **Clefairy → Clefable** — caught; base shiny odds not yet recorded from Tail Crew's Pokédex.
 - **Sandshrew → Sandslash** — caught; base shiny odds not yet recorded from Tail Crew's Pokédex.
