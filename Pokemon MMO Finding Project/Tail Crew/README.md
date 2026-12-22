@@ -37,7 +37,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Sandshrew | Newly caught; level not recorded |
 | Ekans | Newly caught; level not recorded |
 | Bellsprout | Newly caught; level not recorded; eventual evolution: Victreebel |
-| Growlithe | **Level 22, Modest nature, Sp. Atk IV 27**; eventual evolution: Arcanine |
+| Growlithe | **Level 25, Modest nature, Sp. Atk IV 27**; eventual evolution: Arcanine |
 | Vulpix | Newly caught; level not recorded; eventual evolution: Ninetales |
 | Meowth | Newly caught; level not recorded; eventual evolution: Persian |
 | Magikarp | Purchased; level not recorded; planned evolution target: Gyarados |
@@ -63,7 +63,7 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 - Newly caught **Clefairy, Sandshrew and Ekans**; their levels have not yet been recorded.
 - After defeating one Nugget Bridge trainer to improve the view of Route 24's grass, the player spotted and caught **Oddish and Abra** early; their levels have not yet been recorded.
 - Later route exploration added **Bellsprout and Meowth**; their levels have not yet been recorded.
-- Further exploration added **Growlithe and Vulpix**; their levels have not yet been recorded. Their terminal forms, Arcanine and Ninetales, are now included in the viability guide.
+- Further exploration added **Growlithe and Vulpix**; Growlithe is now **level 25**, with a **Modest nature** and **27 Sp. Atk IV**. Vulpix's level remains unrecorded. Their terminal forms, Arcanine and Ninetales, are included in the viability guide.
 - **Gastly and Cubone** were newly caught; their levels have not yet been recorded. Their terminal forms, Gengar and Marowak, are now included in the viability guide.
 - **Drowzee** was newly caught; its level has not yet been recorded. Its terminal form, Hypno, has been added to the viability guide.
 - **Diglett** was caught in Diglett's Cave; its level has not yet been recorded. Its terminal form, Dugtrio, has been added to the viability guide. The cave entrance appears as a door in Tail Crew.
