@@ -290,6 +290,16 @@ Effect Spore is its Generation III regular ability candidate and can punish cont
 
 ## Newly acquired lines — initial ratings (provisional)
 
+### Ditto — pending Transform / ability testing
+
+**Best ability:** Limber (Generation III regular ability); Imposter is the Generation V Hidden Ability candidate  
+**Rating:** Pending — no grade until Tail Crew's Transform behavior is tested  
+**Type:** Normal  
+**Generation III base stats:** 48 / 48 / 48 / 48 / 48 / 48 — **288 BST**  
+**Role:** Matchup-dependent Transform utility
+
+Ditto is not a conventional 288-BST attacker. Its Generation III movepool consists solely of Transform, which lets it take on the target's species, types, moves and most battle stats while retaining its own HP. That makes its value depend on the opponent it can copy and the rules Tail Crew uses for transformations. Limber is its Generation III regular ability; Imposter is the Generation V Hidden Ability and can provide automatic Transform on entering battle in the main-series baseline. Do not assume Imposter is implemented or accessible in Tail Crew without checking the Summary and observing a battle. Test both real-time wild fights and turn-based trainer fights before assigning a game-wide grade.
+
 ### Venonat line → Venomoth — pending evaluation
 
 **Rating:** Pending Tail Crew move/ability verification  
