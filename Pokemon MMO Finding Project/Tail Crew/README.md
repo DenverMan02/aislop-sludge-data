@@ -9,7 +9,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 
 ## Current Pokémon roster
 
-**37 Pokémon owned.**
+**38 Pokémon owned.**
 
 | Pokémon | Current level / notes |
 |---|---|
@@ -50,6 +50,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Rhyhorn | Newly caught in the Safari Zone; level not recorded; eventual evolution: Rhydon (level 42 in the Generation III reference; Rhyperior is outside the Gen III baseline) |
 | Exeggcute | Newly caught in the Safari Zone; level not recorded; eventual evolution: Exeggutor (Leaf Stone in the Generation III reference) |
 | Pinsir | Newly caught in the Safari Zone; level not recorded; no evolution in the Generation III baseline |
+| Ditto | Newly caught; level not recorded; no evolution |
 
 Levels not listed above have not yet been recorded. Slowpoke and Psyduck were both found at level 12; Tentacool was caught at level 6 after returning to Pallet; Doduo was obtained at level 18.
 
@@ -80,6 +81,7 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 - **Trainer ambush / respawn:** the player was defeated by an old-man trainer with a level 20 Pokémon and a little-girl trainer with level 24 Pokémon; the defeat sent the player back to **Saffron City**.
 - **TM acquisition:** the player obtained **TM Return**. Its exact source and purchase cost have not yet been recorded.
 - **Safari Zone catches:** The player caught **Venonat, Rhyhorn, Exeggcute and Pinsir** in the Safari Zone. Their levels and Pokédex shiny odds have not yet been recorded.
+- **Ditto caught:** Ditto was newly caught. Its level, nature, IVs and exact Pokédex shiny odds have not yet been recorded.
 - **HM Surf obtained:** The player obtained HM Surf during the Safari Zone visit. Its exact field-use behavior, badge requirement and whether it follows the standard Surf water-traversal behavior in Tail Crew have not yet been tested.
 - **HM Fly obtained:** Fly unlocks a jetpack-style overworld flight mode. The player can fly across the map while ignoring collision and land on apparently any tile that is not a tree. This is a direct player-observed mechanic, not conventional Pokémon fast travel.
 - **Accidental Fuchsia City visit:** The player accidentally reached Fuchsia City ahead of the expected progression. The exact route, whether this was enabled by jetpack flight, and what progression/content is accessible there have not yet been recorded; treat this as an early-access discovery, not confirmation that Fuchsia's normal route requirements were completed.
@@ -513,3 +515,13 @@ All four Pokémon were caught during the same Safari Zone visit on December 22, 
 - **Combat implications under Tail Crew's categories:** Bug is physical, so its STAB uses its strong 125 Attack. Its Generation III level-up pool includes Brick Break, Revenge, Submission, Guillotine and Swords Dance; useful physical coverage options include Earthquake by TM and Rock Slide by tutor where available. It is a straightforward physical attacker with 100 Defense and 85 Speed, but only one STAB type and no evolution in this ruleset.
 - **Abilities:** Hyper Cutter is the Generation III regular ability. Mold Breaker is not part of Pinsir's Generation III ability set; Moxie belongs to the later Hidden Ability baseline.
 - **Pending:** Verify Tail Crew's displayed ability, TM/tutor availability, actual moves and shiny odds before finalizing the viability grade or hunt priority.
+
+
+## New catch: Ditto
+
+- **Player-observed:** Ditto has been caught. Its level, nature, IVs and exact Pokédex shiny odds have not yet been recorded.
+- **Evolution:** Ditto has no evolutionary line in the Generation III baseline.
+- **Generation III base stats (HP / Atk / Def / Sp. Atk / Sp. Def / Speed):** 48 / 48 / 48 / 48 / 48 / 48 (**288 BST**).
+- **Generation III movepool:** Transform is Ditto's only move. Its value is therefore defined by the target it can Transform into rather than by its own direct attacking stats or conventional coverage.
+- **Abilities:** Limber is Ditto's Generation III regular ability. Imposter is its Generation V Hidden Ability and is the later-generation automatic-Transform option; whether Tail Crew implements Imposter and how it handles Transform in real-time wild battles versus turn-based trainer battles need in-game verification.
+- **Viability:** Do not assign a conventional attacker grade based only on Ditto's 288 BST. Its potential role is a highly matchup-dependent Transform user; the actual value depends on Tail Crew's transformation behavior, copied stats/moves, ability handling, and battle mode.
