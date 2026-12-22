@@ -291,6 +291,7 @@ Sources checked: [Clefairy Generation III learnset](https://bulbapedia.bulbagard
 - While flying, the player can ignore normal collision and cross obstacles rather than following the ground route.
 - The player can land on apparently any tile that is **not a tree**. Trees are the observed landing restriction; other terrain/obstacle restrictions have not been reported.
 - This functions more like free-form overworld traversal than the traditional Fly fast-travel menu. It may bypass ordinary ground-route navigation, but should not be assumed to bypass progression flags, NPC battles, or every map boundary without testing.
+- **Route 17 gate / apparent workaround:** The game reportedly now responds, “You haven't been to Route 17 yet, get there on foot first,” when the player attempts the relevant access. However, the player reports that jetpack flight can drop them off right next to Route 17. This appears to make the new on-foot requirement easy to satisfy by landing beside the route and entering it on foot, rather than navigating there through the normal ground route. Whether the gate tracks the actual route-entry trigger or a longer on-foot journey remains untested.
 
 - Wild encounters and rival battles use different battle styles (real-time wild battles versus turn-based rival battles).
 - Settings interaction can trigger a blue graphics flicker; the flicker can also happen randomly.
