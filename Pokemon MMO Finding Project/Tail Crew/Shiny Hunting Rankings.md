@@ -1,6 +1,6 @@
 # Tail Crew — Shiny Hunting Rankings
 
-**Last revised:** December 20, 2026  
+**Last revised:** December 22, 2026  
 **Purpose:** Prioritize shiny hunts using both the actual wild shiny odds for each line and the practical value of its terminal shiny form. This is a hunt-priority list, not a second per-stage viability ranking.  
 **Combat model:** Tail Crew uses Generation III type-based categories (not the later move-by-move split): Normal, Fighting, Flying, Poison, Ground, Rock, Bug, Ghost and Steel use Attack; Fire, Water, Grass, Electric, Psychic, Ice, Dragon and Dark use Special Attack. Tail Crew documents 1.5× STAB. Fairy was added later; the player has confirmed Fairy-type attacks use Special Attack in Tail Crew.
 
@@ -17,7 +17,7 @@
 
 ## Newly acquired lines awaiting odds and ranking
 
-- **Voltorb → Electrode** — caught; exact base shiny odds have not yet been recorded from Tail Crew's Pokédex. Viability and hunt relevance remain pending until its in-game move/ability access and displayed odds are checked.
+- **Voltorb → Electrode** — caught; exact base shiny odds have not yet been recorded from Tail Crew's Pokédex. Provisional terminal-form viability is **C+ regular / B− shiny**, with Static as the leading ability candidate. Its Generation III reference movepool gives it exceptional Speed, Electric special STAB options (including Thunderbolt/Thunder/Shock Wave TMs), and Light Screen / Thunder Wave utility, but Tail Crew's exact access and performance still need in-game confirmation. Hunt relevance remains pending until the Pokédex odds are recorded.
 - **Clefairy → Clefable** — caught; base shiny odds not yet recorded from Tail Crew's Pokédex.
 - **Sandshrew → Sandslash** — caught; base shiny odds not yet recorded from Tail Crew's Pokédex.
 - **Ekans → Arbok** — caught; base shiny odds not yet recorded from Tail Crew's Pokédex.
