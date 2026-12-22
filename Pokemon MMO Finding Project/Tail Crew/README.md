@@ -9,7 +9,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 
 ## Current Pokémon roster
 
-**32 Pokémon owned.**
+**33 Pokémon owned.**
 
 | Pokémon | Current level / notes |
 |---|---|
@@ -45,6 +45,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Abra | One remains; two had been owned (one caught on Route 24, one purchased for 10,800 Pokédollars using 12 shards); one exchanged in the Route 2 NPC trade for Mr. Mime |
 | Gastly | Newly caught; level not recorded; eventual evolution: Gengar |
 | Cubone | Newly caught; level not recorded; eventual evolution: Marowak |
+| Voltorb | Newly caught; level not recorded; eventual evolution: Electrode (level 30 in the Generation III reference) |
 
 Levels not listed above have not yet been recorded. Slowpoke and Psyduck were both found at level 12; Tentacool was caught at level 6 after returning to Pallet; Doduo was obtained at level 18.
 
@@ -52,6 +53,7 @@ Levels not listed above have not yet been recorded. Slowpoke and Psyduck were bo
 
 - The player reached **Rival 1.5** and barely won while underleveled.
 - Defeated **Super Nerd Miguel in Mt. Moon**.
+- **New catch:** Voltorb was caught; its level, nature, IVs and displayed shiny odds have not yet been recorded. Its Generation III reference evolution is Electrode at level 30.
 - Purchased **Magikarp**; its eventual evolution, **Gyarados**, has been added to the viability guide.
 - Newly caught **Clefairy, Sandshrew and Ekans**; their levels have not yet been recorded.
 - After defeating one Nugget Bridge trainer to improve the view of Route 24's grass, the player spotted and caught **Oddish and Abra** early; their levels have not yet been recorded.
@@ -445,3 +447,11 @@ See [Shiny Hunting Rankings.md](Shiny%20Hunting%20Rankings.md) for a line-by-lin
 - Reference Gen III ability access: Poison Point was the ordinary ability; Rivalry was added in Gen IV, while Hustle (Nidoran♂/Nidorino) and Sheer Force (Nidoking) are Hidden Abilities. Given Tail Crew's apparently older ordinary ability pools with newer Hidden Abilities, do not assume Rivalry is available unless it appears on the in-game Summary.
 - Nidoking's Generation III stats include 92 Attack, 85 Special Attack, and 85 Speed. Poison and Ground are physical types under the Generation III category rules, so its STAB moves use Attack; its 85 Special Attack supports special coverage. Sheer Force may be a strong Hidden Ability thanks to eligible coverage moves, but the exact Tail Crew move pool and effect need testing.
 - The male line has no Mega form in the current documented Mega set; do not add a Mega entry.
+
+
+## New catch: Voltorb
+
+- **Player-observed:** Voltorb has been caught. Its level, nature, IVs, and exact shiny odds shown by Tail Crew's Pokédex have not yet been recorded.
+- **Evolution:** Voltorb evolves into Electrode at level 30 in the Generation III reference data; confirm Tail Crew's displayed evolution requirement in-game.
+- **Generation III reference stats (HP / Atk / Def / Sp. Atk / Sp. Def / Speed):** Voltorb 40 / 30 / 50 / 55 / 55 / 100 (**330 BST**); Electrode 60 / 50 / 70 / 80 / 80 / 140 (**480 BST**).
+- **Combat implication:** Electric is a special type under Tail Crew's Generation III type-based category system, so Electrode's Electric STAB uses its 80 Special Attack, while its standout 140 Speed gives it a clear fast-attacker / utility profile. Its actual Tail Crew moves, ability options and PvE performance still need checking before assigning a viability grade.
