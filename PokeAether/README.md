@@ -2,6 +2,22 @@
 
 A running log of player-observed mechanics, progression, encounters, economy, and bugs. Treat observations as specific to the tested route, day, build, or playthrough unless confirmed more broadly.
 
+## Current owned Pokémon
+
+Player-reported roster (December 25, 2026):
+
+1. **Jangmo-o** — shiny; Hidden Ability **Overcoat**. Starter.
+2. **Rattata**
+3. **Mankey**
+4. **Pidove** — caught on Friday; its idle wing animation is visibly broken/T-posing, while other observed animations (including Gust) work.
+5. **Sentret**
+6. **Pidgey**
+7. **Spearow**
+8. **Psyduck**
+9. **Mareep**
+
+This is the currently reported owned roster, not a complete list of species encountered. Update when catches, releases, trades, or evolutions change ownership.
+
 ## Current playthrough
 
 - Starter: **Jangmo-o**, obtained from the Mystery Ball given to Professor Oak by Dadinho.
