@@ -29,6 +29,10 @@ A small, persistent knowledge base for notes and data that should survive across
 - [Warquila](PokeClash/warquila.md) — Harpee evolution project, target ability, EV spread, and training NPCs.
 - [Field notes](PokeClash/field-notes.md) — Harpee farming, economy, Ultra Space preparation, and Sniffer farm notes.
 
+### PokeAether
+
+- [PokeAether field notes](PokeAether/README.md) — playthrough progress, weekday encounters, EV training, quests, currencies, membership, battle gimmicks, and unresolved mechanics.
+
 ## Notes policy
 
 - Treat player-observed mechanics as observations, not automatically as verified game-wide rules.
