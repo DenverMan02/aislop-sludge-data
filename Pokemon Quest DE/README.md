@@ -170,3 +170,7 @@ All displayed potential multipliers are 100%, rated So-so, Can Strengthen.
 
 - Player fed benched starter Eevee cookies until level 36, evolving it into Vaporeon.
 - Player clarifies evolution depends on current equipped Power Stones and relative stats (higher or mixed), not permanent Mighty/Sturdy slot counts. Exact comparison thresholds and mixed-stat handling not independently verified. This supersedes earlier slot-count hypothesis.
+
+## Verified Move Training reference
+
+See [Move Training](Move%20Training.md) for in-game Pokédex-confirmed regular movepools. These supersede earlier wiki-derived movepool assumptions.
