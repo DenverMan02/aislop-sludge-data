@@ -13,9 +13,9 @@ A small, persistent knowledge base for notes and data that should survive across
 
 - [Lunala game-finding project](Pokemon%20Game%20Finding%20Project%20%28Lunala%20Saga%29/README.md) — tracks Pokémon game trials, Lunala routes, watchlists, and rejected games. Includes the [Aurelia Legends — Riolu's Unpaid Internship](Pokemon%20Game%20Finding%20Project%20%28Lunala%20Saga%29/Aurelia%20Legends%20-%20Riolu's%20Unpaid%20Internship/README.md) roster log.
 
-### Pokemon Quest
+### Pokemon Quest DE
 
-- [Pokemon Quest field notes](Pokemon%20Quest/README.md) — official-game playthrough progress, Pokémon collection, cooking, expeditions, Power Stones, and mechanics observations.
+- [Pokemon Quest DE field notes](Pokemon%20Quest%20DE/README.md) — official-game playthrough progress, Pokémon collection, cooking, expeditions, Power Stones, and mechanics observations.
 
 ### Evomon
 
