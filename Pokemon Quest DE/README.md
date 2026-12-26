@@ -28,11 +28,17 @@ Playthrough notes for **Pokemon Quest DE**, an English-language revival of the C
 
 ## Cooking
 
+- Purchased a one-time deal of 600 Floating Mushrooms for 30 PM Tickets.
+- Crescent Bean Cake ("baked beans"): fill all five ingredient slots with Crescent Beans to roll from a specific non-Kanto recruitment pool including Lunala. Other outcomes and rates unknown.
+
 ## Expeditions
 
 ## Power Stones
 
 ## Base Camp and decorations
+
+- Owns every purchasable decoration in the Great Value tab, through the 500-ticket pack and the Pikachu pack (which includes two decorations absent from the 500-ticket pack).
+- Battery energy is disabled unless the community misbehaves, according to the player; battery-related decoration benefits are therefore currently useless.
 
 ## Mechanics and open questions
 
