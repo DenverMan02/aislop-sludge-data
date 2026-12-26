@@ -62,3 +62,11 @@ Record player-observed behavior as observations until it is independently verifi
 - Current event is suspected to use Booster Energy, with Miraidon hypothesized as a recruitment target; neither confirmed.
 
 - DE retains the Chinese version's real-time cooking timers (minutes/hours), rather than the international version's expedition-count cooking progress.
+
+## Single-Pokemon event dishes
+
+- Shop sells single-Pokemon event dishes for 88 tickets, allowing recruitment outside the corresponding event, as in the Chinese version.
+- Dish names below are player-created improved translations, not official UI names.
+- Odd Pumpkin Pie: recruited Litwick; suspected non-legendary Halloween Ghost-type pool.
+- Sweetheart Soup: can contain Jirachi; player recruited Luvdisc.
+- Reunion Cake: reported possible Espeon, Solgaleo, Necrozma; explicitly excludes Lunala. Player plans to buy after earning one more ticket. Full pools and rates unknown.
