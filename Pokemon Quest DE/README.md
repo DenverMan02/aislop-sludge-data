@@ -18,6 +18,12 @@ Playthrough notes for **Pokemon Quest DE**, an English-language revival of the C
 
 ## Progress
 
+## Current team
+
+- Eevee
+- Bellsprout
+- Litwick
+
 ## Pokemon collection
 
 ## Cooking
