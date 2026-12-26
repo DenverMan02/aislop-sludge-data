@@ -70,3 +70,19 @@ Record player-observed behavior as observations until it is independently verifi
 - Odd Pumpkin Pie: recruited Litwick; suspected non-legendary Halloween Ghost-type pool.
 - Sweetheart Soup: can contain Jirachi; player recruited Luvdisc.
 - Reunion Cake: reported possible Espeon, Solgaleo, Necrozma; explicitly excludes Lunala. Player plans to buy after earning one more ticket. Full pools and rates unknown.
+
+## Team snapshot — 2026-12-26
+
+Confirmed from in-game screenshots: HP and Attack coexist with Physical Attack, Physical Defense, Special Attack, Special Defense, and separate potential values for each. Exact formula unknown. All three are melee.
+
+| Pokemon | Lv | HP | ATK | Phys ATK | Phys DEF | Sp ATK | Sp DEF | HP potential | ATK potential | Phys ATK potential | Phys DEF potential | Sp ATK potential | Sp DEF potential |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Eevee | 6 | 235 | 240 | 264 | 173 | 216 | 296 | 150 | 150 | 1100 | 740 | 900 | 1260 |
+| Luvdisc | 2 | 447 | 260 | 222 | 578 | 297 | 315 | 360 | 210 | 857 | 1294 | 1143 | 706 |
+| Litwick | 4 | 142 | 227 | 143 | 135 | 310 | 148 | 120 | 140 | 631 | 956 | 1369 | 1044 |
+
+All displayed potential multipliers are 100%, rated So-so, Can Strengthen.
+- Eevee: Flail, 3 move stone slots, 4 Mighty/5 Sturdy; bingo +10% upward-arrow effect duration, +5% healing per wave, +600 HP.
+- Luvdisc: Tackle, 3 move stone slots, 6 Mighty/3 Sturdy; bingo +10% status resistance, +15% healing move ratio, -50% taking critical hits rate.
+- Litwick: Smog and Ember, 1 move stone slot each, 4 Mighty/5 Sturdy; bingo +5% downward-arrow effect duration, +10% Dark move damage, -30% taking critical hits rate.
+- Player prefers post-Kanto Pokemon, except starter Eevee and particularly cool Kanto species.
