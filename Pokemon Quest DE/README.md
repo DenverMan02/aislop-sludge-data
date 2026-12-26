@@ -39,7 +39,7 @@ Playthrough notes for **Pokemon Quest DE**, an English-language revival of the C
 
 ## Base Camp and decorations
 
-- Lapras Pool increases Pokemon recruited per dish; exact bonus not yet recorded.
+- Lapras Pool tooltip: +100% chance for an additional Pokemon. Mass dishes consume more ingredients and recruit more Pokemon. Whether Lapras Pool doubles mass-dish yield or adds a single Pokemon per dish is unconfirmed; special recipe applicability also unconfirmed.
 - Purchased all four base-tier ingredient-gain decorations, one per color: the three Kanto Eeveelutions and Dodrio.
 
 - Owns every purchasable decoration in the Great Value tab, through the 500-ticket pack and the Pikachu pack (which includes two decorations absent from the 500-ticket pack).
