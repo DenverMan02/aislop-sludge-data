@@ -115,3 +115,14 @@ All displayed potential multipliers are 100%, rated So-so, Can Strengthen.
 - Old Kanto dish ingredients converted 1:1 into new dish ingredients; fully restart game if not visible.
 - Official dish odds guide: https://pqd-guide.pages.dev
 - Source: official Discord announcement supplied verbatim by player. This clarifies the earlier regional odds notes; do not interpret 50% as a legendary boost.
+
+## Official Discord announcement 2 — About this project
+
+- Unofficial fan revival, not made or approved by Nintendo, The Pokemon Company, Game Freak or NetEase. Developer acknowledges original ownership and that fan projects are not guaranteed safe from copyright action.
+- Developer reports no revenue, no real-money sales, and personally funding servers at approximately $20/month.
+- Existing departures from the original include world chat, region calendar, and shinies that stay shiny. Developer intends further original functions and changes to reduce dependence on the original game.
+- Offline version is a goal, not a promise.
+- AI is used to stress-test a test server with simulated players before expanding capacity, and for server-side code and some mathematics.
+- Developer reports no plans to stop, server-side progress saved and backed up daily, and advance communication of important changes.
+- Announcement is accessible in Discord channel 1586277850044960798 via the About this project button.
+- Source: official Discord announcement supplied by player. Developer statements are not independently audited; offline availability and legal longevity are not guaranteed.
