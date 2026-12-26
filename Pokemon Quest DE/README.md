@@ -20,9 +20,9 @@ Playthrough notes for **Pokemon Quest DE**, an English-language revival of the C
 
 ## Current team
 
-- Eevee
-- Bellsprout
-- Litwick
+- Eevee — Flail
+- Bellsprout — Sludge Bomb
+- Litwick — Smog / Ember (one move stone each)
 
 ## Pokemon collection
 
@@ -37,3 +37,7 @@ Playthrough notes for **Pokemon Quest DE**, an English-language revival of the C
 ## Mechanics and open questions
 
 Record player-observed behavior as observations until it is independently verified. Keep DE-specific mechanics separate from assumptions based on the standard international release.
+
+## Reference sources
+
+- https://wiki.biligame.com/pq/ — original Chinese Pokemon Quest wiki; prioritize for original-version images and mechanics, not necessarily accurate for DE.
