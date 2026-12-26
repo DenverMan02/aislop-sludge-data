@@ -97,3 +97,11 @@ All displayed potential multipliers are 100%, rated So-so, Can Strengthen.
 - Luvdisc rerolled from Tackle through Charm to Draining Kiss. Litwick replaced Smog with Shadow Ball.
 - Baltoy is ranged, with 5 Mighty/4 Sturdy slots and potentials 1000/628/1000/1372 (physical attack/defense, special attack/defense). Mud-Slap tooltip says it sometimes slows the opponent down.
 - All four observed Pokemon have a sum of 4000 across those four potential values; fixed budget is a hypothesis, not confirmed universally. Player cautions that potentials should not be used as actual damage stats.
+
+## Region meal recruitment odds
+
+- Per official Discord announcements as reported by the player: original Chinese standard region meal chance for a Pokemon from the targeted region was 1%, best-quality dish 6%; DE community-voted rate is 50%. These are region-level odds, not individual species or legendary odds. Exact quality applicability in DE not yet specified.
+
+## Original Chinese playthrough history
+
+- Player spent much of the original playthrough hunting legendaries, especially Lunala. Near shutdown, after monetization was disabled, players received a free box allowing selection of a powerful Pokemon. Player chose Lunala as a final addition to the account.
