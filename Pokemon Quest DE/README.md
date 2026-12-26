@@ -133,3 +133,5 @@ All displayed potential multipliers are 100%, rated So-so, Can Strengthen.
 - Player reports new island Prism Island, first level Crystal Beach, with Xerneas as boss; gameplay shown.
 - New Pokemon teaser icons include Rowlet/Dartrix/Decidueye, Litten/Torracat/Incineroar, Cinderace, Xerneas and Yveltal. Player reports 3D models shown, Corviknight in action, Axew, Fraxure, Terapagos (reported Ivy Cudgel showcase), Volcarona move showcase, several Paradox Pokemon, and possible Kubfu.
 - These are upcoming content observations, not confirmed live availability. Whether individual species are newly created, restored, or previously present in China remains unverified. Earlier missing starter notes describe the prior roster, not a permanent exclusion.
+
+- Additional species confirmed by player watching the teaser: Toxtricity, Roaring Moon, Iron Valiant, Raging Bolt, Walking Wake and Victini. These are video confirmations, not live recruitment confirmations.
