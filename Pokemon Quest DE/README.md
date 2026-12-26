@@ -6,6 +6,10 @@ Playthrough notes for **Pokemon Quest DE**, an English-language revival of the C
 
 - **Eevee** — chosen as the starter (the player's usual choice).
 
+## Confirmed missing content
+
+- **Alola starters and Galar starters** — confirmed absent from the revived version. Their models became lost media because nobody saved/archived them before the original Chinese version shut down. This is the only content confirmed missing so far; do not assume other content is missing without evidence.
+
 ## Progress
 
 ## Pokemon collection
