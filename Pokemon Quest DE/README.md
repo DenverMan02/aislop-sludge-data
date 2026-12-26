@@ -28,6 +28,8 @@ Playthrough notes for **Pokemon Quest DE**, an English-language revival of the C
 
 ## Cooking
 
+- Recurring 3-weekly deal: 100 random base-game ingredients for 68 PM Tickets (1.47 ingredients/ticket), compared with the one-time Floating Mushroom deal (20 ingredients/ticket).
+
 - Purchased a one-time deal of 600 Floating Mushrooms for 30 PM Tickets.
 - Crescent Bean Cake ("baked beans"): fill all five ingredient slots with Crescent Beans to roll from a specific non-Kanto recruitment pool including Lunala. Other outcomes and rates unknown.
 
@@ -36,6 +38,9 @@ Playthrough notes for **Pokemon Quest DE**, an English-language revival of the C
 ## Power Stones
 
 ## Base Camp and decorations
+
+- Lapras Pool increases Pokemon recruited per dish; exact bonus not yet recorded.
+- Purchased all four base-tier ingredient-gain decorations, one per color: the three Kanto Eeveelutions and Dodrio.
 
 - Owns every purchasable decoration in the Great Value tab, through the 500-ticket pack and the Pikachu pack (which includes two decorations absent from the 500-ticket pack).
 - Battery energy is disabled unless the community misbehaves, according to the player; battery-related decoration benefits are therefore currently useless.
