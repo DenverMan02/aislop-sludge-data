@@ -155,3 +155,8 @@ All displayed potential multipliers are 100%, rated So-so, Can Strengthen.
 - Player successfully used previously purchased 600 Floating Mushrooms (30 tickets), despite earlier concern about event expiry; exact reason for availability unverified. Recruited shiny Weedle.
 - Screenshot-confirmed Ultra Rare pool: High chance — Weedle, Ekans, Clefairy, Jigglypuff, Zubat, Bellsprout, Tentacool, Oddish, Venonat, Koffing. Normal — Bulbasaur. Low chance — Nidoran female, Nidoran male, Grimer, Gastly.
 - 15 species total, 13 Poison types and two Fairy types. No legendary species shown in this pool. Exact probabilities unknown. Uncommon recipe shows five Floating Mushroom slots and 5-minute duration; Rare and Ultra Rare also show five mushroom slots, but their durations are not displayed in these screenshots.
+
+## Shiny odds and beginner recruitment value
+
+- Player reports normal shiny odds 1/4096, boosted to 1/128 during current open beta (32x). Exact roll implementation and boost end date unverified.
+- Pokedex completion grants cooking ingredients; duplicate recruits can serve as move-training fodder. Floating Mushroom pack is considered a safe beginner purchase by player, including access to Bulbasaur for players who chose another starter. Other packs not yet compared.
