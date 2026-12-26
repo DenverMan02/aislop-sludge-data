@@ -160,3 +160,8 @@ All displayed potential multipliers are 100%, rated So-so, Can Strengthen.
 
 - Player reports normal shiny odds 1/4096, boosted to 1/128 during current open beta (32x). Exact roll implementation and boost end date unverified.
 - Pokedex completion grants cooking ingredients; duplicate recruits can serve as move-training fodder. Floating Mushroom pack is considered a safe beginner purchase by player, including access to Bulbasaur for players who chose another starter. Other packs not yet compared.
+
+## Adventure recruitment and recipe reference
+
+- Player reports that occasionally a Pokemon from a completed adventure level appears in town and can be recruited by tapping it. Potential repeatable Meowth farming; spawn frequency and limits unknown.
+- Use Chinese Biligame recipe table https://wiki.biligame.com/pq/食谱 rather than international assumptions. DE confirmed 3 Fossils + 2 Apricorns yields #13. Wiki-derived proposed #14 Flying: 3 Fossils + 2 Big Roots; #17 Fighting: 2 Bluk Berries + 1 Honey + 2 Tiny Mushrooms. These two combinations not yet tested in DE.
