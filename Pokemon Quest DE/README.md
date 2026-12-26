@@ -165,3 +165,8 @@ All displayed potential multipliers are 100%, rated So-so, Can Strengthen.
 
 - Player reports that occasionally a Pokemon from a completed adventure level appears in town and can be recruited by tapping it. Potential repeatable Meowth farming; spawn frequency and limits unknown.
 - Use Chinese Biligame recipe table https://wiki.biligame.com/pq/食谱 rather than international assumptions. DE confirmed 3 Fossils + 2 Apricorns yields #13. Wiki-derived proposed #14 Flying: 3 Fossils + 2 Big Roots; #17 Fighting: 2 Bluk Berries + 1 Honey + 2 Tiny Mushrooms. These two combinations not yet tested in DE.
+
+## Eevee evolution correction
+
+- Player fed benched starter Eevee cookies until level 36, evolving it into Vaporeon.
+- Player clarifies evolution depends on current equipped Power Stones and relative stats (higher or mixed), not permanent Mighty/Sturdy slot counts. Exact comparison thresholds and mixed-stat handling not independently verified. This supersedes earlier slot-count hypothesis.
