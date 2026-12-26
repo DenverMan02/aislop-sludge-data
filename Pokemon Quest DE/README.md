@@ -20,9 +20,10 @@ Playthrough notes for **Pokemon Quest DE**, an English-language revival of the C
 
 ## Current team
 
-- Eevee — Flail (3 move stone slots)
-- Bellsprout — Sludge Bomb (3 move stone slots)
-- Litwick — Smog / Ember (one move stone each)
+- Luvdisc — Draining Kiss (3 move stone slots), Lv 13 at last report
+- Litwick — Shadow Ball / Ember (one move stone each), Lv 13 at last report
+- Baltoy — Mud-Slap (3 move stone slots), recruited at Lv 14
+- Eevee (Flail, Lv 13 at last report) benched; Bellsprout previously used.
 
 ## Pokemon collection
 
@@ -34,6 +35,9 @@ Playthrough notes for **Pokemon Quest DE**, an English-language revival of the C
 - Crescent Bean Cake ("baked beans"): fill all five ingredient slots with Crescent Beans to roll from a specific non-Kanto recruitment pool including Lunala. Other outcomes and rates unknown.
 
 ## Expeditions
+
+- Replaying story stages is free (also free in the original Chinese version), but does not award cooking ingredients. Replay of 1-1 awarded a Mighty Stone and player EXP.
+- Shadow Ball damaged Meowth in story mode, confirming normal Ghost-versus-Normal immunity is not enforced there. Other type multipliers and STAB remain unverified in DE.
 
 ## Power Stones
 
@@ -86,3 +90,10 @@ All displayed potential multipliers are 100%, rated So-so, Can Strengthen.
 - Luvdisc: Tackle, 3 move stone slots, 6 Mighty/3 Sturdy; bingo +10% status resistance, +15% healing move ratio, -50% taking critical hits rate.
 - Litwick: Smog and Ember, 1 move stone slot each, 4 Mighty/5 Sturdy; bingo +5% downward-arrow effect duration, +10% Dark move damage, -30% taking critical hits rate.
 - Player prefers post-Kanto Pokemon, except starter Eevee and particularly cool Kanto species.
+
+## Further observations — 2026-12-26
+
+- Bingo Training allows bingo rerolls; costs and locking rules unknown.
+- Luvdisc rerolled from Tackle through Charm to Draining Kiss. Litwick replaced Smog with Shadow Ball.
+- Baltoy is ranged, with 5 Mighty/4 Sturdy slots and potentials 1000/628/1000/1372 (physical attack/defense, special attack/defense). Mud-Slap tooltip says it sometimes slows the opponent down.
+- All four observed Pokemon have a sum of 4000 across those four potential values; fixed budget is a hypothesis, not confirmed universally. Player cautions that potentials should not be used as actual damage stats.
