@@ -20,8 +20,8 @@ Playthrough notes for **Pokemon Quest DE**, an English-language revival of the C
 
 ## Current team
 
-- Eevee — Flail
-- Bellsprout — Sludge Bomb
+- Eevee — Flail (3 move stone slots)
+- Bellsprout — Sludge Bomb (3 move stone slots)
 - Litwick — Smog / Ember (one move stone each)
 
 ## Pokemon collection
@@ -35,6 +35,8 @@ Playthrough notes for **Pokemon Quest DE**, an English-language revival of the C
 ## Base Camp and decorations
 
 ## Mechanics and open questions
+
+- A single-move Pokemon has 3 move stone slots. A second move occupies one potential stone slot, leaving 2 total for two-move Pokemon (Litwick has one per move).
 
 Record player-observed behavior as observations until it is independently verified. Keep DE-specific mechanics separate from assumptions based on the standard international release.
 
