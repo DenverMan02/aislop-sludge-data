@@ -135,3 +135,8 @@ All displayed potential multipliers are 100%, rated So-so, Can Strengthen.
 - These are upcoming content observations, not confirmed live availability. Whether individual species are newly created, restored, or previously present in China remains unverified. Earlier missing starter notes describe the prior roster, not a permanent exclusion.
 
 - Additional species confirmed by player watching the teaser: Toxtricity, Roaring Moon, Iron Valiant, Raging Bolt, Walking Wake and Victini. These are video confirmations, not live recruitment confirmations.
+
+## 500-subscriber milestone and decoration clarification — 2026-12-26
+
+- Developer reached 500 subscribers; player received 500 tickets through celebration mail.
+- Player confirmed Lapras Pool's +100% additional Pokemon chance is a relative multiplier (doubles the original chance), not a guaranteed extra Pokemon or a flat 100 percentage-point increase. Base probability and mass-cooking interaction remain unconfirmed.
