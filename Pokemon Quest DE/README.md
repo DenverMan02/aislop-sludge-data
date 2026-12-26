@@ -105,3 +105,13 @@ All displayed potential multipliers are 100%, rated So-so, Can Strengthen.
 ## Original Chinese playthrough history
 
 - Player spent much of the original playthrough hunting legendaries, especially Lunala. Near shutdown, after monetization was disabled, players received a free box allowing selection of a powerful Pokemon. Player chose Lunala as a final addition to the account.
+
+## Official Discord announcement 1 — Region dishes
+
+- Vote: 79/117 (68% rounded) selected half from new regions, new dish every 3 days. Live in game.
+- Half of Pokemon from region dishes now come from new regions; previously approximately 1% normal quality and 6% best quality. Legendary chances remain unchanged, as do special Poke Mart dishes.
+- New dish every 3 days; first stays until Unix timestamp 1798660800.
+- Fixed dishes stuck on Kanto: players who unlocked new regions now receive dishes from their new regions.
+- Old Kanto dish ingredients converted 1:1 into new dish ingredients; fully restart game if not visible.
+- Official dish odds guide: https://pqd-guide.pages.dev
+- Source: official Discord announcement supplied verbatim by player. This clarifies the earlier regional odds notes; do not interpret 50% as a legendary boost.
