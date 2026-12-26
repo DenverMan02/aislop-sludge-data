@@ -140,3 +140,10 @@ All displayed potential multipliers are 100%, rated So-so, Can Strengthen.
 
 - Developer reached 500 subscribers; player received 500 tickets through celebration mail.
 - Player confirmed Lapras Pool's +100% additional Pokemon chance is a relative multiplier (doubles the original chance), not a guaranteed extra Pokemon or a flat 100 percentage-point increase. Base probability and mass-cooking interaction remain unconfirmed.
+
+## Beginner shop offers
+
+- Beginner Cooking Pack: 1 ticket, limit 10; 300 Rainbow Matter each.
+- Welcome Bonus Pack: 12 tickets, limit 5; reported 100 Big Root, Icy Rock, Honey and Balm Mushroom (assumed 100 each), 2888 Stone Dust and 5 Cooking Accelerators per pack.
+- Beginner Cooking Subscription Pack: 6 tickets, limit 1; 1200 Rainbow Matter total, 600 immediately, remaining 600 distributed daily (daily increment unclear, likely 100).
+- All three maxed cost 76 tickets; 4200 Rainbow Matter total, 14440 Stone Dust, 25 accelerators and assumed 500 of each listed rare ingredient. Player intends to buy all; completion not yet confirmed.
