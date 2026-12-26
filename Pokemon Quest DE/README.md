@@ -174,3 +174,8 @@ All displayed potential multipliers are 100%, rated So-so, Can Strengthen.
 ## Verified Move Training reference
 
 See [Move Training](Move%20Training.md) for in-game Pokédex-confirmed regular movepools. These supersede earlier wiki-derived movepool assumptions.
+
+## Leveling breakthrough — 2026-12-26
+
+- Purchased 2,000 Large Cookies for 256 PM Tickets (7.8125 cookies per ticket).
+- Evolved Eevee into Vaporeon and Litwick into Chandelure; both reached level 100. Current active lineup, remaining cookies, and whether the deal is repeatable are not yet confirmed.
