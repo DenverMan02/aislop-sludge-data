@@ -149,3 +149,9 @@ All displayed potential multipliers are 100%, rated So-so, Can Strengthen.
 - All three maxed cost 76 tickets; 4200 Rainbow Matter total, 14440 Stone Dust, 25 accelerators and assumed 500 of each listed rare ingredient. Player intends to buy all; completion not yet confirmed.
 
 - Purchase follow-up: player reports 139 tickets remaining after beginner offer shopping and suspects at least one offer increases in price on repeat purchases. The 76-ticket total above is only a hypothetical constant-price calculation, not a verified actual cost. Exact price progression, starting balance and total spent remain unconfirmed.
+
+## Floating Mushroom Soup — confirmed recruitment pool
+
+- Player successfully used previously purchased 600 Floating Mushrooms (30 tickets), despite earlier concern about event expiry; exact reason for availability unverified. Recruited shiny Weedle.
+- Screenshot-confirmed Ultra Rare pool: High chance — Weedle, Ekans, Clefairy, Jigglypuff, Zubat, Bellsprout, Tentacool, Oddish, Venonat, Koffing. Normal — Bulbasaur. Low chance — Nidoran female, Nidoran male, Grimer, Gastly.
+- 15 species total, 13 Poison types and two Fairy types. No legendary species shown in this pool. Exact probabilities unknown. Uncommon recipe shows five Floating Mushroom slots and 5-minute duration; Rare and Ultra Rare also show five mushroom slots, but their durations are not displayed in these screenshots.
