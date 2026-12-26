@@ -54,3 +54,9 @@ Record player-observed behavior as observations until it is independently verifi
 ## Reference sources
 
 - https://wiki.biligame.com/pq/ — original Chinese Pokemon Quest wiki; prioritize for original-version images and mechanics, not necessarily accurate for DE.
+
+## Event ingredients
+
+- Event ingredients can only be used during their corresponding active event. The 600 Floating Mushrooms purchased for 30 tickets are expired but remain in the player's bag; reuse on event rerun is expected by the player but unconfirmed in DE. Associated Pokemon unknown.
+- Crescent Beans are associated with Lunala; permanent shop availability does not establish permanent recipe availability.
+- Current event is suspected to use Booster Energy, with Miraidon hypothesized as a recruitment target; neither confirmed.
