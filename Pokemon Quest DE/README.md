@@ -126,3 +126,10 @@ All displayed potential multipliers are 100%, rated So-so, Can Strengthen.
 - Developer reports no plans to stop, server-side progress saved and backed up daily, and advance communication of important changes.
 - Announcement is accessible in Discord channel 1586277850044960798 via the About this project button.
 - Source: official Discord announcement supplied by player. Developer statements are not independently audited; offline availability and legal longevity are not guaranteed.
+
+## Upcoming content teaser — 2026-12-26
+
+- Developer video: https://youtu.be/tVx5N-VaCC4
+- Player reports new island Prism Island, first level Crystal Beach, with Xerneas as boss; gameplay shown.
+- New Pokemon teaser icons include Rowlet/Dartrix/Decidueye, Litten/Torracat/Incineroar, Cinderace, Xerneas and Yveltal. Player reports 3D models shown, Corviknight in action, Axew, Fraxure, Terapagos (reported Ivy Cudgel showcase), Volcarona move showcase, several Paradox Pokemon, and possible Kubfu.
+- These are upcoming content observations, not confirmed live availability. Whether individual species are newly created, restored, or previously present in China remains unverified. Earlier missing starter notes describe the prior roster, not a permanent exclusion.
