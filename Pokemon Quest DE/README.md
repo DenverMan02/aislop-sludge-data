@@ -147,3 +147,5 @@ All displayed potential multipliers are 100%, rated So-so, Can Strengthen.
 - Welcome Bonus Pack: 12 tickets, limit 5; reported 100 Big Root, Icy Rock, Honey and Balm Mushroom (assumed 100 each), 2888 Stone Dust and 5 Cooking Accelerators per pack.
 - Beginner Cooking Subscription Pack: 6 tickets, limit 1; 1200 Rainbow Matter total, 600 immediately, remaining 600 distributed daily (daily increment unclear, likely 100).
 - All three maxed cost 76 tickets; 4200 Rainbow Matter total, 14440 Stone Dust, 25 accelerators and assumed 500 of each listed rare ingredient. Player intends to buy all; completion not yet confirmed.
+
+- Purchase follow-up: player reports 139 tickets remaining after beginner offer shopping and suspects at least one offer increases in price on repeat purchases. The 76-ticket total above is only a hypothetical constant-price calculation, not a verified actual cost. Exact price progression, starting balance and total spent remain unconfirmed.
