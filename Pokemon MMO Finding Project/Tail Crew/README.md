@@ -546,3 +546,5 @@ All four Pokémon were caught during the same Safari Zone visit on December 22, 
 - Eevee still lacks a Fairy-type move according to the player. Sylveon's availability and evolution requirements remain unconfirmed.
 
 - Gible purchased as a later-generation mechanics test. Dragon Claw is confirmed special, consistent with the type-based physical/special system extending to later-generation Pokémon.
+
+- Gible learnset screenshot: Tackle (start, 35 power/95 accuracy), Sand-Attack (3), Dragon Rage (7), Sandstorm (13), Take Down (15), Sand Tomb (19, 15 power/70 accuracy), Slash (25), Dragon Claw (27, special, 80 power), Dig (31, physical, 60 power/100 accuracy). Visible levels match Diamond/Pearl Gible; Dig's power matches Gen III rather than Gen IV. Working hypothesis: later species use debut-generation learnsets with Gen III move properties; not yet established for other species.
