@@ -540,3 +540,6 @@ All four Pokémon were caught during the same Safari Zone visit on December 22, 
 
 - Erika defeated; Rainbow Badge obtained (fourth Kanto badge).
 - Player confirms the Alola and Galar update includes the entirety of Sun & Moon and Sword & Shield's actual game content, not merely regional forms or additional Pokémon. Exact implementation details, access requirements, and battle mechanics remain unverified.
+
+- Alolan Raichu confirmed by player; its evolution requirement includes being in Alola.
+- Eevee still lacks a Fairy-type move according to the player. Sylveon's availability and evolution requirements remain unconfirmed.
