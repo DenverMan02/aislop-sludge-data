@@ -9,7 +9,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 
 ## Current Pokémon roster
 
-**39 Pokémon owned.**
+**40 Pokémon owned.**
 
 | Pokémon | Current level / notes |
 |---|---|
@@ -52,6 +52,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Pinsir | Newly caught in the Safari Zone; level not recorded; no evolution in the Generation III baseline |
 | Ditto | Newly caught; level not recorded; no evolution |
 | Gible | Naive; Attack IV 1, all other IVs 20+; purchased from market (33k listing) |
+| Hitmonlee | Fighting Dojo gift; level, nature and IVs not recorded |
 
 Levels not listed above have not yet been recorded. Slowpoke and Psyduck were both found at level 12; Tentacool was caught at level 6 after returning to Pallet; Doduo was obtained at level 18.
 
