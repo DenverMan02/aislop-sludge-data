@@ -74,6 +74,7 @@ A shiny grade does **not** automatically rise. A flat +10% stat increase may imp
 | **Alakazam** | Magic Guard* | **B+** | **A−** |
 | **Gengar** | Levitate* | **B** | **B+** |
 | **Marowak** | Lightning Rod* | **C+** | **B−** |
+| **Hitmonlee** | Reckless* | **B** | **B+** |
 
 * Best-ability choice is provisional where Tail Crew's exact ability slots, availability, or effect have not been fully verified. See each entry and the ability-confidence section.
 
@@ -570,6 +571,16 @@ The Generation III reference movepool gives Marowak useful physical options such
 
 Marowak's high Defense and Ground STAB give it a real role, but low Speed, middling Attack without Thick Club and limited special offense keep it in the **C+ regular / B− shiny** range for now. Revisit this immediately if Thick Club is found or its effect is confirmed.
 
+
+### Hitmonlee
+
+**Best ability:** Reckless* (Limber is a reliable alternative)  
+**Rating:** B regular / B+ shiny — provisional  
+**Type:** Fighting  
+**Base stats:** 50 / 120 / 53 / 35 / 110 / 87 — **455 BST**  
+**Role:** Physical Fighting attacker
+
+Hitmonlee benefits from physical Fighting STAB, high Attack and decent Speed. Its Gen III reference movepool includes High Jump Kick and Brick Break; Reckless may boost eligible recoil/crash moves if implemented normally. Limber prevents paralysis. Low HP and Defense limit its durability despite strong Special Defense. Unlike Hitmonchan, it does not depend on special elemental punches for its offensive identity. The player obtained Hitmonlee from the Fighting Dojo. Ability and move implementation remain provisional.
 
 ## Individual Mega analyses
 
