@@ -539,4 +539,4 @@ All four Pokémon were caught during the same Safari Zone visit on December 22, 
 ## December 27, 2026 — Progress and content update
 
 - Erika defeated; Rainbow Badge obtained (fourth Kanto badge).
-- Player reports Alola and Galar have been added. Whether this means regional Pokémon/forms, full regions, or other content is not yet confirmed.
+- Player confirms the Alola and Galar update includes the entirety of Sun & Moon and Sword & Shield's actual game content, not merely regional forms or additional Pokémon. Exact implementation details, access requirements, and battle mechanics remain unverified.
