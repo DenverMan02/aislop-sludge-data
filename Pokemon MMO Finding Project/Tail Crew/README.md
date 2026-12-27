@@ -9,7 +9,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 
 ## Current Pokémon roster
 
-**38 Pokémon owned.**
+**39 Pokémon owned.**
 
 | Pokémon | Current level / notes |
 |---|---|
@@ -51,6 +51,7 @@ This folder tracks the player's actual Tail Crew discoveries, caught Pokémon, p
 | Exeggcute | Newly caught in the Safari Zone; level not recorded; eventual evolution: Exeggutor (Leaf Stone in the Generation III reference) |
 | Pinsir | Newly caught in the Safari Zone; level not recorded; no evolution in the Generation III baseline |
 | Ditto | Newly caught; level not recorded; no evolution |
+| Gible | Naive; Attack IV 1, all other IVs 20+; purchased from market (33k listing) |
 
 Levels not listed above have not yet been recorded. Slowpoke and Psyduck were both found at level 12; Tentacool was caught at level 6 after returning to Pallet; Doduo was obtained at level 18.
 
@@ -543,3 +544,5 @@ All four Pokémon were caught during the same Safari Zone visit on December 22, 
 
 - Alolan Raichu confirmed by player; its evolution requirement includes being in Alola.
 - Eevee still lacks a Fairy-type move according to the player. Sylveon's availability and evolution requirements remain unconfirmed.
+
+- Gible purchased as a later-generation mechanics test. Dragon Claw is confirmed special, consistent with the type-based physical/special system extending to later-generation Pokémon.
