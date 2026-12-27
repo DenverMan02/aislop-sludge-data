@@ -535,3 +535,8 @@ All four Pokémon were caught during the same Safari Zone visit on December 22, 
 - **Generation III movepool:** Transform is Ditto's only move. Its value is therefore defined by the target it can Transform into rather than by its own direct attacking stats or conventional coverage.
 - **Abilities:** Limber is Ditto's Generation III regular ability. Imposter is its Generation V Hidden Ability and is the later-generation automatic-Transform option; whether Tail Crew implements Imposter and how it handles Transform in real-time wild battles versus turn-based trainer battles need in-game verification.
 - **Viability:** Do not assign a conventional attacker grade based only on Ditto's 288 BST. Its potential role is a highly matchup-dependent Transform user; the actual value depends on Tail Crew's transformation behavior, copied stats/moves, ability handling, and battle mode.
+
+## December 27, 2026 — Progress and content update
+
+- Erika defeated; Rainbow Badge obtained (fourth Kanto badge).
+- Player reports Alola and Galar have been added. Whether this means regional Pokémon/forms, full regions, or other content is not yet confirmed.
