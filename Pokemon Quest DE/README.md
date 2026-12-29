@@ -179,3 +179,27 @@ See [Move Training](Move%20Training.md) for in-game Pokédex-confirmed regular m
 
 - Purchased 2,000 Large Cookies for 256 PM Tickets (7.8125 cookies per ticket).
 - Evolved Eevee into Vaporeon and Litwick into Chandelure; both reached level 100. Current active lineup, remaining cookies, and whether the deal is repeatable are not yet confirmed.
+
+## Community-reported meta — 2026-12-29
+
+Source: Denver's reports from the Pokémon Quest DE Discord. These are community recommendations, not independently tested rankings or confirmed optimal builds. This list is unranked and DE-specific.
+
+### Meta Pokémon
+
+- Blissey
+- Zacian
+- Zamazenta
+- Tyranitar
+- Lugia
+- Entei
+
+### Meta moves
+
+- Giga Drain
+- Heal Pulse
+
+### Open questions
+
+- Exact preferred movesets, Power Stone layouts, bingo bonuses, potential distributions, and team compositions are not yet known.
+- The reported move recommendations suggest sustain may be important, but their exact DE effects and optimal users remain unverified.
+- Lugia's reported meta status does not establish the strength of the newly introduced Eclipse Lugia form.
